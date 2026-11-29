@@ -1,241 +1,81 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, earnings and AI and chip stocks. The top story: Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank. Of today's top 10 stories, 6 lean bullish and 0 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Weekend edition, week of Nov 23 to 27",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T21:17:39Z",
-  "mood": "bullish",
-  "moodReason": "The S&P 500 rose 1.7% over the past week. Of today's top 10 stories, 6 lean bullish and 0 lean bearish.",
+  "generatedAt": "2026-11-29T14:20:00Z",
+  "coverage": "Weekend edition, week of Nov 23 to 27, with preview of Nov 30 to Dec 4",
+  "mood": "mixed",
+  "moodReason": "The S&P 500 gained 5.6% in the holiday shortened week, its best week since April 2025, with chip and AI stocks leading the rebound. The rally is fragile because a December rate hike is widely expected and the Friday jobs report is the next big test.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "+1.7% wk",
-      "value": "7,297.49"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "+1.0% wk",
-      "value": "24,129.50"
-    },
-    {
-      "asset": "Dow",
-      "change": "+3.4% wk",
-      "value": "50,774.94"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "+3.6% wk",
-      "value": "2,750.30"
-    },
-    {
-      "asset": "VIX",
-      "change": "-33.7% wk",
-      "value": "23.81"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "-12 bp wk",
-      "value": "4.94%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "-0.2% wk",
-      "value": "$83.08"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "-2.2% wk",
-      "value": "$59,845"
-    }
+    {"asset": "S&P 500", "value": "7,297.49", "change": "+1.6%"},
+    {"asset": "Dow Jones Industrial Average", "value": "50,774.94", "change": "+1.2%"},
+    {"asset": "Nasdaq Composite", "value": "24,129.50", "change": "+2.3%"},
+    {"asset": "Nasdaq-100", "value": "26,726.39", "change": "+2.6%"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "neutral",
-      "headline": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
+      "headline": "S&P 500 posts its best week since April 2025 as chip and AI stocks rebound",
+      "what": "The S&P 500 rose 5.6% for the holiday shortened week after falling into a correction earlier in the week. All 11 sectors rose on Friday, and the Dow posted its biggest weekly gain since October 2022.",
+      "effect": "bullish",
       "impact": "high",
+      "affected": ["S&P 500", "Dow Jones", "Nasdaq 100", "semiconductors", "AI stocks"],
+      "why": "A broad rebound from a correction can restore buyer confidence, but a large move on a thin holiday session also raises the risk of a pullback once full volume returns.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
-        }
-      ],
-      "what": "The personal consumption expenditures price index was expected to show an annual inflation rate of 3.8% in October, according to the Dow Jones consensus.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "CEO Economy", "url": "https://ceoeconomy.com/article/sp500-best-week-since-april-2025-november-still-down"},
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html"},
+        {"title": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/11/28/the-dow-jones-just-had-its-best-week-since-october-2022/"}
+      ]
     },
     {
-      "affected": [
-        "CRM",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-      "impact": "medium",
+      "headline": "Fed widely expected to raise rates by a quarter point at its December 8 to 9 meeting",
+      "what": "Reuters reports that the Fed is widely expected to raise interest rates by a quarter point at its December 8 to 9 policy meeting. Stocks had slid from record highs and were about 7% below their October 6 peak before the Friday rally.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Treasury yields", "rate-sensitive growth stocks", "small caps", "dollar"],
+      "why": "A hike that is widely expected is partly priced in, but a hawkish tone or signs of more hikes would pressure long-duration growth stocks and small caps.",
       "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
-      "why": "Results and outlook from CRM move its shares and can set the tone for its sector."
+        {"title": "Reuters via WHTC", "url": "https://whtc.com/2026/11/27/sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests/"}
+      ]
     },
     {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html"
-        },
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/what-jensen-huangs-return-means-nvidia-investors"
-        }
-      ],
-      "what": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries"
-      ],
-      "effect": "bullish",
-      "headline": "Consumer confidence shoots up after Democrats' midterm victories, though inflation worries persist",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html"
-        }
-      ],
-      "what": "The Conference Board survey released Tuesday showed improvement across the board, with the headline confidence index jumping to 103.3.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bullish",
-      "headline": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html"
-        }
-      ],
-      "what": "The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
+      "headline": "November jobs report due Friday, with economists expecting 90,000 new jobs",
+      "what": "Economists polled by LSEG expect the November report to show about 90,000 new jobs and a 4.1% unemployment rate. The report is the next major labor data point before the Fed meeting.",
       "effect": "neutral",
-      "headline": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "Treasury yields", "dollar", "Fed rate path"],
+      "why": "A strong number would strengthen the case for a hike and could push yields higher. A weak number would ease pressure on stocks but raise questions about the economy.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html"
-        }
-      ],
-      "what": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Reuters via WHTC", "url": "https://whtc.com/2026/11/27/sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests/"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "China’s factories are growing profits again, but the AI boom is picking the winners",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html"
-        }
-      ],
-      "what": "China's economy has been running at two speeds, with AI-related manufacturing and exports powering growth while consumption, real estate investment lag.",
-      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "SpaceX’s AI Unit Brought In More Revenue Than Starlink Last Quarter",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/spacexs-ai-unit-brought-more-revenue-starlink-last-quarter"
-        }
-      ],
-      "what": "Space Exploration Technologies' superintelligence segment grew revenue by 830% year over year in Q3 to $7.6 billion, accounting for 52% of total sales.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Nvidia revenue roughly doubles and AI outlook is raised",
+      "what": "Nvidia reported fiscal third quarter revenue of about $115.8 billion, roughly double a year earlier, and raised its AI growth forecast. Shares rose about 3% the next day. Its CEO Jensen Huang is set to testify before the Senate Banking Committee next Thursday.",
       "effect": "neutral",
-      "headline": "Nvidia faces congressional scrutiny as Huang returns, China chip questions persist",
       "impact": "medium",
+      "affected": ["Nvidia", "AI infrastructure", "semiconductors"],
+      "why": "Nvidia is the largest weight in AI related equity exposure. Strong results support the AI spending thesis, while regulatory questions can cap how far the sector rallies.",
       "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4677144-nvidia-faces-congressional-scrutiny-as-huang-returns-china-chip-questions-persist?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "Nvidia faces congressional scrutiny as Huang returns, China chip questions persist.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "Finviz", "url": "https://finviz.com/news/424463/nvidia-shares-rise-3-as-revenue-doubles-to-11584-billion-and-company-raises-ai-growth-forecast"},
+        {"title": "Reuters via WHTC", "url": "https://whtc.com/2026/11/27/sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests/"}
+      ]
     },
     {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Salesforce and Marvell report earnings next week",
+      "what": "Salesforce and Marvell are scheduled to report quarterly results in the coming week, according to the Reuters market preview. Other economic data due next week include manufacturing and services activity and consumer sentiment.",
       "effect": "neutral",
-      "headline": "White House signals tighter chip controls as Nvidia faces congressional scrutiny",
-      "impact": "medium",
+      "impact": "low",
+      "affected": ["Salesforce", "Marvell", "software stocks", "semiconductors"],
+      "why": "Marvell is a data center chip supplier, so its guidance can move the AI hardware group. Salesforce results are a read on enterprise software demand.",
       "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4677138-white-house-signals-tighter-chip-controls-as-nvidia-faces-congressional-scrutiny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "White House signals tighter chip controls as Nvidia faces congressional scrutiny.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "Reuters via WHTC", "url": "https://whtc.com/2026/11/27/sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests/"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Next week", "item": "ISM manufacturing and services reports, and consumer sentiment"},
+    {"when": "Next week", "item": "Salesforce and Marvell earnings"},
+    {"when": "Thu 12/3 (approx.)", "item": "Nvidia CEO Jensen Huang testifies before Senate Banking Committee"},
+    {"when": "Fri 12/4", "item": "November jobs report, consensus about 90,000 new jobs and 4.1% unemployment"},
+    {"when": "Tue 12/8 to Wed 12/9", "item": "Federal Reserve meeting, with a quarter point hike widely expected"}
+  ],
+  "bottomLine": "U.S. stocks ended a volatile holiday week with their best weekly gain in more than a year, led by chips and AI names after a sharp correction. The rebound is real but fragile, because inflation remains above target and a December rate hike is widely expected. The jobs report on Dec 4 and the Fed meeting on Dec 8 to 9 will show whether the rally holds."
 }
