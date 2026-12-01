@@ -1,54 +1,73 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, inflation and trade policy. The top story: Euro zone inflation eases from three-year high, but rate hike still looms. Of today's top 10 stories, 4 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Tue Dec 1",
+  "bottomLine": "The biggest themes right now are inflation, interest rates and trade policy. The top story: S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions. Of today's top 10 stories, 4 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Market hours, updated 11:24 a.m. CT, Tue Dec 1",
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T10:13:47Z",
+  "generatedAt": "2026-12-01T17:24:12Z",
   "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.6% in the last session. Of today's top 10 stories, 4 lean bullish and 5 lean bearish.",
+  "moodReason": "The S&P 500 rose 0.6% so far today. Of today's top 10 stories, 4 lean bullish and 3 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
-      "change": "+0.6% Mon",
-      "value": "7,344.73"
+      "change": "+0.6% Tue",
+      "value": "7,391.00"
     },
     {
       "asset": "Nasdaq",
-      "change": "+1.4% Mon",
-      "value": "24,479.21"
+      "change": "+0.9% Tue",
+      "value": "24,711.32"
     },
     {
       "asset": "Dow",
-      "change": "+0.1% Mon",
-      "value": "50,823.73"
+      "change": "+0.2% Tue",
+      "value": "50,925.61"
     },
     {
       "asset": "Russell 2000",
-      "change": "+0.0% Mon",
-      "value": "2,751.26"
+      "change": "+0.9% Tue",
+      "value": "2,776.87"
     },
     {
       "asset": "VIX",
-      "change": "-2.7% Tue",
-      "value": "21.36"
+      "change": "-9.6% Tue",
+      "value": "19.85"
     },
     {
       "asset": "10Y yield",
-      "change": "-1 bp Mon",
-      "value": "4.92%"
+      "change": "+12 bp Tue",
+      "value": "5.05%"
     },
     {
       "asset": "Oil (WTI)",
-      "change": "+1.2% Mon",
-      "value": "$83.35"
+      "change": "+4.3% Mon",
+      "value": "$85.93"
     },
     {
       "asset": "Bitcoin",
-      "change": "+2.4% Mon",
-      "value": "$60,971"
+      "change": "+1.8% Mon",
+      "value": "$60,598"
     }
   ],
   "source": "free-agent",
   "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html"
+        }
+      ],
+      "what": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
     {
       "affected": [
         "S&P 500",
@@ -71,36 +90,20 @@
       "affected": [
         "S&P 500",
         "Treasuries",
-        "Financials"
+        "Financials",
+        "Rate sensitive stocks"
       ],
       "effect": "bearish",
-      "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
+      "headline": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
       "impact": "medium",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+          "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html"
         }
       ],
-      "what": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
+      "what": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries"
-      ],
-      "effect": "bullish",
-      "headline": "Eurozone inflation slows to 3.7% in November, below forecast",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4677614-eurozone-inflation-slows-to-37-in-november-below-forecast?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "Eurozone inflation slows to 3.7% in November, below forecast.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
     },
     {
       "affected": [
@@ -121,38 +124,72 @@
     },
     {
       "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
+        "Nasdaq",
+        "Semiconductors"
       ],
-      "effect": "bearish",
-      "headline": "Stocks Could Soon Get a Whole Lot Cheaper",
+      "effect": "neutral",
+      "headline": "Rocket Doctor AI Inc. reports Q3 results",
       "impact": "medium",
       "sources": [
         {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/stocks-could-soon-get-whole-lot-cheaper"
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4678165-rocket-doctor-ai-inc-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
         }
       ],
-      "what": "The Fed is likely to raise rates at its next meeting, and there could be more increases next year.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+      "what": "Rocket Doctor AI Inc. reports Q3 results.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     },
     {
       "affected": [
-        "NVDA",
+        "SBUX",
         "S&P 500"
       ],
-      "effect": "bearish",
-      "headline": "Prediction: This Is Where Nvidia Stock Will Go From Here",
+      "effect": "bullish",
+      "headline": "Why Dutch Bros May Be the Better Coffee Stock Than Starbucks",
       "impact": "medium",
       "sources": [
         {
           "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/prediction-where-nvidia-stock-will-go-here"
+          "url": "https://www.nasdaq.com/articles/why-dutch-bros-may-be-better-coffee-stock-starbucks"
         }
       ],
-      "what": "Nvidia's sales are growing fast, but its outlook for next quarter's margin is lower.",
-      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
+      "what": "Starbucks has earned its rebound, but its own outlook calls for slower sales growth.",
+      "why": "Results and outlook from SBUX move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "SpaceX Just Got the Green Light to Launch 1 Million AI Satellites. Is It Time to Buy the Stock?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/spacex-just-got-green-light-launch-1-million-ai-satellites-it-time-buy-stock"
+        }
+      ],
+      "what": "The FCC has authorized SpaceX to deploy up to 1 million satellites for AI computing.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "GOOGL",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Google Searches Are Growing at Their Fastest Pace in 5 Years. So What's Going on With Alphabet Stock?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/google-searches-are-growing-their-fastest-pace-5-years-so-whats-going-alphabet-stock"
+        }
+      ],
+      "what": "Google Search queries grew at their fastest rate in five years last quarter, but Search revenue growth slowed to 12%.",
+      "why": "Results and outlook from GOOGL move its shares and can set the tone for its sector."
     },
     {
       "affected": [
@@ -160,67 +197,35 @@
         "Treasuries"
       ],
       "effect": "neutral",
-      "headline": "CAC 40 Modestly Higher Ahead Of Eurozone Inflation Data",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/cac-40-modestly-higher-ahead-eurozone-inflation-data"
-        }
-      ],
-      "what": "(RTTNews) - French stocks were moving higher on Tuesday after ending little changed in the previous session.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Rate sensitive stocks"
-      ],
-      "effect": "bullish",
-      "headline": "Treasury yields inch higher as investors await jobs data",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
-        }
-      ],
-      "what": "Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.",
-      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend.",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/black-friday-2026-spending-just-hit-record-high-3-stocks-buy-now-profit-trend"
-        }
-      ],
-      "what": "Black Friday sales climbed 6% year over year to a new record.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "MU",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+      "headline": "Job openings hit 2½-year high. Is hiring also on the upswing?",
       "impact": "medium",
       "sources": [
         {
           "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories"
         }
       ],
-      "what": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
-      "why": "Results and outlook from MU move its shares and can set the tone for its sector."
+      "what": "The U.S. labor market is by no means great, but companies are posting more job openings, and they are adding new employees at the fastest pace in a few years.",
+      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Shares of the chip maker remain well below their IPO price.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
   "watch": []
