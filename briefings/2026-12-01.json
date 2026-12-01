@@ -1,232 +1,122 @@
 {
-  "bottomLine": "The biggest themes right now are inflation, interest rates and trade policy. The top story: S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions. Of today's top 10 stories, 4 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Market hours, updated 11:24 a.m. CT, Tue Dec 1",
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T17:24:12Z",
-  "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.6% so far today. Of today's top 10 stories, 4 lean bullish and 3 lean bearish.",
+  "generatedAt": "2026-12-01T14:15:00Z",
+  "coverage": "Pre-market, Tue Dec 1",
+  "mood": "mixed",
+  "moodReason": "Futures pointed higher after the S&P 500 posted its best week since April 2025, but traders are pricing in a Fed rate hike on Dec 9, and oil and bitcoin finished November with steep losses.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "+0.6% Tue",
-      "value": "7,391.00"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "+0.9% Tue",
-      "value": "24,711.32"
-    },
-    {
-      "asset": "Dow",
-      "change": "+0.2% Tue",
-      "value": "50,925.61"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "+0.9% Tue",
-      "value": "2,776.87"
-    },
-    {
-      "asset": "VIX",
-      "change": "-9.6% Tue",
-      "value": "19.85"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "+12 bp Tue",
-      "value": "5.05%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "+4.3% Mon",
-      "value": "$85.93"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "+1.8% Mon",
-      "value": "$60,598"
-    }
+    {"asset": "S&P 500", "value": "7,344.73", "change": "+0.65%"},
+    {"asset": "Nasdaq Composite", "value": "24,479.21", "change": "+1.45%"},
+    {"asset": "Dow Jones", "value": "50,823.73", "change": "+0.1%"},
+    {"asset": "VIX", "value": "21.3", "change": "-3%"},
+    {"asset": "10-year Treasury yield", "value": "4.9%", "change": "rising Monday morning"},
+    {"asset": "Brent crude", "value": "$96.58", "change": "+1.2%"},
+    {"asset": "Gold", "value": "about $3,700", "change": "retreating, on track for a third monthly decline"},
+    {"asset": "Bitcoin", "value": "just below $60,000", "change": "-23% in November"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Traders expect the Fed to raise rates at its Dec 8 to 9 meeting",
+      "what": "Fed officials are in their pre-meeting blackout, and markets widely expect a 25 basis point hike. Strategists at CIBC expect the hike on Dec 9, and Raymond James said a move is likely limited to 25 basis points.",
       "effect": "bearish",
-      "headline": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
       "impact": "high",
+      "affected": ["S&P 500", "Nasdaq", "rate-sensitive growth stocks", "gold", "bitcoin"],
+      "why": "A first hike in three years raises borrowing costs for companies and households and pushes Treasury yields higher, which tends to weigh on high-valuation tech stocks.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html"
-        }
-      ],
-      "what": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+        {"title": "Gotrade", "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/"},
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "Euro zone inflation eases from three-year high, but rate hike still looms",
+      "headline": "November jobs report due Friday, with a Fed hike riding on the outcome",
+      "what": "ADP private payrolls come out Wednesday, with consensus near 77,500. The Bureau of Labor Statistics November report is due Friday Dec 4, with FactSet consensus at about 87,500 jobs and unemployment at 4.1 percent.",
+      "effect": "neutral",
       "impact": "high",
+      "affected": ["S&P 500", "Treasury yields", "dollar", "financials"],
+      "why": "A strong report would strengthen the case for a hike and lift yields, while a weak one could cut hike odds and support stocks. Markets have recently treated good economic news as bad news for stocks because of rate fears.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
-        }
-      ],
-      "what": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Gotrade", "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/"},
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Rate sensitive stocks"
-      ],
+      "headline": "Nvidia rebounds premarket after a 25% November drop",
+      "what": "Nvidia reported fiscal third-quarter revenue of $116 billion, up 103 percent, and guided to $130 billion for the current quarter. Shares fell about 25 percent in November and were up about 4 percent premarket near $159. Huang faces congressional hearings this week.",
+      "effect": "bullish",
+      "impact": "high",
+      "affected": ["Nvidia", "AI and semiconductor stocks", "Nasdaq 100", "Broadcom", "AMD", "Micron"],
+      "why": "Nvidia is the largest AI chip supplier and its weight in the indexes is large, so a rebound in its shares lifts the broader AI trade. Broadcom, AMD and Micron were also up 3 percent or more premarket.",
+      "sources": [
+        {"title": "24/7 Wall St", "url": "https://247wallst.com/investing/2026/12/01/stock-market-today-sp-500-looks-to-put-worst-november-since-2008-behind-it-as-nvidia-surges/"},
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"}
+      ]
+    },
+    {
+      "headline": "S&P 500 has its best week since April 2025 after a sharp November",
+      "what": "The S&P 500 gained about 5.6 percent over the week and the Dow posted its biggest weekly gain since October 2022. The Nasdaq rose nearly 7 percent. Monday's closes were S&P 500 up 0.65 percent, Nasdaq Composite up 1.45 percent and Dow up 0.1 percent.",
+      "effect": "bullish",
+      "impact": "medium",
+      "affected": ["S&P 500", "Dow Jones", "Nasdaq Composite", "Russell 2000"],
+      "why": "The rebound suggests buyers stepped in after a 3.1 percent S&P 500 loss in November, and the VIX fell to 21.3. The rally still sits below the index highs, so the move is not yet a clear trend change.",
+      "sources": [
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"},
+        {"title": "Gotrade", "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/"}
+      ]
+    },
+    {
+      "headline": "Oil falls sharply in November as OPEC+ fails to agree on output",
+      "what": "US crude fell nearly 21 percent in November, its biggest monthly loss since March 2020. Brent was up 1.2 percent to $96.58 Monday morning. OPEC+ reached no new agreement over the weekend, and a third tanker reportedly hit a mine in the Strait of Hormuz.",
+      "effect": "neutral",
+      "impact": "medium",
+      "affected": ["energy stocks", "airlines", "inflation expectations", "Treasury yields"],
+      "why": "Lower oil eases inflation pressure and could slow the Fed, but the sell-off partly reflects demand worries. Supply risk in Hormuz could push prices back up quickly.",
+      "sources": [
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"}
+      ]
+    },
+    {
+      "headline": "Asian and European stocks rally into the new month",
+      "what": "South Korea's Kospi rose 6.21 percent to 5,221.17 and Japan's Nikkei 225 gained 2.32 percent to 60,070.75. The Stoxx 600 had its best week since May, up 2.91 percent. Bank of Japan governor Ueda said core inflation could exceed 3 percent toward March 2027.",
+      "effect": "bullish",
+      "impact": "medium",
+      "affected": ["Kospi", "Nikkei 225", "Stoxx 600", "chipmakers in Asia", "yen"],
+      "why": "Gains abroad show risk appetite is returning globally, which can support US futures at the open. Ueda's inflation warning is a reminder that central banks elsewhere may also tighten.",
+      "sources": [
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"}
+      ]
+    },
+    {
+      "headline": "Bitcoin ends November with its worst month since June 2022",
+      "what": "Bitcoin hovered just below $60,000 Monday morning, heading for a 23 percent monthly decline. Spot bitcoin ETFs had their fifth straight week of net outflows, totaling $5.8 billion for the month.",
       "effect": "bearish",
-      "headline": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
-      "impact": "medium",
+      "impact": "low",
+      "affected": ["bitcoin", "crypto stocks", "bitcoin ETFs"],
+      "why": "Heavy ETF outflows show institutional demand is fading while rate-hike bets rise, which pressures risk assets that do not pay income.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html"
-        }
-      ],
-      "what": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Industrials"
-      ],
-      "effect": "bullish",
-      "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
-        }
-      ],
-      "what": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "WSJ reports Tesla and SpaceX are nearing an all-stock merger",
+      "what": "The Wall Street Journal reported the two companies are nearing an all-stock merger, possibly before year-end or early 2027. Tesla and SpaceX each rose more than 3 percent Monday, and CLSA upgraded Tesla to outperform with a $520 price target.",
       "effect": "neutral",
-      "headline": "Rocket Doctor AI Inc. reports Q3 results",
-      "impact": "medium",
+      "impact": "low",
+      "affected": ["Tesla", "SpaceX", "EV stocks"],
+      "why": "A combination would reshape two of the market's most watched growth names. The deal is not yet agreed, so the effect on the broader market is limited for now.",
       "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4678165-rocket-doctor-ai-inc-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "Rocket Doctor AI Inc. reports Q3 results.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "SBUX",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Why Dutch Bros May Be the Better Coffee Stock Than Starbucks",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/why-dutch-bros-may-be-better-coffee-stock-starbucks"
-        }
-      ],
-      "what": "Starbucks has earned its rebound, but its own outlook calls for slower sales growth.",
-      "why": "Results and outlook from SBUX move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "SpaceX Just Got the Green Light to Launch 1 Million AI Satellites. Is It Time to Buy the Stock?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/spacex-just-got-green-light-launch-1-million-ai-satellites-it-time-buy-stock"
-        }
-      ],
-      "what": "The FCC has authorized SpaceX to deploy up to 1 million satellites for AI computing.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "GOOGL",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Google Searches Are Growing at Their Fastest Pace in 5 Years. So What's Going on With Alphabet Stock?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/google-searches-are-growing-their-fastest-pace-5-years-so-whats-going-alphabet-stock"
-        }
-      ],
-      "what": "Google Search queries grew at their fastest rate in five years last quarter, but Search revenue growth slowed to 12%.",
-      "why": "Results and outlook from GOOGL move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries"
-      ],
-      "effect": "neutral",
-      "headline": "Job openings hit 2½-year high. Is hiring also on the upswing?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The U.S. labor market is by no means great, but companies are posting more job openings, and they are adding new employees at the fastest pace in a few years.",
-      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Shares of the chip maker remain well below their IPO price.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Tue 12/1", "item": "ISM Manufacturing PMI and JOLTS job openings, 10:00am ET"},
+    {"when": "Tue 12/1", "item": "Marvell and Okta earnings after the close"},
+    {"when": "Wed 12/2", "item": "ADP private payrolls, consensus about 77,500"},
+    {"when": "Wed 12/2", "item": "Salesforce and Snowflake earnings after the close"},
+    {"when": "Fri 12/4", "item": "November nonfarm payrolls, consensus about 87,500 and unemployment at 4.1 percent"},
+    {"when": "Wed 12/9", "item": "Fed rate decision, with a 25 basis point hike widely expected"},
+    {"when": "Wed 12/9", "item": "Broadcom earnings"},
+    {"when": "Thu 12/17", "item": "Micron earnings"}
+  ],
+  "bottomLine": "Stocks are rebounding from a rough November, helped by a strong Nvidia report and a global rally. The main headwind is a Fed that looks set to raise rates on Dec 9, which puts the Friday jobs report in sharp focus. Oil and bitcoin both fell hard in November, so risk appetite remains selective rather than broad."
 }
