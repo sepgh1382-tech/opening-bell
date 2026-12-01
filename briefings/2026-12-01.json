@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, AI and chip stocks and trade policy. The top story: Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations. Of today's top 10 stories, 7 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "bottomLine": "The biggest themes right now are interest rates, inflation and trade policy. The top story: Euro zone inflation eases from three-year high, but rate hike still looms. Of today's top 10 stories, 4 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
   "coverage": "Pre-market, Tue Dec 1",
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T07:46:20Z",
+  "generatedAt": "2026-12-01T10:13:47Z",
   "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.6% in the last session. Of today's top 10 stories, 7 lean bullish and 3 lean bearish.",
+  "moodReason": "The S&P 500 rose 0.6% in the last session. Of today's top 10 stories, 4 lean bullish and 5 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -28,8 +28,8 @@
     },
     {
       "asset": "VIX",
-      "change": "-7.8% Mon",
-      "value": "21.96"
+      "change": "-2.7% Tue",
+      "value": "21.36"
     },
     {
       "asset": "10Y yield",
@@ -38,13 +38,13 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "+2.1% Mon",
-      "value": "$84.10"
+      "change": "+1.2% Mon",
+      "value": "$83.35"
     },
     {
       "asset": "Bitcoin",
-      "change": "+1.7% Mon",
-      "value": "$60,563"
+      "change": "+2.4% Mon",
+      "value": "$60,971"
     }
   ],
   "source": "free-agent",
@@ -53,21 +53,18 @@
       "affected": [
         "S&P 500",
         "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors",
-        "Energy"
+        "Financials"
       ],
       "effect": "bearish",
-      "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "headline": "Euro zone inflation eases from three-year high, but rate hike still looms",
       "impact": "high",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
         }
       ],
-      "what": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+      "what": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
@@ -90,42 +87,20 @@
     },
     {
       "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/move-over-nvidia-top-wall-street-bank-thinks-best-ai-stock-buy-now"
-        }
-      ],
-      "what": "Morgan Stanley removed its \"top pick\" designation from Nvidia in November due to its stop-loss policy.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
         "S&P 500",
-        "Industrials",
-        "Nasdaq",
-        "Semiconductors"
+        "Treasuries"
       ],
       "effect": "bullish",
-      "headline": "Nvidia names new compliance chief role reporting to Jensen Huang",
+      "headline": "Eurozone inflation slows to 3.7% in November, below forecast",
       "impact": "medium",
       "sources": [
         {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4677614-eurozone-inflation-slows-to-37-in-november-below-forecast?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
         }
       ],
-      "what": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+      "what": "Eurozone inflation slows to 3.7% in November, below forecast.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
     },
     {
       "affected": [
@@ -146,41 +121,89 @@
     },
     {
       "affected": [
-        "MU",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
+        "S&P 500",
+        "Treasuries",
+        "Financials"
       ],
-      "effect": "bullish",
-      "headline": "Should You Buy Micron Stock Before Dec. 9?",
+      "effect": "bearish",
+      "headline": "Stocks Could Soon Get a Whole Lot Cheaper",
       "impact": "medium",
       "sources": [
         {
           "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/should-you-buy-micron-stock-dec-9-0"
+          "url": "https://www.nasdaq.com/articles/stocks-could-soon-get-whole-lot-cheaper"
         }
       ],
-      "what": "Micron's share buyback restrictions from the CHIPS Act are set to expire on Dec. 9.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "The Fed is likely to raise rates at its next meeting, and there could be more increases next year.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
         "NVDA",
-        "Nasdaq",
-        "Semiconductors",
         "S&P 500"
       ],
+      "effect": "bearish",
+      "headline": "Prediction: This Is Where Nvidia Stock Will Go From Here",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/prediction-where-nvidia-stock-will-go-here"
+        }
+      ],
+      "what": "Nvidia's sales are growing fast, but its outlook for next quarter's margin is lower.",
+      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "neutral",
+      "headline": "CAC 40 Modestly Higher Ahead Of Eurozone Inflation Data",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/cac-40-modestly-higher-ahead-eurozone-inflation-data"
+        }
+      ],
+      "what": "(RTTNews) - French stocks were moving higher on Tuesday after ending little changed in the previous session.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Rate sensitive stocks"
+      ],
       "effect": "bullish",
-      "headline": "CNBC's The China Connection newsletter: World after Nvidia",
+      "headline": "Treasury yields inch higher as investors await jobs data",
       "impact": "medium",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html"
+          "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
         }
       ],
-      "what": "China's artificial intelligence companies now have greater urgency to adhere to Beijing's self-sufficiency push.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.",
+      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
+    },
+    {
+      "affected": [
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/black-friday-2026-spending-just-hit-record-high-3-stocks-buy-now-profit-trend"
+        }
+      ],
+      "what": "Black Friday sales climbed 6% year over year to a new record.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     },
     {
       "affected": [
@@ -198,40 +221,6 @@
       ],
       "what": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
       "why": "Results and outlook from MU move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "COST",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html"
-        }
-      ],
-      "what": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
-      "why": "Results and outlook from COST move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "Energy",
-        "Oil"
-      ],
-      "effect": "bullish",
-      "headline": "ONE Gas Raises Long-Term Earnings Growth Outlook To 6%-8%; Issues FY27 Guidance",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/one-gas-raises-long-term-earnings-growth-outlook-6-8-issues-fy27-guidance"
-        }
-      ],
-      "what": "(RTTNews) - ONE Gas, Inc. (OGS), a natural gas distribution company issued its 2027 financial guidance and updated its five-year growth outlook, raising its long-term adjusted earnings per share growth target to 6% to 8% from the previous range of 5% to 7%.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     }
   ],
   "watch": []
