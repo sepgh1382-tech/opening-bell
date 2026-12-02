@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, trade policy and earnings. The top story: Euro zone inflation eases from three-year high, but rate hike still looms. Of today's top 10 stories, 3 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "bottomLine": "The biggest themes right now are trade policy, interest rates and earnings. The top story: Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China. Of today's top 10 stories, 4 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
   "coverage": "Pre-market, Wed Dec 2",
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T11:49:13Z",
+  "generatedAt": "2026-12-02T14:29:04Z",
   "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.8% in the last session. Of today's top 10 stories, 3 lean bullish and 4 lean bearish.",
+  "moodReason": "The S&P 500 rose 0.8% in the last session. Of today's top 10 stories, 4 lean bullish and 3 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -28,44 +28,50 @@
     },
     {
       "asset": "VIX",
-      "change": "+1.9% Wed",
-      "value": "19.63"
+      "change": "+0.3% Wed",
+      "value": "19.32"
     },
     {
       "asset": "10Y yield",
-      "change": "+13 bp Tue",
-      "value": "5.05%"
+      "change": "+1 bp Wed",
+      "value": "5.07%"
     },
     {
       "asset": "Oil (WTI)",
-      "change": "+1.3% Tue",
-      "value": "$87.51"
+      "change": "+1.2% Tue",
+      "value": "$87.47"
     },
     {
       "asset": "Bitcoin",
-      "change": "+0.5% Tue",
-      "value": "$59,943"
+      "change": "-0.4% Tue",
+      "value": "$59,378"
     }
   ],
   "source": "free-agent",
   "stories": [
     {
       "affected": [
+        "NVDA",
         "S&P 500",
-        "Treasuries",
-        "Financials"
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
       ],
       "effect": "bearish",
-      "headline": "Euro zone inflation eases from three-year high, but rate hike still looms",
-      "impact": "high",
+      "headline": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+      "impact": "medium",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+        },
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
         }
       ],
-      "what": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+      "what": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
     },
     {
       "affected": [
@@ -87,45 +93,6 @@
     },
     {
       "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Rate sensitive stocks"
-      ],
-      "effect": "bearish",
-      "headline": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html"
-        }
-      ],
-      "what": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "S&P 500",
-        "Industrials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-        }
-      ],
-      "what": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
-    },
-    {
-      "affected": [
         "Nasdaq",
         "Semiconductors",
         "S&P 500"
@@ -144,58 +111,39 @@
     },
     {
       "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "bearish",
+      "headline": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "U.S. businesses created 76,000 new jobs in November, ADP said, reflecting a modest increase in hiring this year that paints a picture of a stable but somewhat sluggish labor market.",
+      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
+    },
+    {
+      "affected": [
         "NVDA",
         "Nasdaq",
         "Semiconductors",
         "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+      "headline": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
       "impact": "medium",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+          "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html"
         }
       ],
-      "what": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
+      "what": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "BRK.B",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Is Berkshire Hathaway Stock a Buy, Sell, or Hold After Rising 15% in 2026 While the Nasdaq Fell Into a Correction?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/berkshire-hathaway-stock-buy-sell-or-hold-after-rising-15-2026-while-nasdaq-fell"
-        }
-      ],
-      "what": "The recent sell-off led by AI stocks isn’t like other recent corrections.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries"
-      ],
-      "effect": "bullish",
-      "headline": "German DAX Rises 0.41% On Positive Economic Data",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/german-dax-rises-041-positive-economic-data"
-        }
-      ],
-      "what": "(RTTNews) - German stocks gained some ground in positive territory on Wednesday, extending previous session's gains, amid easing concerns about Eurozone inflation.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
     },
     {
       "affected": [
@@ -218,21 +166,70 @@
     },
     {
       "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
+        "S&P 500",
+        "Treasuries"
       ],
-      "effect": "bearish",
-      "headline": "Why Warren Buffett’s death is a pivotal moment for a stock market caught between ‘gambling’ and artificial intelligence",
+      "effect": "neutral",
+      "headline": "Private companies added 76,000 jobs in November, close to expectations",
       "impact": "low",
       "sources": [
         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
         }
       ],
-      "what": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "bullish",
+      "headline": "U.S. Private Sector Employment Climbs Roughly In Line With Estimates In November",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/us-private-sector-employment-climbs-roughly-line-estimates-november"
+        }
+      ],
+      "what": "(RTTNews) - A report released by payroll processor ADP on Wednesday showed private sector employment increased roughly in line with economist estimates in the month of November.",
+      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
+    },
+    {
+      "affected": [
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Canadian Equities Set For Higher Open Amid Earnings Gains",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/canadian-equities-set-higher-open-amid-earnings-gains"
+        }
+      ],
+      "what": "(RTTNews) - Canadian shares may open higher on Wednesday, reacting to fairly strong quarterly earnings from Bank of Montreal and Bank of Novascotia, and firm commodity prices.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "bearish",
+      "headline": "China restricts exports of humanoid robots, and underlying tech",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+        }
+      ],
+      "what": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
     }
   ],
   "watch": []
