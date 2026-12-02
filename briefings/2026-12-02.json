@@ -1,243 +1,96 @@
 {
-  "bottomLine": "The biggest themes right now are trade policy, interest rates and AI and chip stocks. The top story: Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China. Of today's top 10 stories, 3 lean bullish and 2 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Market hours, updated 11:02 a.m. CT, Wed Dec 2",
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T17:02:41Z",
+  "generatedAt": "2026-12-02T22:40:00Z",
+  "coverage": "After close, Wed Dec 2",
   "mood": "mixed",
-  "moodReason": "The S&P 500 fell 0.1% so far today. Of today's top 10 stories, 3 lean bullish and 2 lean bearish.",
+  "moodReason": "Major indexes ended mixed, with the S&P 500 essentially flat and the Dow up while the Nasdaq fell. Rising Treasury yields above 5% and a widely expected Fed rate hike on Dec 9 are a headwind for stocks.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "-0.1% Wed",
-      "value": "7,399.08"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "-0.7% Wed",
-      "value": "24,634.58"
-    },
-    {
-      "asset": "Dow",
-      "change": "+0.7% Wed",
-      "value": "51,290.11"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "+0.5% Wed",
-      "value": "2,779.86"
-    },
-    {
-      "asset": "VIX",
-      "change": "-2.3% Wed",
-      "value": "18.81"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "+2 bp Wed",
-      "value": "5.07%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "+0.2% Tue",
-      "value": "$86.61"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "-0.1% Tue",
-      "value": "$59,585"
-    }
+    {"asset": "S&P 500", "value": "7,401.26", "change": "-0.04%"},
+    {"asset": "Dow Jones", "value": "51,257.32", "change": "+0.6%"},
+    {"asset": "Nasdaq Composite", "value": "24,689.01", "change": "-0.4%"},
+    {"asset": "Russell 2000", "value": "2,781.24", "change": "+0.55%"},
+    {"asset": "10-year Treasury yield", "value": "5.08%", "change": "+2 bps"},
+    {"asset": "Brent crude", "value": "$95.33", "change": "+0.6%"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "NVDA",
-        "S&P 500",
-        "Industrials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Fed expected to raise rates at its Dec 9 meeting",
+      "what": "The fed funds target range is 3.75% to 4%, and a quarter-point increase is widely expected when the Fed announces its decision on Wed Dec 9. Traders have largely priced in the hike, with some market odds cited near 94%.",
       "effect": "bearish",
-      "headline": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "Financials", "Rate-sensitive growth stocks"],
+      "why": "Higher short-term rates raise borrowing costs and tend to pressure equity valuations, especially for growth stocks.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-        },
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
-        }
-      ],
-      "what": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+        {"title": "Que.com", "url": "https://que.com/stocks-kick-off-december-with-a-strong-rally-as-ai-stocks-rebound-while-traders-now-bet-the-fed-will-hike-rates-next-week/"},
+        {"title": "CNBC", "url": "https://cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "neutral",
-      "headline": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
-        }
-      ],
-      "what": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216"
-        },
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4678786-us-subpoenas-nvidia-in-chip-smuggling-investigations-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html"
-        }
-      ],
-      "what": "Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries"
-      ],
+      "headline": "Nvidia falls after congressional criticism of Jensen Huang",
+      "what": "Nvidia shares fell about 3%, ending a three-day winning streak. Lawmakers criticized CEO Jensen Huang after a 12-hour closed-door testimony on Tue, and he is set to appear before the Senate Banking Committee on Thu Dec 3.",
       "effect": "bearish",
-      "headline": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["NVDA", "Semiconductors", "Nasdaq Composite"],
+      "why": "Nvidia is one of the largest index weights and a bellwether for AI spending, so its moves pull the Nasdaq and chip stocks.",
       "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "U.S. businesses created 76,000 new jobs in November, ADP said, reflecting a modest increase in hiring this year that paints a picture of a stable but somewhat sluggish labor market.",
-      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
+        {"title": "Kitco", "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"},
+        {"title": "AP via BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"}
+      ]
     },
     {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "impact": "medium",
+      "headline": "10-year Treasury yield back above 5%",
+      "what": "The 10-year yield rose to about 5.08% on Dec 2, up from about 4.85% before Thanksgiving. The 2-year yield was near 4.84% on Dec 1, and the 30-year yield was about 5.41%. Yields had risen after strong jobs data on Dec 1.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Utilities", "Homebuilders", "Gold", "Bitcoin"],
+      "why": "Higher long-term yields raise discount rates for stocks and make bonds more competitive, which tends to weigh on equity valuations.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html"
-        }
-      ],
-      "what": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "CNBC", "url": "https://cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"},
+        {"title": "AP via BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"}
+      ]
     },
     {
-      "affected": [
-        "AMZN",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Money rotates from tech into defensive sectors",
+      "what": "The Dow rose about 0.6% to 51,257 while the Nasdaq fell 0.4%. Healthcare and utilities led, and some reports framed the day as investors pulling back from AI-linked tech.",
       "effect": "neutral",
-      "headline": "Amazon releases open-weight AI model as potential China crackdown looms",
       "impact": "medium",
+      "affected": ["Healthcare", "Utilities", "Technology", "Dow Jones"],
+      "why": "A shift away from high-multiple tech into defensive sectors signals investors want lower volatility as yields rise and the Fed tightens.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
-        }
-      ],
-      "what": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"},
+        {"title": "Vista Partners", "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"}
+      ]
     },
     {
-      "affected": [
-        "GOOGL",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT",
-      "impact": "low",
+      "headline": "Oil rises as Brent holds near $95 amid Middle East tensions",
+      "what": "Brent crude rose 0.6% to $95.33 a barrel. One market report said oil and stocks eased late in the session on reports of intensifying US and Iran fighting near the Strait of Hormuz.",
+      "effect": "bearish",
+      "impact": "medium",
+      "affected": ["Energy", "Airlines", "Consumer discretionary", "S&P 500"],
+      "why": "Higher crude adds to inflation pressure, which supports the case for further Fed tightening, and it raises costs for transport-heavy sectors.",
       "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/former-google-chief-scientist-jeff-dean-raises-12-billion-for-ai-startup--ft-5062143"
-        }
-      ],
-      "what": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "AP via BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"},
+        {"title": "Investrade", "url": "https://investrade.com/market-review-december-02-2026/"}
+      ]
     },
     {
-      "affected": [
-        "GOOGL",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Google to invest $17 billion in new Georgia data center campus",
+      "headline": "Salesforce, MongoDB and Macy's shares fall on results and guidance",
+      "what": "Salesforce dropped about 10% in extended trading after a weak forecast. MongoDB and Macy's also fell sharply after their reports.",
+      "effect": "bearish",
       "impact": "low",
+      "affected": ["CRM", "MDB", "M", "Software", "Retail"],
+      "why": "Weak guidance from large software names signals softer enterprise spending, which can weigh on the software sector.",
       "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/google-to-invest-17-billion-in-new-data-center-campus-in-georgia-5062096"
-        }
-      ],
-      "what": "Google to invest $17 billion in new Georgia data center campus.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Is Okta a Buy After Its Q3 Report?",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/okta-buy-after-its-q3-report"
-        }
-      ],
-      "what": "Okta's fiscal third-quarter revenue rose 12% to $834 million and adjusted earnings beat estimates, yet shares fell as much as 8.6% in after-hours trading.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+        {"title": "Vista Partners", "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Thu 12/3", "item": "Jensen Huang testifies before the Senate Banking Committee"},
+    {"when": "Fri 12/4", "item": "Rocket Companies joins the S&P 500 before the open"},
+    {"when": "Tue 12/8", "item": "Earnings from AutoZone, Synopsys, Casey's and lululemon"},
+    {"when": "Wed 12/9", "item": "Fed decision, with a quarter-point hike widely expected"},
+    {"when": "Thu 12/10", "item": "November CPI report, released 8:30 AM Eastern"}
+  ],
+  "bottomLine": "US stocks finished mixed, with the S&P 500 flat near 7,401 and the Nasdaq weighed down by Nvidia. The bigger pressure is the bond market, where the 10-year yield is back above 5% and a Fed rate hike on Dec 9 looks largely priced in. Investors are shifting toward defensive sectors while they wait for the Fed decision and the November CPI report on Dec 10."
 }
