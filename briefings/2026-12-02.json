@@ -1,0 +1,239 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, trade policy and earnings. The top story: Euro zone inflation eases from three-year high, but rate hike still looms. Of today's top 10 stories, 3 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Wed Dec 2",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T11:49:13Z",
+  "mood": "bullish",
+  "moodReason": "The S&P 500 rose 0.8% in the last session. Of today's top 10 stories, 3 lean bullish and 4 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "+0.8% Tue",
+      "value": "7,404.20"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "+1.3% Tue",
+      "value": "24,800.05"
+    },
+    {
+      "asset": "Dow",
+      "change": "+0.2% Tue",
+      "value": "50,935.33"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "+0.5% Tue",
+      "value": "2,766.06"
+    },
+    {
+      "asset": "VIX",
+      "change": "+1.9% Wed",
+      "value": "19.63"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+13 bp Tue",
+      "value": "5.05%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "+1.3% Tue",
+      "value": "$87.51"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "+0.5% Tue",
+      "value": "$59,943"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "Euro zone inflation eases from three-year high, but rate hike still looms",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+        }
+      ],
+      "what": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "neutral",
+      "headline": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
+        }
+      ],
+      "what": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Rate sensitive stocks"
+      ],
+      "effect": "bearish",
+      "headline": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html"
+        }
+      ],
+      "what": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "S&P 500",
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "neutral",
+      "headline": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+        }
+      ],
+      "what": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html"
+        }
+      ],
+      "what": "Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+        }
+      ],
+      "what": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "BRK.B",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Is Berkshire Hathaway Stock a Buy, Sell, or Hold After Rising 15% in 2026 While the Nasdaq Fell Into a Correction?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/berkshire-hathaway-stock-buy-sell-or-hold-after-rising-15-2026-while-nasdaq-fell"
+        }
+      ],
+      "what": "The recent sell-off led by AI stocks isn’t like other recent corrections.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "bullish",
+      "headline": "German DAX Rises 0.41% On Positive Economic Data",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/german-dax-rises-041-positive-economic-data"
+        }
+      ],
+      "what": "(RTTNews) - German stocks gained some ground in positive territory on Wednesday, extending previous session's gains, amid easing concerns about Eurozone inflation.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
+        "AMZN",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Amazon releases open-weight AI model as potential China crackdown looms",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+        }
+      ],
+      "what": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Why Warren Buffett’s death is a pivotal moment for a stock market caught between ‘gambling’ and artificial intelligence",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    }
+  ],
+  "watch": []
+}
