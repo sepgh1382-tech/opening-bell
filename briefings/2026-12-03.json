@@ -1,235 +1,108 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, earnings and AI and chip stocks. The top story: The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?. Of today's top 10 stories, 2 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Market hours, updated 9:53 a.m. CT, Thu Dec 3",
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T15:53:24Z",
+  "generatedAt": "2026-12-03T16:53:48Z",
+  "coverage": "Pre-market, Thu Dec 3",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 0.4% so far today. Of today's top 10 stories, 2 lean bullish and 4 lean bearish.",
+  "moodReason": "The 10-year Treasury yield is above 5% and a Fed rate hike on Dec 9 is largely priced in. Nasdaq and Nvidia slipped on Dec 2, and crypto is under pressure, though the Dow extended its winning streak.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "-0.4% Thu",
-      "value": "7,375.05"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "+0.0% Thu",
-      "value": "24,689.26"
-    },
-    {
-      "asset": "Dow",
-      "change": "-0.6% Thu",
-      "value": "50,953.14"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "-0.4% Thu",
-      "value": "2,768.73"
-    },
-    {
-      "asset": "VIX",
-      "change": "+6.3% Thu",
-      "value": "19.54"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "-2 bp Thu",
-      "value": "5.06%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "-2.3% Wed",
-      "value": "$84.98"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "-7.2% Wed",
-      "value": "$54,616"
-    }
+    {"asset": "S&P 500", "value": "7,401.26", "change": "-0.04%"},
+    {"asset": "Dow Jones", "value": "51,257.32", "change": "+0.63%"},
+    {"asset": "Nasdaq Composite", "value": "24,689.01", "change": "-0.45%"},
+    {"asset": "Russell 2000", "value": "2,781.24", "change": "+0.55%"},
+    {"asset": "10-year Treasury yield", "value": "5.07%", "change": "+1 bp"},
+    {"asset": "WTI crude (late session)", "value": "$86.99", "change": "late session"},
+    {"asset": "Gold (late session)", "value": "$3,659.70", "change": "+1.5%"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
+      "headline": "Traders price a Fed rate hike at the Dec 9 meeting",
+      "what": "Fed funds futures and CME FedWatch show traders assigning roughly 90 to 94 percent odds to a 25 basis point hike at the Dec 8 to 9 meeting. Sources differ on the exact figure.",
       "effect": "bearish",
-      "headline": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
       "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "Rate-sensitive growth stocks", "Homebuilders"],
+      "why": "Higher short-term rates raise borrowing costs and pressure equity valuations, especially for long-duration growth stocks.",
       "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The U.S. stock market has rebounded after a huge selloff and the economy is growing at a surprisingly fast pace.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/economist-steve-hanke-warns-fed-043505106.html"},
+        {"title": "Investing.com", "url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5064006"}
+      ]
     },
     {
-      "affected": [
-        "CRM",
-        "S&P 500"
-      ],
+      "headline": "10-year Treasury yield holds above 5% ahead of jobs data",
+      "what": "The 10-year yield traded around 5.07 to 5.08 percent on Dec 2, up slightly on the day, as stronger economic data and higher oil prices kept bond markets cautious.",
       "effect": "bearish",
-      "headline": "Salesforce tumbles on gloomy outlook, drags down software stocks",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "Utilities", "Real estate"],
+      "why": "A yield above 5 percent raises the discount rate used to value stocks and makes bonds a competitive alternative to equities.",
       "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/salesforce-tumbles-snowflake-surges-as-investors-weigh-ai-payoffs-5064446"
-        }
-      ],
-      "what": "Salesforce tumbles on gloomy outlook, drags down software stocks.",
-      "why": "Results and outlook from CRM move its shares and can set the tone for its sector."
+        {"title": "CNBC", "url": "https://www.cnbc.com/amp/2026/12/02/treasury-yields-bonds-fed.html"},
+        {"title": "Forbes Advisor", "url": "https://www.forbes.com/advisor/investing/treasury-rates/"}
+      ]
     },
     {
-      "affected": [
-        "GOOGL",
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "Ex-Div Reminder for Alphabet (GOOG)",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/ex-div-reminder-alphabet-goog"
-        }
-      ],
-      "what": "Looking at the universe of stocks we cover at Dividend Channel, on 12/7/26, Alphabet Inc (Symbol: GOOG) will trade ex-dividend, for its quarterly dividend of $0.22, payable on 12/14/26. As a percentage of GOOG's recent stock price of $286.61, this dividend works out to approxim",
-      "why": "Results and outlook from GOOGL move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Nvidia slides after Jensen Huang testimony on China chip diversion",
+      "what": "Huang told lawmakers in a closed-door House interview that some Nvidia chips had been diverted to China. Nvidia shares fell roughly 2 to 3 percent on Dec 2, and Huang is scheduled to testify before the Senate Banking Committee on Dec 3.",
       "effect": "bearish",
-      "headline": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
       "impact": "medium",
+      "affected": ["NVDA", "Semiconductors", "Nasdaq Composite"],
+      "why": "Nvidia is one of the largest index weights, so its moves influence the Nasdaq and AI-linked stocks. Export enforcement risk adds to uncertainty about China sales.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
-        }
-      ],
-      "what": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"},
+        {"title": "Fortune", "url": "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/"}
+      ]
     },
     {
-      "affected": [
-        "CRM",
-        "TGT",
-        "S&P 500"
-      ],
+      "headline": "November jobs report due Friday, Dec 4",
+      "what": "Economists expect payrolls to slow from October's 165,000 to roughly 87,500 to 90,000, with the unemployment rate near 4.1 percent. The report lands at 8:30 a.m. ET.",
       "effect": "neutral",
-      "headline": "We’re cutting our Salesforce price target after good, but not perfect guidance",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "Treasury yields", "Financials", "Small caps"],
+      "why": "A hot report would strengthen hike expectations and push yields higher. A soft report could ease pressure on yields, though it could also raise growth concerns.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html"
-        }
-      ],
-      "what": "What makes Salesforce stock so incredibly frustrating is that the quarter was actually pretty good.",
-      "why": "Results and outlook from CRM move its shares and can set the tone for its sector."
+        {"title": "Admiral Markets", "url": "https://admiralmarkets.com/analytics/traders-blog/nonfarm-payrolls-december-4-2026-preview"},
+        {"title": "Morningstar", "url": "https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring"}
+      ]
     },
     {
-      "affected": [
-        "MU",
-        "GS",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "Micron’s stock is now a ‘buy’, and more of Goldman Sachs’s new calls on the chip sector",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "MSFT",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
-        }
-      ],
-      "what": "Corporate employees across the economy should expect more frequent buyout offers as AI rebalances workforce economics. Microsoft is leading the way.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "Bitcoin",
-        "Crypto stocks",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html"
-        }
-      ],
-      "what": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "CRM",
-        "S&P 500"
-      ],
+      "headline": "Oil stays high as Strait of Hormuz tanker incidents continue",
+      "what": "Brent crude traded near $95 to $96 a barrel on Dec 2 after tanker incidents in the Strait of Hormuz, while WTI settled in the high $80s late in the session.",
       "effect": "bearish",
-      "headline": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
       "impact": "medium",
+      "affected": ["Energy", "Airlines", "Consumer discretionary", "Inflation expectations"],
+      "why": "Elevated oil feeds inflation expectations, which keeps the Fed leaning toward hikes and squeezes margins for transport and consumer companies.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
-        }
-      ],
-      "what": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
-      "why": "Results and outlook from CRM move its shares and can set the tone for its sector."
+        {"title": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed"},
+        {"title": "TalkMarkets", "url": "https://talkmarkets.com/article/yields-above-5-and-96-oil-split-the-market-in-two-092948"}
+      ]
     },
     {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
-      "impact": "medium",
+      "headline": "Bitcoin weakens below $60,000 with ETF outflows",
+      "what": "Bitcoin traded near $59,500 on Dec 2 and struggled to recover $60,000. US spot Bitcoin ETFs logged a 10th straight session of redemptions, about $4.18 billion in total. Reports of a sharper drop on Dec 3 were not confirmed at the time of writing.",
+      "effect": "bearish",
+      "impact": "low",
+      "affected": ["Bitcoin", "Crypto equities", "Bitcoin ETFs"],
+      "why": "Crypto selling can spill into risk appetite and speculative tech stocks, and it is a sentiment gauge for liquidity-sensitive assets.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html"
-        }
-      ],
-      "what": "Snowflake is expanding in artificial intelligence, and it's bringing its software to the Oracle cloud next.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+        {"title": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/crypto-market-today-dec-2-bitcoin-ethereum-and-solana-face-renewed-pressure-is-another-crypto-sell-off-coming/"},
+        {"title": "CoinMarketCap", "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026"}
+      ]
+    },
+    {
+      "headline": "Dow extends winning streak as money rotates out of mega-cap tech",
+      "what": "The Dow rose 0.63 percent to 51,257.32 on Dec 2, its seventh straight gain. The S&P 500 slipped 0.04 percent and the Nasdaq Composite fell 0.45 percent, with buyers moving into healthcare and blue-chip names.",
+      "effect": "neutral",
+      "impact": "low",
+      "affected": ["Dow Jones", "Healthcare", "Mega-cap tech"],
+      "why": "The rotation shows investors trimming mega-cap tech while defensive and value names hold up, which can narrow market breadth.",
+      "sources": [
+        {"title": "Atlas Stocks", "url": "https://www.atlas-stocks.com/calendar/market/us/after-close/2026-12-02"},
+        {"title": "Investrade", "url": "https://investrade.com/market-review-december-02-2026/"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Thu 12/3", "item": "Jensen Huang testifies before the Senate Banking Committee"},
+    {"when": "Fri 12/4", "item": "November jobs report at 8:30 a.m. ET"},
+    {"when": "Wed 12/9", "item": "Fed rate decision after the Dec 8 to 9 meeting"}
+  ],
+  "bottomLine": "Stocks are caught between a strong economy and a tightening Fed. A rate hike looks largely priced in, but a 5 percent 10-year yield and oil near $90 or above keep pressure on valuations. Friday's jobs report and the Dec 9 decision are the next big tests for the market."
 }
