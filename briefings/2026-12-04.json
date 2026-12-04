@@ -1,0 +1,238 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, earnings and bond yields. The top story: Trump says he received phone call from Warsh ahead of Fed meeting. Of today's top 10 stories, 1 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Fri Dec 4",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T09:58:09Z",
+  "mood": "mixed",
+  "moodReason": "The S&P 500 rose 0.1% in the last session. Of today's top 10 stories, 1 lean bullish and 4 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "+0.1% Thu",
+      "value": "7,405.98"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "+0.3% Thu",
+      "value": "24,773.02"
+    },
+    {
+      "asset": "Dow",
+      "change": "-0.2% Thu",
+      "value": "51,156.87"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "-0.1% Thu",
+      "value": "2,778.70"
+    },
+    {
+      "asset": "VIX",
+      "change": "+14.1% Fri",
+      "value": "21.06"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+0 bp Thu",
+      "value": "5.08%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "-1.7% Thu",
+      "value": "$82.96"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "-4.5% Thu",
+      "value": "$50,396"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "neutral",
+      "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+        }
+      ],
+      "what": "Trump said the pair discussed the economy and the labor market.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Trump Just Threatened a \"Tremendous Tax\" on Data Centers Built Overseas. 2 Industrial Stocks That Win if They All Come Home.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/trump-just-threatened-tremendous-tax-data-centers-built-overseas-2-industrial-stocks-win"
+        }
+      ],
+      "what": "Generac and Eaton have revenue streams that are diversified beyond data centers.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+        }
+      ],
+      "what": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "European Shares Drift Lower As AI Doubts Hit Tech Stocks",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/european-shares-drift-lower-ai-doubts-hit-tech-stocks"
+        }
+      ],
+      "what": "(RTTNews) - European stocks were moving lower on Friday, with technology stocks coming under heavy selling pressure after the Wall Street Journal reported OpenAI is falling behind internal targets it set for fourth-quarter revenue.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Could Buying SpaceX Stock for Your Kids Today Set Them Up for Life?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/could-buying-spacex-stock-your-kids-today-set-them-life"
+        }
+      ],
+      "what": "SpaceX grew revenue by 161% last quarter and has its sights set on unleashing data centers in space.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "Treasuries",
+        "Rate sensitive stocks",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Asian Shares Mostly Lower Amid AI Worries",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/asian-shares-mostly-lower-amid-ai-worries"
+        }
+      ],
+      "what": "(RTTNews) - Asian stocks gave up early gains to end mostly lower on Friday due to extreme volatility in the artificial intelligence trade in the face of rising bond yields and concerns over Nvidia's compliance practices and corporate governance.",
+      "why": "Rising yields make stocks look less attractive next to bonds and raise borrowing costs; falling yields do the opposite."
+    },
+    {
+      "affected": [
+        "Private: OpenAI",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Nasdaq futures slide 2.1% as OpenAI report sparks fresh doubts over AI returns",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957"
+        }
+      ],
+      "what": "Nasdaq futures slide 2.1% as OpenAI report sparks fresh doubts over AI returns.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Private: OpenAI",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        }
+      ],
+      "what": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+      "why": "Results and outlook from Private: OpenAI move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Is Nvidia Still a Millionaire-Maker Stock?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/nvidia-still-millionaire-maker-stock-0"
+        }
+      ],
+      "what": "Nvidia's stock has dropped about 36% from its October highs, but its chips remain essential for AI data centers.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    }
+  ],
+  "watch": []
+}
