@@ -1,241 +1,95 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, inflation and the job market. The top story: Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates. Of today's top 10 stories, 2 lean bullish and 6 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Weekend edition, week of Nov 30 to Dec 4",
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T21:16:58Z",
+  "generatedAt": "2026-12-06T22:27:16Z",
+  "coverage": "Weekend edition, week of Nov 30 to Dec 4, and week ahead Dec 7 to 11",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 0.0% over the past week. Of today's top 10 stories, 2 lean bullish and 6 lean bearish.",
+  "moodReason": "Stocks sold off on Friday after a surprise drop in November payrolls and a slide in AI and chip stocks, and the S&P 500 finished the week roughly flat. With a quarter-point Fed hike widely expected on Dec 9 and the 10-year Treasury yield still near 5 percent, the risks for the coming week lean to the downside.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "-0.0% wk",
-      "value": "7,297.07"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "+0.2% wk",
-      "value": "24,186.78"
-    },
-    {
-      "asset": "Dow",
-      "change": "-0.0% wk",
-      "value": "50,760.79"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "+0.8% wk",
-      "value": "2,772.91"
-    },
-    {
-      "asset": "VIX",
-      "change": "-9.0% wk",
-      "value": "21.67"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "+9 bp wk",
-      "value": "5.02%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "+0.1% wk",
-      "value": "$83.15"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "-22.4% wk",
-      "value": "$46,549"
-    }
+    {"asset": "S&P 500", "value": "7,297.07", "change": "-1.5%"},
+    {"asset": "Nasdaq Composite", "value": "24,186.78", "change": "-2.4%"},
+    {"asset": "Dow Jones", "value": "50,760.79", "change": "-0.8%"},
+    {"asset": "10-year Treasury yield", "value": "5.01%", "change": "-0.06 pts"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "November payrolls fall by 6,000 jobs, far below expectations",
+      "what": "US employers cut 6,000 jobs in November, against economists' expectations of a gain of 90,000. The report landed on Friday and pushed stocks lower into the close.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "Dow Jones", "cyclical sectors"],
+      "why": "A shrinking payroll count raises recession fears, which weighs on earnings expectations. It also complicates the Fed's plan to raise rates, since the labor market is now weaker while inflation pressure is still a concern.",
+      "sources": [
+        {"title": "AP via AJC", "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"}
+      ]
+    },
+    {
+      "headline": "AI and chip stocks sell off on Nvidia filing delay and OpenAI revenue report",
+      "what": "Nvidia fell nearly 8 percent on a report it would miss its quarterly 10-Q filing deadline. A Wall Street Journal report said OpenAI ended November about 20 percent below its internal fourth-quarter revenue target. Broadcom fell 7.9 percent and AMD fell 8 percent.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["Nvidia", "Broadcom", "AMD", "CoreWeave", "Nasdaq Composite", "semiconductors"],
+      "why": "AI names carry a large share of index weight and of recent index gains, so doubts about AI revenue and a delayed Nvidia filing hit the Nasdaq hard. Supplier exposure to OpenAI's large computing commitments adds to the concern.",
+      "sources": [
+        {"title": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"},
+        {"title": "The Motley Fool", "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/"},
+        {"title": "IBTimes", "url": "https://www.ibtimes.com/nvidia-stock-falls-after-possible-sec-filing-delay-3810517"}
+      ]
+    },
+    {
+      "headline": "Markets expect a quarter-point Fed rate hike at the Dec 9 decision",
+      "what": "Market commentary ahead of the week says the Fed is expected to raise rates by 25 basis points when it announces its decision on Wednesday, Dec 9, with new economic projections released alongside it.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "regional banks", "homebuilders", "rate-sensitive growth stocks"],
+      "why": "A hike that is already priced in is unlikely to surprise on its own, so the reaction will depend on the guidance and the 2027 projections. Higher borrowing costs weigh most on long-duration growth stocks.",
+      "sources": [
+        {"title": "CoinCentral", "url": "https://coincentral.com/the-week-ahead-sp-500-faces-critical-test-as-fed-decision-cpi-and-ai-earnings-take-centre-stage/"},
+        {"title": "FINVIZ", "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"}
+      ]
+    },
+    {
+      "headline": "Long-dated Treasury yields stay near 5 percent",
+      "what": "The 10-year Treasury yield eased to 5.01 percent on Friday from 5.07 percent just before the jobs report, still close to the 5 percent level it has held in recent sessions.",
+      "effect": "bearish",
+      "impact": "medium",
+      "affected": ["Treasuries", "utilities", "real estate", "S&P 500"],
+      "why": "Yields near 5 percent give investors a competing return to stocks and keep pressure on valuations, especially for companies whose earnings are far in the future.",
+      "sources": [
+        {"title": "AP via AJC", "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"}
+      ]
+    },
+    {
+      "headline": "Industrials lead the week while financials trail",
+      "what": "The Industrials sector ETF (XLI) rose about 3.1 percent over the week ended Dec 4, making it the strongest sector, while financials were among the weakest in the S&P 500.",
       "effect": "bullish",
-      "headline": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-      "impact": "high",
+      "impact": "medium",
+      "affected": ["Industrials", "XLI", "Financials"],
+      "why": "The rotation shows investors still finding pockets of strength outside AI, even as the broad index went nowhere over the week. It also suggests a narrower market under the surface.",
       "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Premarket Daily", "url": "https://premarketdaily.com/2026/12/05/week-in-review-industrials-surge-while-financials-lead-sp-500-losers/"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors",
-        "Energy"
-      ],
-      "effect": "bearish",
-      "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
-        }
-      ],
-      "what": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
-        }
-      ],
-      "what": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
+      "headline": "Broad market ends the week roughly flat despite Friday's drop",
+      "what": "The S&P 500 closed Friday at 7,297.07, almost unchanged from its late-November level, after a steep AI-led selloff erased earlier weekly gains. Most US stocks still rose on the day, according to AP.",
       "effect": "neutral",
-      "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
-      "impact": "high",
+      "impact": "low",
+      "affected": ["S&P 500", "Nasdaq Composite", "breadth"],
+      "why": "A flat week with a sharp late drop points to a market that is steady in aggregate but fragile at the top. Next week's Fed decision and CPI print will decide which way it breaks.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
-        }
-      ],
-      "what": "Trump said the pair discussed the economy and the labor market.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-        }
-      ],
-      "what": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "Euro zone inflation eases from three-year high, but rate hike still looms",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
-        }
-      ],
-      "what": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "AI is changing the labor market, even if it’s not killing jobs",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
-        }
-      ],
-      "what": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
-        }
-      ],
-      "what": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "neutral",
-      "headline": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
-        }
-      ],
-      "what": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
-        }
-      ],
-      "what": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Swingfolio", "url": "https://swingfolio.com/daily/us/2026-12-05/weekend"},
+        {"title": "AP via AJC", "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Mon 12/7", "item": "US consumer credit data and Euro Zone GDP third estimate"},
+    {"when": "Mon 12/8", "item": "Lululemon earnings after the close, and Adobe expected around this date (not confirmed)"},
+    {"when": "Wed 12/9", "item": "Fed rate decision and Summary of Economic Projections, with a quarter-point hike expected"},
+    {"when": "Wed 12/9", "item": "Broadcom and Adobe earnings after the close"},
+    {"when": "Thu 12/10", "item": "November CPI and core CPI, plus weekly jobless claims"},
+    {"when": "Thu 12/10", "item": "Costco earnings after the close"},
+    {"when": "Pending", "item": "Whether Nvidia files its delayed 10-Q"}
+  ],
+  "bottomLine": "The week ended with stocks steady over five sessions but weak on Friday, as a surprise jobs loss and an AI selloff hit the Nasdaq hardest. The next big test is the Fed on Dec 9, where a hike is widely expected, so the guidance and the inflation data on Dec 10 matter more than the decision itself. Until yields ease back below 5 percent and AI earnings doubts settle, the risk tilt stays to the downside."
 }
