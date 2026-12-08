@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-08T00:10:44Z",
+  "coverage": "Monday close, Dec 7, covering since the Fri Dec 4 close",
+  "mood": "bearish",
+  "moodReason": "Tech and chip stocks led a second straight losing session, with the Nasdaq down 1.5 percent and small caps and volatility both weaker. Markets are now bracing for a quarter-point Fed rate hike on Wed Dec 9, which raises borrowing costs just as the labor market has weakened.",
+  "snapshot": [
+    {"asset": "S&P 500", "value": "7,222.54", "change": "-1.02%"},
+    {"asset": "Nasdaq Composite", "value": "23,826.04", "change": "-1.5%"},
+    {"asset": "Dow Jones", "value": "50,420.61", "change": "-0.7%"},
+    {"asset": "Gold (per ounce)", "value": "3,804.34", "change": "+0.2%"}
+  ],
+  "stories": [
+    {
+      "headline": "Tech stocks lead a second straight losing session",
+      "what": "The S&P 500 fell 1.02 percent, the Nasdaq Composite lost 1.5 percent, and the Dow dropped 0.7 percent. Nvidia led chip stocks lower after it delayed its quarterly 10-Q filing, and market coverage tied the selling to a controversy around Nvidia's CEO and a warning from Anthropic about a slowdown in AI.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["Nasdaq Composite", "S&P 500", "Nvidia", "semiconductors", "AI stocks"],
+      "why": "Large tech names carry a big share of index weight, so a broad tech sell-off drags the whole market. Doubts about AI spending and disclosure timing can also hurt the valuations that have supported the rally.",
+      "sources": [
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"},
+        {"title": "Motley Fool", "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street"}
+      ]
+    },
+    {
+      "headline": "Markets price in a quarter-point Fed rate hike on Wed Dec 9",
+      "what": "The Fed meets Dec 8 to 9 under Chair Kevin Warsh, and futures and prediction markets put the odds of a 25 basis point hike at roughly 92 to 98 percent, which would lift the target range from 3.75 to 4.00 percent to 4.00 to 4.25 percent. President Trump has publicly pressed the Fed for a deeper cut and said it is hurting housing.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "Russell 2000", "homebuilders", "banks"],
+      "why": "A hike raises the cost of borrowing for companies and households, which weighs most on high-valuation growth stocks and rate-sensitive sectors. A hike that comes after weak November payrolls, which fell by 6,000, also raises the risk of a slowdown.",
+      "sources": [
+        {"title": "FXStreet", "url": "https://www.fxstreet.com/analysis/the-week-ahead-all-eyes-on-the-fed-202612070948"},
+        {"title": "Fortune", "url": "https://fortune.com/2026/12/07/trump-inflation-housing-market-fed-base-rate-kevin-warsh"}
+      ]
+    },
+    {
+      "headline": "Chip and memory stocks slide after a Bernstein downgrade",
+      "what": "Micron fell roughly 8 percent after Bernstein downgraded the stock, and SanDisk shares dropped about 11 percent. Nvidia also fell further after the delayed 10-Q filing, which added to pressure on the wider chip group.",
+      "effect": "bearish",
+      "impact": "medium",
+      "affected": ["Micron", "SanDisk", "Nvidia", "semiconductors", "memory chips"],
+      "why": "Memory and chip names are a key part of the AI hardware trade, so a downgrade and sharp declines can weigh on the sector and on index leaders. Investors may reduce exposure while the Fed decision and earnings disclosures are still uncertain.",
+      "sources": [
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"},
+        {"title": "The Open Press", "url": "https://theopenpress.in/article/us-stock-market-today-nasdaq-sp500-nvidia-tesla-december-7-2026"}
+      ]
+    },
+    {
+      "headline": "Tesla plunges after abandoning a merger with SpaceX",
+      "what": "Tesla shares fell more than 10 percent after the company dropped plans to merge with SpaceX. Reports described the move as the largest one-day loss in Tesla's market value on record.",
+      "effect": "bearish",
+      "impact": "medium",
+      "affected": ["Tesla", "autos", "electric vehicles", "Consumer Discretionary"],
+      "why": "Tesla is one of the largest consumer and growth names in the index, so a double-digit drop weighs on index performance. The reversal of the merger also raises questions about governance and the company's growth story.",
+      "sources": [
+        {"title": "Motley Fool", "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street"},
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"}
+      ]
+    },
+    {
+      "headline": "Small caps fall further than large caps as volatility rises",
+      "what": "The Russell 2000 fell about 1.8 percent, more than the big indexes, and the VIX volatility gauge rose as the Nasdaq extended its Friday loss.",
+      "effect": "bearish",
+      "impact": "medium",
+      "affected": ["Russell 2000", "small caps", "VIX"],
+      "why": "Small companies depend more on bank loans and are more sensitive to rate hikes, so their weakness is a sign that the rate outlook is weighing on the broader market. A rising VIX shows that investors are paying more for protection ahead of the Fed.",
+      "sources": [
+        {"title": "CT Post", "url": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-monday-12-7-2026-22569494.php"},
+        {"title": "Motley Fool", "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street"}
+      ]
+    },
+    {
+      "headline": "Gold edges higher with the 10-year yield near 5 percent",
+      "what": "Spot gold rose about 0.2 percent to around $3,804 per ounce on Monday, while the 10-year Treasury yield held close to 5 percent. Sources differ on the exact yield level, which ranged from about 5.0 to 5.04 percent.",
+      "effect": "neutral",
+      "impact": "low",
+      "affected": ["gold", "Treasuries", "Materials"],
+      "why": "Gold is often a hedge against uncertainty, but high real yields usually limit its gains. A steady yield near 5 percent shows that the bond market is still pricing in a higher-for-longer rate path.",
+      "sources": [
+        {"title": "Babypips", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-07"},
+        {"title": "Investing.com", "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"}
+      ]
+    }
+  ],
+  "watch": [
+    {"when": "Wed 12/9", "item": "Fed decision on the expected quarter-point hike (meeting Dec 8 to 9)"},
+    {"when": "Thu 12/10", "item": "November consumer price index report"}
+  ],
+  "bottomLine": "The S&P 500 has now fallen for two sessions in a row, led by a sharp pullback in tech, chips and Tesla. The main test this week is the Fed decision on Wed Dec 9, where a quarter-point hike is widely expected, followed by the November CPI report on Thu Dec 10. Until the rate path and AI-related news are clearer, the risk stays on the downside for growth stocks."
+}
