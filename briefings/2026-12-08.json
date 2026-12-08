@@ -1,242 +1,83 @@
 {
-  "bottomLine": "The biggest themes right now are earnings, interest rates and AI and chip stocks. The top story: AMD is under scrutiny over China, but analysts say it’s not another Nvidia. Of today's top 10 stories, 5 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Tue Dec 8",
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T11:52:05Z",
+  "generatedAt": "2026-12-08T15:51:38Z",
+  "coverage": "Morning, Tue Dec 8, covering the past 24 hours and the week of Dec 7 to 11",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 1.0% in the last session. Of today's top 10 stories, 5 lean bullish and 4 lean bearish.",
+  "moodReason": "Nvidia and other AI chip stocks sold off on Friday Dec 4 after Nvidia disclosed a late quarterly filing and material weaknesses in its internal controls, and the Nasdaq reportedly fell about 1.5 percent on Monday Dec 7. The Fed is widely expected to raise rates at its Dec 8 to 9 meeting, which adds pressure on high-valuation tech.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "-1.0% Mon",
-      "value": "7,222.54"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "-1.5% Mon",
-      "value": "23,826.04"
-    },
-    {
-      "asset": "Dow",
-      "change": "-0.7% Mon",
-      "value": "50,420.61"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "-1.7% Mon",
-      "value": "2,725.26"
-    },
-    {
-      "asset": "VIX",
-      "change": "-4.5% Tue",
-      "value": "22.21"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "-2 bp Mon",
-      "value": "5.00%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "+1.1% Mon",
-      "value": "$82.52"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "+0.9% Mon",
-      "value": "$47,850"
-    }
+    {"asset": "Dow Jones (Dec 3 close)", "value": "51,257.32", "change": "+0.6%"},
+    {"asset": "Nasdaq Composite (Dec 3 close)", "value": "24,689.01", "change": "-0.5%"},
+    {"asset": "S&P 500 (Dec 3 close)", "value": "7,401.26", "change": "not reported in source"},
+    {"asset": "Nasdaq Composite (Dec 4 close)", "value": "24,186.78", "change": "-2.4%"},
+    {"asset": "Fed funds target range", "value": "3.50% to 3.75%", "change": "unchanged since Jul 29 hold"},
+    {"asset": "Nvidia (Dec 4 move)", "value": "not reported in source", "change": "-7.8%"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "NVDA",
-        "AMD",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Nvidia misses 10-Q deadline and discloses material weaknesses in financial controls",
+      "what": "Nvidia filed a late-filing notice after missing its Friday Dec 4 quarterly report deadline. It cited material weaknesses in internal controls tied to a board investigation into CEO Jensen Huang's relationships with a former executive. The company said it does not expect errors in statements already published and plans to file by Wed Dec 9.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["Nvidia", "semiconductors", "SOX", "Nasdaq 100"],
+      "why": "Governance questions at the largest AI chipmaker add uncertainty to a stock that carries heavy weight in the major indexes. Shares fell about 8 percent on Dec 4, wiping out roughly $280 billion of market value, and the PHLX semiconductor index dropped about 6.4 percent.",
+      "sources": [
+        {"title": "TheNextWeb", "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"},
+        {"title": "StockAnalysis", "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"}
+      ]
+    },
+    {
+      "headline": "Reports that OpenAI is missing internal revenue targets hit Oracle and AI stocks",
+      "what": "A Wall Street Journal report said OpenAI is falling behind its internal fourth-quarter revenue targets. Oracle fell 9.5 percent to its lowest level in more than three years after the report.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["Oracle", "OpenAI-linked AI infrastructure", "AI software", "technology"],
+      "why": "Investors are questioning whether the AI spending boom can produce the revenue that current valuations and data center commitments assume. A stall in OpenAI's growth would weigh on suppliers and cloud partners that depend on its demand.",
+      "sources": [
+        {"title": "Honolulu Star-Advertiser", "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries/"},
+        {"title": "The Standard", "url": "https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries"}
+      ]
+    },
+    {
+      "headline": "Fed expected to raise rates at its Dec 8 to 9 meeting, with 2027 guidance in focus",
+      "what": "The Federal Open Market Committee meets Dec 8 to 9. Reporting describes a widely expected quarter-point hike, and investors are watching the 2027 guidance. One report puts inflation near 3.7 percent for November.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq", "regional banks", "long-duration growth stocks", "10-year Treasury"],
+      "why": "A rate increase raises borrowing costs and discounts future earnings more heavily, which hits high-multiple tech hardest. Hawkish guidance for 2027 would matter more to the market than the decision itself.",
+      "sources": [
+        {"title": "GazeWire", "url": "https://gazewire.com/economy/capital-markets/fed-decision-caps-turbulent-week-as-ai-stocks-slide-on-wall-street"},
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-nasdaq-p-500-141634754.html"}
+      ]
+    },
+    {
+      "headline": "Nasdaq falls about 1.5 percent Monday as Nvidia and Tesla lead the selloff",
+      "what": "Stocks fell ahead of the Fed decision on Monday Dec 7. The Nasdaq closed about 1.5 percent lower, led by Nvidia and Tesla, and the VIX volatility index rose to its highest level since late November.",
+      "effect": "bearish",
+      "impact": "medium",
+      "affected": ["Nasdaq Composite", "Nvidia", "Tesla", "VIX"],
+      "why": "A higher VIX signals that options traders are paying more for protection. Continued selling into a rate decision could increase volatility around the Fed announcement.",
+      "sources": [
+        {"title": "Invezz", "url": "https://invezz.com/news/2026/12/07/nasdaq-closes-1-5-lower-as-nvidia-and-tesla-lead-selloff-ahead-of-fed-rate-decision/"}
+      ]
+    },
+    {
+      "headline": "US economy unexpectedly lost jobs in November while unemployment fell to 4.0 percent",
+      "what": "The November jobs report showed a net loss of payrolls, though the unemployment rate dropped to 4.0 percent. The report was released Friday Dec 4.",
       "effect": "neutral",
-      "headline": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
       "impact": "medium",
+      "affected": ["S&P 500", "Treasury yields", "consumer stocks", "financials"],
+      "why": "Falling payrolls argue against further tightening, but a steady unemployment rate and inflation near 3.7 percent keep the Fed focused on prices. Mixed labor data leaves the rate path uncertain.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
-        }
-      ],
-      "what": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
-      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Energy",
-        "Oil"
-      ],
-      "effect": "bullish",
-      "headline": "European shares rise on falling oil ahead of high-stakes Fed meeting",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/european-shares-rise-on-falling-oil-ahead-of-highstakes-fed-meeting-5072713"
-        }
-      ],
-      "what": "European shares rise on falling oil ahead of high-stakes Fed meeting.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
-        }
-      ],
-      "what": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "TSLA",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/instant-view-tesla-spacex-end-merger-talks-5070793"
-        }
-      ],
-      "what": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "NKE",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Nike at $35 or UPS at $119: Which Beaten-Down Dividend Stock Could Make You Richer by 2031?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/nike-35-or-ups-119-which-beaten-down-dividend-stock-could-make-you-richer-2031"
-        }
-      ],
-      "what": "Nike's new turnaround strategy targets $3.00, $3.50 in adjusted earnings per share by fiscal 2031.",
-      "why": "Results and outlook from NKE move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "Treasuries",
-        "Rate sensitive stocks",
-        "Energy",
-        "Oil",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "German Stocks Rise Despite Sharp Industrial Production Drop",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/german-stocks-rise-despite-sharp-industrial-production-drop"
-        }
-      ],
-      "what": "(RTTNews) - Despite data showing a much biggger than expected drop in the nation's industrial production in the month of October, German stocks gained some ground in positive territory Tuesday morning thanks to lower oil prices and a drop in bond yields.",
-      "why": "Rising yields make stocks look less attractive next to bonds and raise borrowing costs; falling yields do the opposite."
-    },
-    {
-      "affected": [
-        "AMZN",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "Amazon Is Making This Big Move in 2027. Time to Buy?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/amazon-making-big-move-2027-time-buy"
-        }
-      ],
-      "what": "Amazon plans to start selling its custom Trainium chips to outside customers in late 2027.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "JPM",
-        "TGT",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "While JPMorgan remains ‘constructive’ on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The research service Citrini finds late filers subsequently see their stock struggle",
-      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "AAPL",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "Times Free Press", "url": "https://www.timesfreepress.com/news/2026/dec/04/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Tue 12/8", "item": "Synopsys earnings after the close"},
+    {"when": "Wed 12/9", "item": "FOMC rate decision and statement, with 2027 guidance"},
+    {"when": "Wed 12/9", "item": "Nvidia deadline to file its delayed 10-Q"},
+    {"when": "Thu 12/10", "item": "Jensen Huang closed-door testimony before the House Intelligence Committee"},
+    {"when": "This week, date unconfirmed", "item": "November CPI inflation report"}
+  ],
+  "bottomLine": "The week opened with the AI trade under pressure from Nvidia's governance and filing problems and from doubts about OpenAI's revenue. Volatility is rising into the Fed decision, and a rate hike with hawkish 2027 guidance would be a headwind for high-multiple tech. The week's most important catalysts are the Fed statement on Wed Dec 9 and the CPI report. I could not verify official index closes for Dec 5 to 8, so the index figures above are the latest I could confirm."
 }
