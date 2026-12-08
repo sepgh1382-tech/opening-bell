@@ -1,0 +1,238 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, earnings and AI and chip stocks. The top story: European Shares Seen Higher At Open. Of today's top 10 stories, 3 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Tue Dec 8",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:18:28Z",
+  "mood": "bearish",
+  "moodReason": "The S&P 500 fell 1.0% in the last session. Of today's top 10 stories, 3 lean bullish and 4 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "-1.0% Mon",
+      "value": "7,222.54"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "-1.5% Mon",
+      "value": "23,826.04"
+    },
+    {
+      "asset": "Dow",
+      "change": "-0.7% Mon",
+      "value": "50,420.61"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "-1.7% Mon",
+      "value": "2,725.26"
+    },
+    {
+      "asset": "VIX",
+      "change": "+7.3% Mon",
+      "value": "23.26"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "-2 bp Mon",
+      "value": "5.00%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "-0.6% Mon",
+      "value": "$81.08"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "-0.3% Mon",
+      "value": "$47,284"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Rate sensitive stocks",
+        "Energy",
+        "Oil"
+      ],
+      "effect": "bearish",
+      "headline": "European Shares Seen Higher At Open",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/european-shares-seen-higher-open"
+        }
+      ],
+      "what": "(RTTNews) - European stocks are seen opening higher on Tuesday as falling oil prices and lower bond yields helped ease concerns surrounding inflation and interest-rate hikes.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "MU",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
+      "why": "Results and outlook from MU move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "AMD",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
+        }
+      ],
+      "what": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Where Will Nvidia Stock Be in 5 Years?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/where-will-nvidia-stock-be-5-years"
+        }
+      ],
+      "what": "Nvidia's third-quarter revenue reached $115.8 billion, and management expects around $130 billion in the fourth quarter.",
+      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "AAPL",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "META",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "LLY",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html"
+        }
+      ],
+      "what": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/sandisk-stock-buy-after-its-dec-7-plunge"
+        }
+      ],
+      "what": "Sandisk's revenue leap from a year ago came mostly from charging more, not from selling more.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "bearish",
+      "headline": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html"
+        }
+      ],
+      "what": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "bullish",
+      "headline": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+        }
+      ],
+      "what": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Jensen Huang.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    }
+  ],
+  "watch": []
+}
