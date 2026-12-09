@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, inflation and AI and chip stocks. The top story: Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict. Of today's top 10 stories, 4 lean bullish and 6 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "bottomLine": "The biggest themes right now are interest rates, inflation and earnings. The top story: Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict. Of today's top 10 stories, 2 lean bullish and 6 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
   "coverage": "Pre-market, Wed Dec 9",
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T06:12:04Z",
+  "generatedAt": "2026-12-09T12:46:09Z",
   "mood": "mixed",
-  "moodReason": "The S&P 500 rose 0.5% in the last session. Of today's top 10 stories, 4 lean bullish and 6 lean bearish.",
+  "moodReason": "The S&P 500 rose 0.5% in the last session. Of today's top 10 stories, 2 lean bullish and 6 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -28,8 +28,8 @@
     },
     {
       "asset": "VIX",
-      "change": "-6.1% Tue",
-      "value": "21.83"
+      "change": "+3.8% Wed",
+      "value": "22.65"
     },
     {
       "asset": "10Y yield",
@@ -38,13 +38,13 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-0.2% Tue",
-      "value": "$82.16"
+      "change": "+0.1% Tue",
+      "value": "$82.35"
     },
     {
       "asset": "Bitcoin",
-      "change": "+0.3% Tue",
-      "value": "$47,543"
+      "change": "+4.3% Tue",
+      "value": "$49,320"
     }
   ],
   "source": "free-agent",
@@ -86,21 +86,21 @@
     },
     {
       "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "Indian Shares Modestly Higher In Early Trade",
+      "headline": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
       "impact": "medium",
       "sources": [
         {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/indian-shares-modestly-higher-early-trade-3"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html"
         }
       ],
-      "what": "(RTTNews) - Indian shares were modestly higher in cautious trade on Wednesday as investors awaited Nvidia's delayed quarterly financial filing and braced for the Federal Reserve's interest-rate decision.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+      "what": "Marvell Technology CEO Matt Murphy defended the chipmaker's planned acquisition of Lumentum.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     },
     {
       "affected": [
@@ -122,22 +122,39 @@
     },
     {
       "affected": [
-        "NVDA",
+        "AVGO",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "neutral",
+      "headline": "Analyst sees semiconductor ’juggling act’ as Broadcom earnings approach",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/analyst-sees-semiconductor-juggling-act-as-broadcom-earnings-approach-5076231"
+        }
+      ],
+      "what": "Analyst sees semiconductor ’juggling act’ as Broadcom earnings approach.",
+      "why": "Results and outlook from AVGO move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
         "Nasdaq",
         "Semiconductors",
         "S&P 500"
       ],
-      "effect": "bearish",
-      "headline": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "effect": "neutral",
+      "headline": "The AI industry’s era of ‘tremendous self-policing’ is over",
       "impact": "medium",
       "sources": [
         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
         }
       ],
-      "what": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     },
     {
       "affected": [
@@ -160,56 +177,20 @@
     },
     {
       "affected": [
-        "TSLA",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/instant-view-tesla-spacex-end-merger-talks-5070793"
-        }
-      ],
-      "what": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
         "S&P 500",
         "Treasuries",
         "Financials"
       ],
-      "effect": "bullish",
-      "headline": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports",
+      "effect": "bearish",
+      "headline": "Stock index futures slide with Fed expected to hike",
       "impact": "medium",
       "sources": [
         {
           "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4680607-trump-presses-fed-governors-by-email-for-rate-cuts-ahead-of-expected-hike---reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          "url": "https://seekingalpha.com/news/4680668-sp500-dow-jones-nasdaq-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
         }
       ],
-      "what": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bullish",
-      "headline": "European Shares Seen Tad Higher At Open Before Fed Decision",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/european-shares-seen-tad-higher-open-fed-decision"
-        }
-      ],
-      "what": "(RTTNews) - European stocks may open a tad higher on Wednesday after Wall Street's main indexes closed higher overnight, supported by bargain hunting in technology stocks.",
+      "what": "Stock index futures slide with Fed expected to hike.",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
@@ -219,15 +200,34 @@
         "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "Samsung To Buy AI Data Center Cooling Firm Modexus For About $14.5 Bln; Modexus Stock Climbs",
+      "headline": "Here’s My Top Stock to Buy for 2027",
       "impact": "medium",
       "sources": [
         {
           "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/samsung-buy-ai-data-center-cooling-firm-modexus-about-145-bln-modexus-stock-climbs"
+          "url": "https://www.nasdaq.com/articles/heres-my-top-stock-buy-2027"
         }
       ],
-      "what": "(RTTNews) - South Korean tech major Samsung Electronics Co. Ltd.",
+      "what": "Brookfield is investing across the AI value chain, from power and land to data centers and computing capacity.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
