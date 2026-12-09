@@ -1,235 +1,118 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, inflation and earnings. The top story: Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict. Of today's top 10 stories, 2 lean bullish and 6 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Wed Dec 9",
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T12:46:09Z",
+  "generatedAt": "2026-12-09T14:20:00Z",
+  "coverage": "Pre-market, Wed Dec 9, ahead of the Fed decision",
   "mood": "mixed",
-  "moodReason": "The S&P 500 rose 0.5% in the last session. Of today's top 10 stories, 2 lean bullish and 6 lean bearish.",
+  "moodReason": "Stocks finished Tuesday higher and were modestly up early Wednesday, but a quarter-point Fed rate hike is almost fully priced for this afternoon and the 10-year Treasury yield is hovering just under 5%. Equities are holding up for now, but the rate backdrop is getting tighter.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "+0.5% Tue",
-      "value": "7,257.08"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "+0.8% Tue",
-      "value": "24,026.11"
-    },
-    {
-      "asset": "Dow",
-      "change": "+0.6% Tue",
-      "value": "50,738.80"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "-0.3% Tue",
-      "value": "2,716.49"
-    },
-    {
-      "asset": "VIX",
-      "change": "+3.8% Wed",
-      "value": "22.65"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "+0 bp Tue",
-      "value": "5.00%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "+0.1% Tue",
-      "value": "$82.35"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "+4.3% Tue",
-      "value": "$49,320"
-    }
+    {"asset": "S&P 500", "value": "7,257", "change": "+0.5%"},
+    {"asset": "Nasdaq Composite", "value": "24,026", "change": "+0.8%"},
+    {"asset": "Dow Jones", "value": "50,738", "change": "+0.6%"},
+    {"asset": "10-year Treasury yield", "value": "4.998%", "change": "-0.6 bps"},
+    {"asset": "Gold", "value": "3,762.51", "change": "-0.5%"},
+    {"asset": "WTI crude oil", "value": "81.55", "change": "+1.2%"},
+    {"asset": "Bitcoin", "value": "47,467.70", "change": "-0.4%"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
+      "headline": "Fed expected to raise rates a quarter point at its final meeting of 2026",
+      "what": "The FOMC began its two-day meeting on Dec 8 and announces its decision on Dec 9. Futures pricing shows about 95% odds of a 25 basis point hike, which would lift the target range to 4.00% to 4.25% from 3.75% to 4.00%. Markets also price a 67% chance of another hike at the January meeting.",
       "effect": "bearish",
-      "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
       "impact": "high",
+      "affected": ["S&P 500", "Nasdaq 100", "Russell 2000", "Banks", "Homebuilders", "Bitcoin"],
+      "why": "A hike is widely expected, so the bigger market mover will be the new dot plot, the 2027 rate path and Chair Kevin Warsh's press conference. Higher policy rates keep pressure on long-duration tech stocks and rate-sensitive sectors.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
-        }
-      ],
-      "what": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Kiplinger", "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"},
+        {"title": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries"
-      ],
-      "effect": "bearish",
-      "headline": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
-        }
-      ],
-      "what": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html"
-        }
-      ],
-      "what": "Marvell Technology CEO Matt Murphy defended the chipmaker's planned acquisition of Lumentum.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
-        }
-      ],
-      "what": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "AVGO",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Trump pressures the Fed for a 'giant' rate cut ahead of the decision",
+      "what": "President Trump posted on Truth Social on Sunday and again Monday night demanding a large rate cut, and an aide emailed Fed board members over the weekend asking for cuts this week. The Fed is also still working through a process to remove Governor Lisa Cook, with a committee meeting set for Dec 14.",
       "effect": "neutral",
-      "headline": "Analyst sees semiconductor ’juggling act’ as Broadcom earnings approach",
       "impact": "medium",
+      "affected": ["Treasuries", "U.S. dollar", "Financials", "Fed-sensitive sectors"],
+      "why": "Political pressure on the central bank adds uncertainty about future policy independence. It could push up long-term yields and the term premium if investors doubt the Fed's resolve to fight inflation.",
       "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/analyst-sees-semiconductor-juggling-act-as-broadcom-earnings-approach-5076231"
-        }
-      ],
-      "what": "Analyst sees semiconductor ’juggling act’ as Broadcom earnings approach.",
-      "why": "Results and outlook from AVGO move its shares and can set the tone for its sector."
+        {"title": "Kiplinger", "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"}
+      ]
     },
     {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "10-year Treasury yield stays just under 5% as the 10-year auction clears",
+      "what": "The Treasury sold $39 billion of 10-year notes at a high yield of 4.977%, slightly below the when-issued level of 4.986%. The 10-year yield closed Tuesday at 4.998% and the 30-year at 5.361%. The 2-year yield was near 4.82%.",
       "effect": "neutral",
-      "headline": "The AI industry’s era of ‘tremendous self-policing’ is over",
       "impact": "medium",
+      "affected": ["Treasuries", "Mortgage rates", "Utilities", "Real estate"],
+      "why": "Demand at the auction was healthy and held the yield below the market level, which eases some concern. Yields near 5% are still a headwind for valuations and borrowing costs, and the 2-year yield is pricing in more hikes.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
-        }
-      ],
-      "what": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+        {"title": "FXNX market notes, Dec 8", "url": "https://fxnx.com/en/analysis/archive/2026-12-08"},
+        {"title": "Kiplinger", "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"}
+      ]
     },
     {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Tesla shares fall about 10% after Tesla and SpaceX end merger talks",
+      "what": "Tesla and SpaceX called off merger talks on Monday, Dec 7, after their special committees could not agree on terms, including valuation. Tesla shares fell roughly 8% to 11% during the session, while SpaceX shares were flat to higher. The companies did not say whether talks could resume.",
       "effect": "bearish",
-      "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
       "impact": "medium",
+      "affected": ["TSLA", "SpaceX", "EV stocks", "Consumer discretionary"],
+      "why": "The collapse removes a deal that many investors saw as a catalyst for Tesla, and it weighed on the wider tech and Elon Musk-linked trade. Analysts see little chance of a deal by year end.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
-        }
-      ],
-      "what": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"},
+        {"title": "OPB", "url": "https://www.opb.org/article/2026/12/07/tesla-call-off-a-merger-at-least-for-now/"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "Stock index futures slide with Fed expected to hike",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4680668-sp500-dow-jones-nasdaq-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "Stock index futures slide with Fed expected to hike.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "China's November trade data show exports up 30.2% and imports up 41.8%",
+      "what": "China's customs data showed exports rising 30.2% from a year earlier, slightly below the 30.5% forecast, and imports rising 41.8%, above the 40% forecast. Crude oil intake reached its highest daily rate since February. The trade surplus over eleven months was $1.16 trillion.",
       "effect": "bullish",
-      "headline": "Here’s My Top Stock to Buy for 2027",
       "impact": "medium",
+      "affected": ["Oil", "Industrials", "Materials", "Emerging markets", "AUD/USD"],
+      "why": "Strong Chinese demand supports commodity prices and global trade volumes. The US-China trade truce deadline in January remains a risk to watch.",
       "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/heres-my-top-stock-buy-2027"
-        }
-      ],
-      "what": "Brookfield is investing across the AI value chain, from power and land to data centers and computing capacity.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "FXNX market notes, Dec 8", "url": "https://fxnx.com/en/analysis/archive/2026-12-08"}
+      ]
     },
     {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "US charges three people with diverting Nvidia AI technology to China",
+      "what": "The Justice Department unsealed an indictment on Tuesday alleging that three individuals conspired to divert Nvidia's AI technology to China through computer servers, in violation of export controls. Nvidia shares dipped slightly, and the broader market was little affected.",
       "effect": "bearish",
-      "headline": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-      "impact": "medium",
+      "impact": "low",
+      "affected": ["NVDA", "Semiconductors", "China-exposed tech"],
+      "why": "Export control cases add legal and regulatory risk for AI chip makers that sell into China. The direct earnings impact is probably small, but the headlines add to scrutiny of the AI chip trade.",
       "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "Kiplinger", "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"}
+      ]
+    },
+    {
+      "headline": "Bank of Japan expected to hike to 1.5% on Dec 18 as the yen sits near 161 per dollar",
+      "what": "Governor Ueda signaled that the BOJ will make an appropriate decision at its December 17 to 18 meeting, and a Reuters poll found 86% of economists expect a move from 1.25% to 1.50%. The yen is near 160 per dollar even after Japan spent close to $100 billion of reserves defending it.",
+      "effect": "neutral",
+      "impact": "medium",
+      "affected": ["USD/JPY", "Japanese equities", "Carry trades", "Global bonds"],
+      "why": "A BOJ hike could tighten global liquidity and pull on yen carry trades, which could hit risk assets if the unwind is fast. A weak yen is also a policy problem for Tokyo.",
+      "sources": [
+        {"title": "Khaleej Times", "url": "https://www.khaleejtimes.com/business/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike"},
+        {"title": "investingLive", "url": "https://investinglive.com/central-banks/boj-tipped-to-hike-to-1-50-in-december-its-first-three-hike-year-in-37-years/"}
+      ]
+    },
+    {
+      "headline": "Standard Chartered halves its long-range bitcoin targets, citing AI and quantum risks",
+      "what": "Standard Chartered cut its end-2026 bitcoin target to $60,000 from $100,000 and halved its 2027 to 2030 targets. Bitcoin traded near $47,000 on Tuesday, down roughly 38% over 30 days, and spot bitcoin ETFs posted a $214 million inflow on Monday.",
+      "effect": "bearish",
+      "impact": "low",
+      "affected": ["Bitcoin", "Crypto miners", "Crypto treasury companies"],
+      "why": "Crypto has been weak amid the rate outlook and quantum security debate. The sell-off has hit crypto treasury companies, and more of their holdings could be sold.",
+      "sources": [
+        {"title": "FXNX market notes, Dec 8", "url": "https://fxnx.com/en/analysis/archive/2026-12-08"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Wed 12/9, 2:00 p.m. ET", "item": "FOMC decision, dot plot and Warsh press conference"},
+    {"when": "Thu 12/10", "item": "November CPI report, released after the Fed meeting"},
+    {"when": "Thu 12/17 to Fri 12/18", "item": "Bank of Japan meeting, expected rate hike to 1.5%"},
+    {"when": "Mon 12/14", "item": "Fed board hearing on the possible removal of Governor Lisa Cook"},
+    {"when": "January", "item": "US-China trade truce deadline and next FOMC meeting"}
+  ],
+  "bottomLine": "Stocks are holding near their highs even as the Fed is expected to raise rates again, which shows markets have largely priced the hike. The bigger question is what the Fed signals for 2027, since markets already expect at least one more hike. Watch the 10-year yield near 5%, the CPI report on Thursday and any sign of further political pressure on the central bank."
 }
