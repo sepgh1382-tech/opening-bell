@@ -1,0 +1,235 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, inflation and AI and chip stocks. The top story: Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict. Of today's top 10 stories, 4 lean bullish and 6 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Wed Dec 9",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T06:12:04Z",
+  "mood": "mixed",
+  "moodReason": "The S&P 500 rose 0.5% in the last session. Of today's top 10 stories, 4 lean bullish and 6 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "+0.5% Tue",
+      "value": "7,257.08"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "+0.8% Tue",
+      "value": "24,026.11"
+    },
+    {
+      "asset": "Dow",
+      "change": "+0.6% Tue",
+      "value": "50,738.80"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "-0.3% Tue",
+      "value": "2,716.49"
+    },
+    {
+      "asset": "VIX",
+      "change": "-6.1% Tue",
+      "value": "21.83"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+0 bp Tue",
+      "value": "5.00%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "-0.2% Tue",
+      "value": "$82.16"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "+0.3% Tue",
+      "value": "$47,543"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+        }
+      ],
+      "what": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "bearish",
+      "headline": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
+        }
+      ],
+      "what": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bullish",
+      "headline": "Indian Shares Modestly Higher In Early Trade",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/indian-shares-modestly-higher-early-trade-3"
+        }
+      ],
+      "what": "(RTTNews) - Indian shares were modestly higher in cautious trade on Wednesday as investors awaited Nvidia's delayed quarterly financial filing and braced for the Federal Reserve's interest-rate decision.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+        }
+      ],
+      "what": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+        }
+      ],
+      "what": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "TSLA",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/instant-view-tesla-spacex-end-merger-talks-5070793"
+        }
+      ],
+      "what": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bullish",
+      "headline": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4680607-trump-presses-fed-governors-by-email-for-rate-cuts-ahead-of-expected-hike---reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bullish",
+      "headline": "European Shares Seen Tad Higher At Open Before Fed Decision",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/european-shares-seen-tad-higher-open-fed-decision"
+        }
+      ],
+      "what": "(RTTNews) - European stocks may open a tad higher on Wednesday after Wall Street's main indexes closed higher overnight, supported by bargain hunting in technology stocks.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Samsung To Buy AI Data Center Cooling Firm Modexus For About $14.5 Bln; Modexus Stock Climbs",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/samsung-buy-ai-data-center-cooling-firm-modexus-about-145-bln-modexus-stock-climbs"
+        }
+      ],
+      "what": "(RTTNews) - South Korean tech major Samsung Electronics Co. Ltd.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    }
+  ],
+  "watch": []
+}
