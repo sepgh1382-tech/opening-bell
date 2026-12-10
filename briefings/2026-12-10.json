@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, earnings and the job market. The top story: European Shares Likely To Drift Lower Ahead Of US Inflation Test. Of today's top 10 stories, 3 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "bottomLine": "The biggest themes right now are interest rates, earnings and the economy. The top story: European stocks slip as hawkish Fed signals weigh on sentiment; Germany inflation eases. Of today's top 10 stories, 6 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
   "coverage": "Pre-market, Thu Dec 10",
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T06:56:51Z",
-  "mood": "mixed",
-  "moodReason": "The S&P 500 rose 0.0% in the last session. Of today's top 10 stories, 3 lean bullish and 4 lean bearish.",
+  "generatedAt": "2026-12-10T09:58:40Z",
+  "mood": "bullish",
+  "moodReason": "The S&P 500 rose 0.0% in the last session. Of today's top 10 stories, 6 lean bullish and 3 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -28,8 +28,8 @@
     },
     {
       "asset": "VIX",
-      "change": "-5.0% Wed",
-      "value": "20.73"
+      "change": "+3.2% Thu",
+      "value": "21.40"
     },
     {
       "asset": "10Y yield",
@@ -38,13 +38,13 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "+0.1% Wed",
-      "value": "$82.10"
+      "change": "+0.0% Wed",
+      "value": "$82.05"
     },
     {
       "asset": "Bitcoin",
-      "change": "+3.2% Wed",
-      "value": "$48,789"
+      "change": "-5.4% Wed",
+      "value": "$47,704"
     }
   ],
   "source": "free-agent",
@@ -55,16 +55,16 @@
         "Treasuries",
         "Financials"
       ],
-      "effect": "bearish",
-      "headline": "European Shares Likely To Drift Lower Ahead Of US Inflation Test",
+      "effect": "bullish",
+      "headline": "European stocks slip as hawkish Fed signals weigh on sentiment; Germany inflation eases",
       "impact": "high",
       "sources": [
         {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/european-shares-likely-drift-lower-ahead-us-inflation-test"
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4681068-european-stocks-slip-as-hawkish-fed-signals-weigh-on-sentiment-germany-inflation-eases?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
         }
       ],
-      "what": "(RTTNews) - European stocks are likely to open lower on Thursday as investors react to the Federal Reserve's interest-rate decision and await U.S. CPI data later in the day to assess the Fed's 2027 monetary policy outlook.",
+      "what": "European stocks slip as hawkish Fed signals weigh on sentiment; Germany inflation eases.",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
@@ -93,7 +93,7 @@
         "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "headline": "Broadcom’s stock rises as the chip maker expects revenue to double, as analyst says SpaceX is mystery client",
       "impact": "medium",
       "sources": [
         {
@@ -125,22 +125,41 @@
     },
     {
       "affected": [
+        "NVDA",
         "S&P 500",
         "Treasuries",
-        "Nasdaq",
-        "Semiconductors"
+        "Financials"
       ],
       "effect": "bearish",
-      "headline": "AI-driven attacks disrupt unemployment systems in at least 17 states, AP reports",
+      "headline": "European Shares Decline As Tech Shares Drag On Nvidia Fallout Fears",
       "impact": "medium",
       "sources": [
         {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4681056-ai-driven-attacks-disrupt-unemployment-systems-in-at-least-17-states-ap-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/european-shares-decline-tech-shares-drag-nvidia-fallout-fears"
         }
       ],
-      "what": "AI-driven attacks disrupt unemployment systems in at least 17 states, AP reports.",
-      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
+      "what": "(RTTNews) - European stocks edged lower on Thursday after the U.S. Federal Reserve unanimously delivered a 25-basis-point rate hike and signaled two more rate hikes in 2027, raising concerns over economic growth.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bullish",
+      "headline": "Asian Shares Rise As Nvidia Files Delayed Financial Report",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/asian-shares-rise-nvidia-files-delayed-financial-report"
+        }
+      ],
+      "what": "(RTTNews) - Asian stocks advanced on Thursday after the U.S. Federal Reserve raised borrowing costs as expected, removing a key risk for markets.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
@@ -198,41 +217,22 @@
     },
     {
       "affected": [
-        "NFLX",
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "Bill Ackman Recently Bought Netflix (NFLX) Stock. Should You?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/bill-ackman-recently-bought-netflix-nflx-stock-should-you"
-        }
-      ],
-      "what": "Netflix is working on getting its advertising business generating even more revenue.",
-      "why": "Results and outlook from NFLX move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
         "NVDA",
+        "Nasdaq",
+        "Semiconductors",
         "S&P 500"
       ],
-      "effect": "neutral",
-      "headline": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "effect": "bullish",
+      "headline": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
       "impact": "medium",
       "sources": [
         {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
-        },
-        {
           "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/nvidia-says-ceo-jensen-huang-forfeited-189-mln-equity-awards-when-he-quit-annual-salary"
+          "url": "https://www.nasdaq.com/articles/buy-nvidia-dip-jensen-huang-congressional-hearing-noise-and-delayed-filing-doesnt-change"
         }
       ],
-      "what": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
-      "why": "Broad market moves show how investors are pricing the latest news and set the tone for the next session."
+      "what": "Nvidia's dip has put the stock in the bargain bin ahead of the holidays.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
   "watch": []
