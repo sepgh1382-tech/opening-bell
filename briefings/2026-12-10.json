@@ -1,50 +1,50 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, earnings and the economy. The top story: European stocks slip as hawkish Fed signals weigh on sentiment; Germany inflation eases. Of today's top 10 stories, 6 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Thu Dec 10",
+  "bottomLine": "The biggest themes right now are inflation, earnings and AI and chip stocks. The top story: Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street. Of today's top 10 stories, 6 lean bullish and 2 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Market hours, updated 9:22 a.m. CT, Thu Dec 10",
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T09:58:40Z",
-  "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.0% in the last session. Of today's top 10 stories, 6 lean bullish and 3 lean bearish.",
+  "generatedAt": "2026-12-10T15:22:50Z",
+  "mood": "bearish",
+  "moodReason": "The S&P 500 fell 1.1% so far today. Of today's top 10 stories, 6 lean bullish and 2 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
-      "change": "+0.0% Wed",
-      "value": "7,258.07"
+      "change": "-1.1% Thu",
+      "value": "7,175.27"
     },
     {
       "asset": "Nasdaq",
-      "change": "+0.2% Wed",
-      "value": "24,063.38"
+      "change": "-0.9% Thu",
+      "value": "23,851.96"
     },
     {
       "asset": "Dow",
-      "change": "-0.0% Wed",
-      "value": "50,735.17"
+      "change": "-1.7% Thu",
+      "value": "49,890.47"
     },
     {
       "asset": "Russell 2000",
-      "change": "+0.7% Wed",
-      "value": "2,734.86"
+      "change": "-1.5% Thu",
+      "value": "2,693.23"
     },
     {
       "asset": "VIX",
-      "change": "+3.2% Thu",
-      "value": "21.40"
+      "change": "+5.6% Thu",
+      "value": "21.89"
     },
     {
       "asset": "10Y yield",
-      "change": "-7 bp Wed",
-      "value": "4.94%"
+      "change": "+2 bp Thu",
+      "value": "4.95%"
     },
     {
       "asset": "Oil (WTI)",
-      "change": "+0.0% Wed",
-      "value": "$82.05"
+      "change": "+0.5% Wed",
+      "value": "$82.45"
     },
     {
       "asset": "Bitcoin",
-      "change": "-5.4% Wed",
-      "value": "$47,704"
+      "change": "-5.3% Wed",
+      "value": "$47,747"
     }
   ],
   "source": "free-agent",
@@ -53,37 +53,37 @@
       "affected": [
         "S&P 500",
         "Treasuries",
-        "Financials"
+        "Nasdaq",
+        "Semiconductors"
       ],
-      "effect": "bullish",
-      "headline": "European stocks slip as hawkish Fed signals weigh on sentiment; Germany inflation eases",
-      "impact": "high",
+      "effect": "bearish",
+      "headline": "Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street",
+      "impact": "medium",
       "sources": [
         {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4681068-european-stocks-slip-as-hawkish-fed-signals-weigh-on-sentiment-germany-inflation-eases?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878"
         }
       ],
-      "what": "European stocks slip as hawkish Fed signals weigh on sentiment; Germany inflation eases.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+      "what": "Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
     },
     {
       "affected": [
         "S&P 500",
-        "Treasuries",
-        "Financials"
+        "Treasuries"
       ],
       "effect": "neutral",
-      "headline": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-      "impact": "high",
+      "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "impact": "medium",
       "sources": [
         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
         }
       ],
-      "what": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+      "what": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
     },
     {
       "affected": [
@@ -93,7 +93,7 @@
         "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "Broadcom’s stock rises as the chip maker expects revenue to double, as analyst says SpaceX is mystery client",
+      "headline": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
       "impact": "medium",
       "sources": [
         {
@@ -101,7 +101,7 @@
           "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
         }
       ],
-      "what": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "what": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
       "why": "Results and outlook from AVGO move its shares and can set the tone for its sector."
     },
     {
@@ -126,76 +126,39 @@
     {
       "affected": [
         "NVDA",
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "European Shares Decline As Tech Shares Drag On Nvidia Fallout Fears",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/european-shares-decline-tech-shares-drag-nvidia-fallout-fears"
-        }
-      ],
-      "what": "(RTTNews) - European stocks edged lower on Thursday after the U.S. Federal Reserve unanimously delivered a 25-basis-point rate hike and signaled two more rate hikes in 2027, raising concerns over economic growth.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bullish",
-      "headline": "Asian Shares Rise As Nvidia Files Delayed Financial Report",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/asian-shares-rise-nvidia-files-delayed-financial-report"
-        }
-      ],
-      "what": "(RTTNews) - Asian stocks advanced on Thursday after the U.S. Federal Reserve raised borrowing costs as expected, removing a key risk for markets.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Industrials"
-      ],
-      "effect": "bearish",
-      "headline": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
-        }
-      ],
-      "what": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
-      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Industrials",
         "Nasdaq",
-        "Semiconductors"
+        "Semiconductors",
+        "S&P 500"
       ],
-      "effect": "bearish",
-      "headline": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+      "effect": "neutral",
+      "headline": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
       "impact": "medium",
       "sources": [
         {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories"
         }
       ],
-      "what": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+      "what": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Software maker’s revenue projections, growth rate are red flags for investors.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     },
     {
       "affected": [
@@ -217,22 +180,57 @@
     },
     {
       "affected": [
-        "NVDA",
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bullish",
+      "headline": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+        }
+      ],
+      "what": "Trump's latest comments on the Fed's interest rate decision show him standing by chairman Kevin Warsh, even as he hints at new shades of discontent.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
         "Nasdaq",
         "Semiconductors",
         "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
+      "headline": "2 Growth Stocks to Buy Before They Soar in 2027 Thanks to This $1.5 Trillion Opportunity",
       "impact": "medium",
       "sources": [
         {
           "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/buy-nvidia-dip-jensen-huang-congressional-hearing-noise-and-delayed-filing-doesnt-change"
+          "url": "https://www.nasdaq.com/articles/2-growth-stocks-buy-they-soar-2027-thanks-15-trillion-opportunity"
         }
       ],
-      "what": "Nvidia's dip has put the stock in the bargain bin ahead of the holidays.",
+      "what": "Vertiv provides critical data center infrastructure, and it trades at an attractive valuation, which should pave the way for a solid jump in its stock price in 2027.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bullish",
+      "headline": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+        }
+      ],
+      "what": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     }
   ],
   "watch": []
