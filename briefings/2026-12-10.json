@@ -1,0 +1,239 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, earnings and the job market. The top story: European Shares Likely To Drift Lower Ahead Of US Inflation Test. Of today's top 10 stories, 3 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Thu Dec 10",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T06:56:51Z",
+  "mood": "mixed",
+  "moodReason": "The S&P 500 rose 0.0% in the last session. Of today's top 10 stories, 3 lean bullish and 4 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "+0.0% Wed",
+      "value": "7,258.07"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "+0.2% Wed",
+      "value": "24,063.38"
+    },
+    {
+      "asset": "Dow",
+      "change": "-0.0% Wed",
+      "value": "50,735.17"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "+0.7% Wed",
+      "value": "2,734.86"
+    },
+    {
+      "asset": "VIX",
+      "change": "-5.0% Wed",
+      "value": "20.73"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "-7 bp Wed",
+      "value": "4.94%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "+0.1% Wed",
+      "value": "$82.10"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "+3.2% Wed",
+      "value": "$48,789"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "European Shares Likely To Drift Lower Ahead Of US Inflation Test",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/european-shares-likely-drift-lower-ahead-us-inflation-test"
+        }
+      ],
+      "what": "(RTTNews) - European stocks are likely to open lower on Thursday as investors react to the Federal Reserve's interest-rate decision and await U.S. CPI data later in the day to assess the Fed's 2027 monetary policy outlook.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "neutral",
+      "headline": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "AVGO",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "why": "Results and outlook from AVGO move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "AVGO",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+        }
+      ],
+      "what": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "why": "Results and outlook from AVGO move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "AI-driven attacks disrupt unemployment systems in at least 17 states, AP reports",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4681056-ai-driven-attacks-disrupt-unemployment-systems-in-at-least-17-states-ap-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "AI-driven attacks disrupt unemployment systems in at least 17 states, AP reports.",
+      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "bearish",
+      "headline": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
+        }
+      ],
+      "what": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
+      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
+        }
+      ],
+      "what": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bullish",
+      "headline": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue, or doing Trump any favors",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+        }
+      ],
+      "what": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "NFLX",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Bill Ackman Recently Bought Netflix (NFLX) Stock. Should You?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/bill-ackman-recently-bought-netflix-nflx-stock-should-you"
+        }
+      ],
+      "what": "Netflix is working on getting its advertising business generating even more revenue.",
+      "why": "Results and outlook from NFLX move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+        },
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/nvidia-says-ceo-jensen-huang-forfeited-189-mln-equity-awards-when-he-quit-annual-salary"
+        }
+      ],
+      "what": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
+      "why": "Broad market moves show how investors are pricing the latest news and set the tone for the next session."
+    }
+  ],
+  "watch": []
+}
