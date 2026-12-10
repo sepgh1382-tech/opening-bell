@@ -1,237 +1,83 @@
 {
-  "bottomLine": "The biggest themes right now are inflation, earnings and AI and chip stocks. The top story: Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street. Of today's top 10 stories, 6 lean bullish and 2 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Market hours, updated 9:22 a.m. CT, Thu Dec 10",
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T15:22:50Z",
-  "mood": "bearish",
-  "moodReason": "The S&P 500 fell 1.1% so far today. Of today's top 10 stories, 6 lean bullish and 2 lean bearish.",
+  "generatedAt": "2026-12-10T15:32:02Z",
+  "coverage": "Pre-market, Thu Dec 10",
+  "mood": "mixed",
+  "moodReason": "The Fed raised rates to 4.00% to 4.25% and signaled two more hikes in 2027, which weighs on valuations, but the major indexes finished Wednesday roughly flat and Broadcom's strong AI results give the tech trade a positive catalyst.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "-1.1% Thu",
-      "value": "7,175.27"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "-0.9% Thu",
-      "value": "23,851.96"
-    },
-    {
-      "asset": "Dow",
-      "change": "-1.7% Thu",
-      "value": "49,890.47"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "-1.5% Thu",
-      "value": "2,693.23"
-    },
-    {
-      "asset": "VIX",
-      "change": "+5.6% Thu",
-      "value": "21.89"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "+2 bp Thu",
-      "value": "4.95%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "+0.5% Wed",
-      "value": "$82.45"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "-5.3% Wed",
-      "value": "$47,747"
-    }
+    {"asset": "S&P 500", "value": "7,258.07", "change": "+0.01%"},
+    {"asset": "Dow Jones", "value": "50,735.17", "change": "-0.01%"},
+    {"asset": "Nasdaq Composite", "value": "24,063.38", "change": "+0.16%"},
+    {"asset": "Russell 2000", "value": "2,734.86", "change": "+0.68%"},
+    {"asset": "VIX", "value": "20.73", "change": "-5.0%"},
+    {"asset": "10-year Treasury yield", "value": "4.94%", "change": "-7 bp"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Fed raises rates a quarter point and signals two more hikes in 2027",
+      "what": "The Federal Open Market Committee voted unanimously to lift the federal funds target range to 4.00% to 4.25%, its second hike this year. Officials' projections point to at least two more quarter-point hikes next year, a more hawkish path than the one forecasters had expected.",
       "effect": "bearish",
-      "headline": "Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "Rate-sensitive sectors", "Financials", "Homebuilders", "Regional banks"],
+      "why": "Higher policy rates raise borrowing costs and pressure equity valuations. The S&P 500 fell as much as about 1.4% after the announcement before recovering its losses, so the market is still weighing how tight policy will get.",
       "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878"
-        }
-      ],
-      "what": "Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"},
+        {"title": "Kiplinger", "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries"
-      ],
+      "headline": "November CPI report due Thursday as the market weighs inflation after the Fed",
+      "what": "The November Consumer Price Index is scheduled for release at 8:30 a.m. ET on Thursday, one day after the Fed decision. Forecasts differ by source: one set puts headline CPI near flat month over month, and another cites a 0.2% monthly rise in core CPI with core inflation near 2.9% year over year.",
       "effect": "neutral",
-      "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "Treasuries", "Dollar", "Rate-sensitive sectors"],
+      "why": "A hotter core print would reinforce the case for further hikes and push yields and volatility higher. A soft print could ease rate fears, although the Fed has already signaled a tighter path, so the reaction may be muted.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-        }
-      ],
-      "what": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+        {"title": "Investing.com", "url": "https://ca.investing.com/news/stock-market-news/fed-decision-and-cpi-key-economic-events-for-the-week-of-dec-811-2026-93CH-4999997"},
+        {"title": "Weex", "url": "https://www.weex.com/learn/articles/cpi-report-december-10-release-time-forecast-and-what-to-watch-after-the-fed-wtikokhrr3s094zr2s416ulf"}
+      ]
     },
     {
-      "affected": [
-        "AVGO",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Broadcom beats fiscal Q4 estimates and raises its AI revenue outlook",
+      "what": "Broadcom reported adjusted EPS of $3.91 on revenue of $35.4 billion, both above estimates. AI semiconductor sales rose 245% to $22.3 billion, and the company raised its fiscal 2027 AI revenue forecast to $125 billion from $115 billion. It also raised its dividend 11% to $0.72 and authorized up to $20 billion in buybacks.",
       "effect": "bullish",
-      "headline": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["AVGO", "Semiconductors", "Nasdaq Composite", "SOXX"],
+      "why": "Broadcom is a large AI infrastructure supplier, so a higher AI revenue outlook supports the broader AI spending theme that has driven tech leadership. Shares rose about 4% in extended trading.",
       "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
-      "why": "Results and outlook from AVGO move its shares and can set the tone for its sector."
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"}
+      ]
     },
     {
-      "affected": [
-        "AVGO",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Micron jumps about 11% in a strong day for chip stocks",
+      "what": "Micron shares rose about 11% on Wednesday, Dec 9, while the broader S&P 500 finished roughly flat after the Fed decision.",
       "effect": "bullish",
-      "headline": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
       "impact": "medium",
+      "affected": ["MU", "Semiconductors", "SOXX"],
+      "why": "Memory and chip strength alongside Broadcom's AI guidance suggests investors are still rewarding AI hardware exposure even with a hawkish Fed backdrop.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
-        }
-      ],
-      "what": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-      "why": "Results and outlook from AVGO move its shares and can set the tone for its sector."
+        {"title": "Swingfolio", "url": "https://swingfolio.com/daily/us/2026-12-09/afternoon"}
+      ]
     },
     {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Treasury yields fall and bitcoin slips below $50,000 after the Fed decision",
+      "what": "The 10-year Treasury yield fell to about 4.94% from roughly 5.02% on Tuesday, and the dollar spiked after the Fed statement before giving back most of the gain. Bitcoin slipped below $50,000 after the decision, and gold dropped about $60 within minutes before recovering toward $3,870 per ounce.",
       "effect": "neutral",
-      "headline": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
       "impact": "medium",
+      "affected": ["US Treasuries", "Dollar index", "Bitcoin", "Gold"],
+      "why": "The yield drop suggests bond traders are not fully pricing the hawkish projections. Bitcoin's weakness shows that crypto assets remain sensitive to higher-rate expectations.",
       "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Software maker’s revenue projections, growth rate are red flags for investors.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bullish",
-      "headline": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue, or doing Trump any favors",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
-        }
-      ],
-      "what": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bullish",
-      "headline": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
-        }
-      ],
-      "what": "Trump's latest comments on the Fed's interest rate decision show him standing by chairman Kevin Warsh, even as he hints at new shades of discontent.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "2 Growth Stocks to Buy Before They Soar in 2027 Thanks to This $1.5 Trillion Opportunity",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/2-growth-stocks-buy-they-soar-2027-thanks-15-trillion-opportunity"
-        }
-      ],
-      "what": "Vertiv provides critical data center infrastructure, and it trades at an attractive valuation, which should pave the way for a solid jump in its stock price in 2027.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bullish",
-      "headline": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
-        }
-      ],
-      "what": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Babypips", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"},
+        {"title": "BeInCrypto", "url": "https://beincrypto.com/fed-raises-rates-hikes-2027/"},
+        {"title": "FXStreet", "url": "https://fxstreet.com/analysis/gold-returns-above-3-870-usd-after-fed-decision-202612100802"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Thu 12/10", "item": "November CPI report at 8:30 a.m. ET"},
+    {"when": "Thu 12/10", "item": "Adobe and Costco earnings this week"},
+    {"when": "Tue 12/15", "item": "PPI inflation report"},
+    {"when": "Wed 12/23", "item": "November PCE inflation report"}
+  ],
+  "bottomLine": "The Fed moved to a more hawkish stance, with officials projecting two more hikes in 2027, yet stocks held near their prior levels and the 10-year yield eased. Thursday's CPI report is the next major test of whether inflation supports that path. AI earnings from Broadcom keep the tech leadership intact, but the market is likely to stay sensitive to rate expectations until the inflation data is clear."
 }
