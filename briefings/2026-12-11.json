@@ -1,237 +1,91 @@
 {
-  "bottomLine": "The biggest themes right now are earnings, inflation and trade policy. The top story: 2 Beaten-Down Magnificent Seven Stocks to Buy Ahead of 2027 and Hold for 10 Years. Of today's top 10 stories, 2 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Market hours, updated 10:24 a.m. CT, Fri Dec 11",
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T16:24:02Z",
-  "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.9% so far today. Of today's top 10 stories, 2 lean bullish and 3 lean bearish.",
+  "generatedAt": "2026-12-11T20:28:55Z",
+  "coverage": "Pre-market, Fri Dec 11",
+  "mood": "bearish",
+  "moodReason": "The S&P 500 fell about 2.9% on Thursday, Dec 10, its weakest day in this stretch, after the Fed raised rates on Dec 9 and signaled two more hikes in 2027. Worries about financing for AI data centers added to the selloff, and the VIX jumped to 26.23.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "+0.9% Fri",
-      "value": "7,110.21"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "+1.4% Fri",
-      "value": "23,651.12"
-    },
-    {
-      "asset": "Dow",
-      "change": "+0.6% Fri",
-      "value": "49,431.00"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "+0.4% Fri",
-      "value": "2,663.27"
-    },
-    {
-      "asset": "VIX",
-      "change": "-9.0% Fri",
-      "value": "23.87"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "-6 bp Fri",
-      "value": "4.87%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "-6.3% Thu",
-      "value": "$76.75"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "-0.1% Thu",
-      "value": "$46,830"
-    }
+    {"asset": "S&P 500", "value": "7,046.57", "change": "-2.91%"},
+    {"asset": "Dow Jones", "value": "49,148.59", "change": "-3.13%"},
+    {"asset": "Nasdaq Composite", "value": "23,334.34", "change": "-3.03%"},
+    {"asset": "Russell 2000", "value": "2,653.03", "change": "-2.99%"},
+    {"asset": "VIX", "value": "26.23", "change": "+26.53%"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "2 Beaten-Down Magnificent Seven Stocks to Buy Ahead of 2027 and Hold for 10 Years",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/2-beaten-down-magnificent-seven-stocks-buy-ahead-2027-and-hold-10-years"
-        }
-      ],
-      "what": "Meta Platforms and Alphabet are investing in AI opportunities that could boost revenue, profits, and margins over the long term.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries"
-      ],
-      "effect": "neutral",
-      "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-        }
-      ],
-      "what": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "S&P 500",
-        "Industrials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
-        }
-      ],
-      "what": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Industrials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Stocks fall about 3 percent on AI funding worries and rate-hike fears",
+      "what": "The S&P 500, Dow, Nasdaq Composite and Russell 2000 all closed down about 3 percent on Thursday, Dec 10. The S&P 500 finished 9.88 percent below its Oct 6 record close of 7,818.93.",
       "effect": "bearish",
-      "headline": "Chip export control bills in peril as House fails to advance defense authorization measure",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "Dow Jones", "Nasdaq Composite", "Russell 2000", "VIX"],
+      "why": "A broad three percent drop with the VIX up more than 26 percent shows investors repricing risk at once. The move reflects both higher rates and doubts about AI spending, two of the main supports for this year's rally.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
-        }
-      ],
-      "what": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+        {"title": "Portfolio Terminal, Stock Market Close December 10, 2026", "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"},
+        {"title": "Strategitz, Global Markets Close 12/10/26: AI Funding Fears Sink Stocks", "url": "https://strategitz.substack.com/p/global-markets-close-121026-ai-funding"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "neutral",
-      "headline": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
-        }
-      ],
-      "what": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "neutral",
-      "headline": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html"
-        }
-      ],
-      "what": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Fed raises rates to 4.00% to 4.25% and projects two more hikes in 2027",
+      "what": "The Federal Reserve raised its policy rate by a quarter point on Dec 9, to a target range of 4.00 to 4.25 percent. The vote was 12 to 0, and new projections point to two more hikes in 2027. Kevin Warsh delivered the press conference as chair.",
       "effect": "bearish",
-      "headline": "Nvidia’s China problem: A map through the indictments",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "Regional banks", "Homebuilders", "Treasuries"],
+      "why": "Higher policy rates raise borrowing costs and pull down the value of future earnings, which hits high-valuation growth stocks hardest. Guidance for more hikes next year keeps the rate outlook uncertain.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
-        }
-      ],
-      "what": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "CNBC, Fed interest rate decision December 2026: live updates", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"},
+        {"title": "HNGN, Fed Raises Rates Again, Signals Two More Hikes Next Year", "url": "https://www.hngn.com/articles/274092/20261209/fed-raises-rates-again-signals-two-more-hikes-next-year.htm"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "AI data-center financing setbacks weigh on Nvidia and Caterpillar",
+      "what": "A recap of Thursday's session says Nscale paused a West Virginia AI data-center project because of financing delays. Caterpillar fell about 8 percent and Nvidia fell nearly 6 percent.",
       "effect": "bearish",
-      "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["Nvidia", "Caterpillar", "AI and semiconductors", "Industrials"],
+      "why": "Doubts about whether AI data centers can get funded threaten demand for chips and power equipment. Those suppliers sit at the center of the AI spending trade, so setbacks there move the whole sector.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
-        }
-      ],
-      "what": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
+        {"title": "Portfolio Terminal, Stock Market Close December 10, 2026", "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
+      "headline": "Inflation data matched expectations but did not ease rate-hike worries",
+      "what": "Inflation data released on Thursday, Dec 10, came in line with forecasts. Investors still focused on the risk of further Fed hikes.",
       "effect": "neutral",
-      "headline": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "impact": "low",
+      "impact": "medium",
+      "affected": ["S&P 500", "Treasuries", "Financials"],
+      "why": "An in-line print removes any upside surprise but also gives the Fed no reason to pause. Markets now depend more on Fed commentary than on this data.",
       "sources": [
-        {
-          "title": "Federal Reserve",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
-        }
-      ],
-      "what": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Portfolio Terminal, Stock Market Close December 10, 2026", "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"},
+        {"title": "CNBC, Fed interest rate decision December 2026: live updates", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"}
+      ]
+    },
+    {
+      "headline": "Long-term yields fell after the Fed decision while bank stocks hit session lows",
+      "what": "After the Fed's Dec 9 decision, long-term Treasury yields dropped while short-term yields rose slightly. Bank ETFs touched their lowest levels of the session after the announcement.",
+      "effect": "neutral",
+      "impact": "medium",
+      "affected": ["Treasuries", "Bank ETFs", "Financials"],
+      "why": "A flatter yield curve signals that markets expect policy to tighten in the near term and then ease later. That is a mixed signal for banks, whose margins depend on the spread between short- and long-term rates.",
+      "sources": [
+        {"title": "HNGN, Fed Raises Rates Again, Signals Two More Hikes Next Year", "url": "https://www.hngn.com/articles/274092/20261209/fed-raises-rates-again-signals-two-more-hikes-next-year.htm"},
+        {"title": "CNBC, Fed interest rate decision December 2026: live updates", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"}
+      ]
+    },
+    {
+      "headline": "Trump blames the Fed for the selloff and renews calls for lower rates",
+      "what": "President Trump blamed the Fed for the stock-market selloff in a Truth Social post and repeated his demand for lower interest rates.",
+      "effect": "neutral",
+      "impact": "medium",
+      "affected": ["S&P 500", "Treasuries", "Dollar"],
+      "why": "Public pressure on the central bank adds uncertainty about future policy and independence. Markets may price in more volatility around Fed decisions as a result.",
+      "sources": [
+        {"title": "Portfolio Terminal, Stock Market Close December 10, 2026", "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Fri 12/11", "item": "Opening trade after Thursday's sell-off. Pre-market futures could not be verified in this run."},
+    {"when": "Dec 9 to 10", "item": "Broadcom fiscal Q4 2026 results were due after the close on Dec 9. The reported figures and stock reaction were not verified in this run."}
+  ],
+  "bottomLine": "The market is reacting to a Fed that is still tightening, with two more hikes signaled for 2027, and to doubts about how AI data centers will be financed. Thursday's broad selloff pushed the S&P 500 about 10 percent below its October record, and the VIX moved to its highest close since November. Wall Street will look for the Fed's next signal and for AI spending news to decide whether this is a pause or a longer correction."
 }
