@@ -1,0 +1,249 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, the economy and inflation. The top story: European Shares Seen Lower Amid AI Jitters, Interest-rate Concerns. Of today's top 10 stories, 1 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Fri Dec 11",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T06:36:52Z",
+  "mood": "bearish",
+  "moodReason": "The S&P 500 fell 2.9% in the last session. Of today's top 10 stories, 1 lean bullish and 5 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "-2.9% Thu",
+      "value": "7,046.57"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "-3.0% Thu",
+      "value": "23,334.34"
+    },
+    {
+      "asset": "Dow",
+      "change": "-3.1% Thu",
+      "value": "49,148.59"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "-3.0% Thu",
+      "value": "2,653.03"
+    },
+    {
+      "asset": "VIX",
+      "change": "+26.5% Thu",
+      "value": "26.23"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "-1 bp Thu",
+      "value": "4.93%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "-3.3% Thu",
+      "value": "$79.20"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "-7.3% Thu",
+      "value": "$46,738"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "European Shares Seen Lower Amid AI Jitters, Interest-rate Concerns",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/european-shares-seen-lower-amid-ai-jitters-interest-rate-concerns"
+        }
+      ],
+      "what": "(RTTNews) - European stocks may drift lower at open on Friday as investors fret over the outlook for AI trade and U.S. interest rates.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "Indian Shares Little Changed In Lackluster Trade",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/indian-shares-little-changed-lackluster-trade"
+        }
+      ],
+      "what": "(RTTNews) - Indian shares were moving in a narrow range on Friday, tracking weak cues from global markets amid concerns over AI trade and the outlook for U.S. interest rates.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "TSM",
+        "S&P 500",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "neutral",
+      "headline": "Why is Taiwan Semiconductor Manufacturing stock sliding today?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-taiwan-semiconductor-manufacturing-stock-sliding-today-93CH-5081088"
+        },
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-atturra-stock-sliding-today-93CH-5081080"
+        },
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-centuria-capital-stock-sliding-today-93CH-5081077"
+        }
+      ],
+      "what": "Why is Taiwan Semiconductor Manufacturing stock sliding today?.",
+      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "neutral",
+      "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        }
+      ],
+      "what": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Chip export control bills in peril as House fails to advance defense authorization measure",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+        }
+      ],
+      "what": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "bearish",
+      "headline": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
+        }
+      ],
+      "what": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
+      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Nvidia shares test post-Huang departure lows as AI fears mount",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-test-posthuang-departure-lows-as-ai-fears-mount-5081075"
+        }
+      ],
+      "what": "Nvidia shares test post-Huang departure lows as AI fears mount.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "neutral",
+      "headline": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
+        }
+      ],
+      "what": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "COST",
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "neutral",
+      "headline": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    }
+  ],
+  "watch": []
+}
