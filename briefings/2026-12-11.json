@@ -1,94 +1,71 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, inflation and trade policy. The top story: German Stocks Fall 2.3% As Growth Concerns, Rate Hike Outlook Weigh. Of today's top 10 stories, 1 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Fri Dec 11",
+  "bottomLine": "The biggest themes right now are earnings, inflation and trade policy. The top story: 2 Beaten-Down Magnificent Seven Stocks to Buy Ahead of 2027 and Hold for 10 Years. Of today's top 10 stories, 2 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Market hours, updated 10:24 a.m. CT, Fri Dec 11",
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T11:11:12Z",
-  "mood": "bearish",
-  "moodReason": "The S&P 500 fell 2.9% in the last session. Of today's top 10 stories, 1 lean bullish and 5 lean bearish.",
+  "generatedAt": "2026-12-11T16:24:02Z",
+  "mood": "bullish",
+  "moodReason": "The S&P 500 rose 0.9% so far today. Of today's top 10 stories, 2 lean bullish and 3 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
-      "change": "-2.9% Thu",
-      "value": "7,046.57"
+      "change": "+0.9% Fri",
+      "value": "7,110.21"
     },
     {
       "asset": "Nasdaq",
-      "change": "-3.0% Thu",
-      "value": "23,334.34"
+      "change": "+1.4% Fri",
+      "value": "23,651.12"
     },
     {
       "asset": "Dow",
-      "change": "-3.1% Thu",
-      "value": "49,148.59"
+      "change": "+0.6% Fri",
+      "value": "49,431.00"
     },
     {
       "asset": "Russell 2000",
-      "change": "-3.0% Thu",
-      "value": "2,653.03"
+      "change": "+0.4% Fri",
+      "value": "2,663.27"
     },
     {
       "asset": "VIX",
-      "change": "-1.9% Fri",
-      "value": "25.72"
+      "change": "-9.0% Fri",
+      "value": "23.87"
     },
     {
       "asset": "10Y yield",
-      "change": "-1 bp Thu",
-      "value": "4.93%"
+      "change": "-6 bp Fri",
+      "value": "4.87%"
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-5.8% Thu",
-      "value": "$77.15"
+      "change": "-6.3% Thu",
+      "value": "$76.75"
     },
     {
       "asset": "Bitcoin",
       "change": "-0.1% Thu",
-      "value": "$46,837"
+      "value": "$46,830"
     }
   ],
   "source": "free-agent",
   "stories": [
     {
       "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "German Stocks Fall 2.3% As Growth Concerns, Rate Hike Outlook Weigh",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/german-stocks-fall-23-growth-concerns-rate-hike-outlook-weigh"
-        }
-      ],
-      "what": "(RTTNews) - German stocks tumbled on Friday as rising concerns about growth amid prospects of further monetary tightening by some central banks, including the Federal Reserve, and continued uncertainty about sustainability of AI trade weighed on sentiment.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
         "Nasdaq",
         "Semiconductors",
-        "Energy"
+        "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "Indian Shares End Choppy Session Higher As Oil Prices Slump",
-      "impact": "high",
+      "headline": "2 Beaten-Down Magnificent Seven Stocks to Buy Ahead of 2027 and Hold for 10 Years",
+      "impact": "medium",
       "sources": [
         {
           "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/indian-shares-end-choppy-session-higher-oil-prices-slump"
+          "url": "https://www.nasdaq.com/articles/2-beaten-down-magnificent-seven-stocks-buy-ahead-2027-and-hold-10-years"
         }
       ],
-      "what": "(RTTNews) - Indian shares reversed course to end sharply higher on Friday as a sharp fall in oil prices as well as growing concerns over the artificial intelligence trade outweighed investor anxiety over further Fed tightening.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+      "what": "Meta Platforms and Alphabet are investing in AI opportunities that could boost revenue, profits, and margins over the long term.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     },
     {
       "affected": [
@@ -106,6 +83,44 @@
       ],
       "what": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
       "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "neutral",
+      "headline": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "S&P 500",
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+        }
+      ],
+      "what": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
     },
     {
       "affected": [
@@ -132,61 +147,6 @@
         "Treasuries",
         "Financials"
       ],
-      "effect": "bearish",
-      "headline": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/can-the-us-stock-market-withstand-another-two-fed-rate-hikes-ubs-weighs-in-5081504"
-        }
-      ],
-      "what": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "AAPL",
-        "BAC",
-        "WMT",
-        "COST",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Recession risks are still underpriced by the market, and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
-      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries"
-      ],
-      "effect": "bearish",
-      "headline": "Stock futures drop as inflation worries resurface",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4681532-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "Stock futures drop as inflation worries resurface.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
       "effect": "neutral",
       "headline": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
       "impact": "medium",
@@ -201,21 +161,21 @@
     },
     {
       "affected": [
-        "COST",
         "S&P 500",
-        "Industrials"
+        "Treasuries",
+        "Financials"
       ],
       "effect": "neutral",
-      "headline": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "headline": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
       "impact": "medium",
       "sources": [
         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html"
         }
       ],
-      "what": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+      "what": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
@@ -224,17 +184,53 @@
         "Semiconductors",
         "S&P 500"
       ],
-      "effect": "neutral",
-      "headline": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+      "effect": "bearish",
+      "headline": "Nvidia’s China problem: A map through the indictments",
       "impact": "medium",
       "sources": [
         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
         }
       ],
-      "what": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+      "what": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+        }
+      ],
+      "what": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "neutral",
+      "headline": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+        }
+      ],
+      "what": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     }
   ],
   "watch": []
