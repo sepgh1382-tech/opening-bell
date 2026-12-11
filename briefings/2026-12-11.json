@@ -1,8 +1,8 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, the economy and inflation. The top story: European Shares Seen Lower Amid AI Jitters, Interest-rate Concerns. Of today's top 10 stories, 1 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "bottomLine": "The biggest themes right now are inflation, interest rates and trade policy. The top story: U.S. consumer prices dip in November, but annual rate still 3.7%. Of today's top 10 stories, 1 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
   "coverage": "Pre-market, Fri Dec 11",
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T06:36:52Z",
+  "generatedAt": "2026-12-11T08:33:59Z",
   "mood": "bearish",
   "moodReason": "The S&P 500 fell 2.9% in the last session. Of today's top 10 stories, 1 lean bullish and 5 lean bearish.",
   "snapshot": [
@@ -28,8 +28,8 @@
     },
     {
       "asset": "VIX",
-      "change": "+26.5% Thu",
-      "value": "26.23"
+      "change": "+5.5% Fri",
+      "value": "27.67"
     },
     {
       "asset": "10Y yield",
@@ -38,84 +38,17 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-3.3% Thu",
-      "value": "$79.20"
+      "change": "-5.0% Thu",
+      "value": "$77.84"
     },
     {
       "asset": "Bitcoin",
-      "change": "-7.3% Thu",
-      "value": "$46,738"
+      "change": "-0.4% Thu",
+      "value": "$46,679"
     }
   ],
   "source": "free-agent",
   "stories": [
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "European Shares Seen Lower Amid AI Jitters, Interest-rate Concerns",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/european-shares-seen-lower-amid-ai-jitters-interest-rate-concerns"
-        }
-      ],
-      "what": "(RTTNews) - European stocks may drift lower at open on Friday as investors fret over the outlook for AI trade and U.S. interest rates.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "Indian Shares Little Changed In Lackluster Trade",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/indian-shares-little-changed-lackluster-trade"
-        }
-      ],
-      "what": "(RTTNews) - Indian shares were moving in a narrow range on Friday, tracking weak cues from global markets amid concerns over AI trade and the outlook for U.S. interest rates.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "TSM",
-        "S&P 500",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Why is Taiwan Semiconductor Manufacturing stock sliding today?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-taiwan-semiconductor-manufacturing-stock-sliding-today-93CH-5081088"
-        },
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-atturra-stock-sliding-today-93CH-5081080"
-        },
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-centuria-capital-stock-sliding-today-93CH-5081077"
-        }
-      ],
-      "what": "Why is Taiwan Semiconductor Manufacturing stock sliding today?.",
-      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
-    },
     {
       "affected": [
         "S&P 500",
@@ -175,42 +108,6 @@
     {
       "affected": [
         "S&P 500",
-        "Industrials"
-      ],
-      "effect": "bearish",
-      "headline": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
-        }
-      ],
-      "what": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
-      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Nvidia shares test post-Huang departure lows as AI fears mount",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-test-posthuang-departure-lows-as-ai-fears-mount-5081075"
-        }
-      ],
-      "what": "Nvidia shares test post-Huang departure lows as AI fears mount.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
         "Treasuries",
         "Financials"
       ],
@@ -243,6 +140,98 @@
       ],
       "what": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
       "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "A rapid-fire update on all 32 stocks in our portfolio, including 8 to buy now",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html"
+        }
+      ],
+      "what": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+        }
+      ],
+      "what": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Nvidia’s China problem: A map through the indictments",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+        }
+      ],
+      "what": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
   "watch": []
