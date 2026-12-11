@@ -1,8 +1,8 @@
 {
-  "bottomLine": "The biggest themes right now are inflation, interest rates and trade policy. The top story: U.S. consumer prices dip in November, but annual rate still 3.7%. Of today's top 10 stories, 1 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "bottomLine": "The biggest themes right now are interest rates, inflation and trade policy. The top story: German Stocks Fall 2.3% As Growth Concerns, Rate Hike Outlook Weigh. Of today's top 10 stories, 1 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
   "coverage": "Pre-market, Fri Dec 11",
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T08:33:59Z",
+  "generatedAt": "2026-12-11T11:11:12Z",
   "mood": "bearish",
   "moodReason": "The S&P 500 fell 2.9% in the last session. Of today's top 10 stories, 1 lean bullish and 5 lean bearish.",
   "snapshot": [
@@ -28,8 +28,8 @@
     },
     {
       "asset": "VIX",
-      "change": "+5.5% Fri",
-      "value": "27.67"
+      "change": "-1.9% Fri",
+      "value": "25.72"
     },
     {
       "asset": "10Y yield",
@@ -38,17 +38,58 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-5.0% Thu",
-      "value": "$77.84"
+      "change": "-5.8% Thu",
+      "value": "$77.15"
     },
     {
       "asset": "Bitcoin",
-      "change": "-0.4% Thu",
-      "value": "$46,679"
+      "change": "-0.1% Thu",
+      "value": "$46,837"
     }
   ],
   "source": "free-agent",
   "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "German Stocks Fall 2.3% As Growth Concerns, Rate Hike Outlook Weigh",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/german-stocks-fall-23-growth-concerns-rate-hike-outlook-weigh"
+        }
+      ],
+      "what": "(RTTNews) - German stocks tumbled on Friday as rising concerns about growth amid prospects of further monetary tightening by some central banks, including the Federal Reserve, and continued uncertainty about sustainability of AI trade weighed on sentiment.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors",
+        "Energy"
+      ],
+      "effect": "bullish",
+      "headline": "Indian Shares End Choppy Session Higher As Oil Prices Slump",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/indian-shares-end-choppy-session-higher-oil-prices-slump"
+        }
+      ],
+      "what": "(RTTNews) - Indian shares reversed course to end sharply higher on Friday as a sharp fall in oil prices as well as growing concerns over the artificial intelligence trade outweighed investor anxiety over further Fed tightening.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
     {
       "affected": [
         "S&P 500",
@@ -69,26 +110,6 @@
     {
       "affected": [
         "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
         "Industrials",
         "Nasdaq",
         "Semiconductors"
@@ -104,6 +125,61 @@
       ],
       "what": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
       "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/can-the-us-stock-market-withstand-another-two-fed-rate-hikes-ubs-weighs-in-5081504"
+        }
+      ],
+      "what": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "AAPL",
+        "BAC",
+        "WMT",
+        "COST",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Recession risks are still underpriced by the market, and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "bearish",
+      "headline": "Stock futures drop as inflation worries resurface",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4681532-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Stock futures drop as inflation worries resurface.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
     },
     {
       "affected": [
@@ -158,79 +234,6 @@
         }
       ],
       "what": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "A rapid-fire update on all 32 stocks in our portfolio, including 8 to buy now",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html"
-        }
-      ],
-      "what": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
-        }
-      ],
-      "what": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
-      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Nvidia’s China problem: A map through the indictments",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
-        }
-      ],
-      "what": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
