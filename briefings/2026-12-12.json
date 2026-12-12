@@ -2,7 +2,7 @@
   "bottomLine": "The biggest themes right now are interest rates, inflation and earnings. The top story: Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes. Of today's top 10 stories, 4 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
   "coverage": "Weekend edition, week of Dec 7 to 11",
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T06:33:41Z",
+  "generatedAt": "2026-12-12T08:49:08Z",
   "mood": "bearish",
   "moodReason": "The S&P 500 fell 3.2% over the past week. Of today's top 10 stories, 4 lean bullish and 4 lean bearish.",
   "snapshot": [
@@ -43,8 +43,8 @@
     },
     {
       "asset": "Bitcoin",
-      "change": "+4.8% wk",
-      "value": "$47,521"
+      "change": "+10.3% wk",
+      "value": "$47,471"
     }
   ],
   "source": "free-agent",
