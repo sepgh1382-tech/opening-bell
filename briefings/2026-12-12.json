@@ -1,8 +1,8 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, inflation and earnings. The top story: Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes. Of today's top 10 stories, 5 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "bottomLine": "The biggest themes right now are the economy, interest rates and inflation. The top story: Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027. Of today's top 10 stories, 5 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
   "coverage": "Weekend edition, week of Dec 7 to 11",
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T11:32:05Z",
+  "generatedAt": "2026-12-12T15:36:00Z",
   "mood": "bearish",
   "moodReason": "The S&P 500 fell 3.2% over the past week. Of today's top 10 stories, 5 lean bullish and 3 lean bearish.",
   "snapshot": [
@@ -43,12 +43,32 @@
     },
     {
       "asset": "Bitcoin",
-      "change": "+11.0% wk",
-      "value": "$47,748"
+      "change": "+11.8% wk",
+      "value": "$48,101"
     }
   ],
   "source": "free-agent",
   "stories": [
+    {
+      "affected": [
+        "NVDA",
+        "AMD",
+        "S&P 500",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/prediction-artificial-intelligence-ai-stock-will-beat-nvidia-and-amd-2027"
+        }
+      ],
+      "what": "Applied Materials' semiconductor manufacturing equipment is in incredible demand.",
+      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
+    },
     {
       "affected": [
         "S&P 500",
@@ -162,43 +182,6 @@
     },
     {
       "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Rate sensitive stocks"
-      ],
-      "effect": "bullish",
-      "headline": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years, suggesting the rate peaked",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
         "S&P 500",
         "Treasuries",
         "Financials"
@@ -217,20 +200,37 @@
     },
     {
       "affected": [
-        "NFLX",
+        "Private: OpenAI",
         "S&P 500"
       ],
-      "effect": "bullish",
-      "headline": "Why Netflix Could Be a Big Winner in 2027",
+      "effect": "neutral",
+      "headline": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock?",
       "impact": "medium",
       "sources": [
         {
           "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/why-netflix-could-be-big-winner-2027"
+          "url": "https://www.nasdaq.com/articles/openais-growth-stalling-good-or-bad-anthropic-stock"
         }
       ],
-      "what": "Netflix stock is down about 38% this year, even though third-quarter revenue grew 12%.",
-      "why": "Results and outlook from NFLX move its shares and can set the tone for its sector."
+      "what": "OpenAI's revenue run rate barely moved between September and November.",
+      "why": "Results and outlook from Private: OpenAI move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "bullish",
+      "headline": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html"
+        }
+      ],
+      "what": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
     }
   ],
   "watch": []
