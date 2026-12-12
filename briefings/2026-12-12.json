@@ -1,237 +1,85 @@
 {
-  "bottomLine": "The biggest themes right now are the economy, interest rates and inflation. The top story: Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027. Of today's top 10 stories, 5 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Weekend edition, week of Dec 7 to 11",
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T15:36:00Z",
-  "mood": "bearish",
-  "moodReason": "The S&P 500 fell 3.2% over the past week. Of today's top 10 stories, 5 lean bullish and 3 lean bearish.",
+  "generatedAt": "2026-12-12T20:22:38Z",
+  "coverage": "Weekend edition, week of Dec 7 to 11, with index data verified through Fri Dec 4",
+  "mood": "mixed",
+  "moodReason": "The Fed raised rates this week and markets still expect another hike in January, but November inflation came in cooler than feared and Broadcom's AI outlook was raised. AI stocks remain volatile after the Nvidia filing scare.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "-3.2% wk",
-      "value": "7,066.17"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "-2.5% wk",
-      "value": "23,587.96"
-    },
-    {
-      "asset": "Dow",
-      "change": "-3.5% wk",
-      "value": "48,993.88"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "-4.6% wk",
-      "value": "2,646.16"
-    },
-    {
-      "asset": "VIX",
-      "change": "+7.3% wk",
-      "value": "23.25"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "-14 bp wk",
-      "value": "4.88%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "-7.2% wk",
-      "value": "$77.20"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "+11.8% wk",
-      "value": "$48,101"
-    }
+    {"asset": "S&P 500 (Fri Dec 4 close)", "value": "7,297.07", "change": "-1.5%"},
+    {"asset": "Dow Jones (Fri Dec 4 close)", "value": "50,760.79", "change": "-0.8%"},
+    {"asset": "Nasdaq Composite (Fri Dec 4 close)", "value": "24,186.78", "change": "-2.4%"},
+    {"asset": "Russell 2000 (Fri Dec 4 close)", "value": "2,772.90", "change": "-0.2%"},
+    {"asset": "Fed funds target range (after Dec 9 hike)", "value": "4.00% to 4.25%", "change": "+0.25 pt"},
+    {"asset": "CPI, headline (Nov, year over year)", "value": "3.7%", "change": "-0.1% month over month"},
+    {"asset": "CPI, core (Nov, year over year)", "value": "2.9%", "change": "0.2% month over month"},
+    {"asset": "Broadcom (AVGO), premarket Thu Dec 10", "value": "$320.30", "change": "+1.2%"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "NVDA",
-        "AMD",
-        "S&P 500",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/prediction-artificial-intelligence-ai-stock-will-beat-nvidia-and-amd-2027"
-        }
-      ],
-      "what": "Applied Materials' semiconductor manufacturing equipment is in incredible demand.",
-      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Fed raises interest rates by a quarter point to 4.00% to 4.25%",
+      "what": "The Federal Reserve raised its benchmark federal funds target range by 0.25 percentage points to 4.00% to 4.25% on Dec 9, 2026. The vote was 12 to 0.",
       "effect": "bearish",
-      "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
       "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "Financials", "Rate-sensitive growth stocks", "US Treasuries"],
+      "why": "Higher short-term rates raise borrowing costs for companies and consumers and make bonds more competitive with stocks. A hike at year end signals the Fed is still fighting inflation rather than moving toward cuts.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
-        }
-      ],
-      "what": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Federal Reserve", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"},
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
-        }
-      ],
-      "what": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries"
-      ],
+      "headline": "November CPI cools: headline down 0.1% on the month, core up 0.2%",
+      "what": "Consumer prices fell 0.1% in November from October and rose 3.7% from a year earlier. Core CPI, which excludes food and energy, rose 0.2% on the month and 2.9% on the year. Both readings matched the Dow Jones consensus. Energy fell 4.6%, led by an 8.6% drop in gasoline.",
       "effect": "neutral",
-      "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "Treasury yields", "Consumer discretionary", "Energy"],
+      "why": "The decline was driven by energy, while core inflation is still running above the Fed's goal, so the report did not lower the odds of more tightening. CME FedWatch data cited by CNBC showed about an 80% chance of another hike in January.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-        }
-      ],
-      "what": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"},
+        {"title": "CBS News", "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"}
+      ]
     },
     {
-      "affected": [
-        "AVGO",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Broadcom beats fiscal Q4 estimates and raises its AI chip outlook",
+      "what": "Broadcom reported adjusted earnings of $3.91 per share against about $3.83 expected, and revenue of $35.4 billion, up 97% year over year. AI semiconductor revenue rose 245% to $22.3 billion. It guided fiscal Q1 AI revenue to $26 billion and raised its fiscal 2027 AI chip forecast to $125 billion from $115 billion. It also raised its quarterly dividend 11% to $0.72 and authorized up to $20 billion of buybacks through 2027.",
       "effect": "bullish",
-      "headline": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["Broadcom (AVGO)", "Semiconductors", "AI infrastructure", "Nasdaq Composite"],
+      "why": "AI chip demand is the main earnings driver for large tech names, so a raised forecast supports the AI trade. Shares were only modestly higher, at about $320 premarket, and the stock has fallen over a third from its June high, so investors still want proof.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
-        }
-      ],
-      "what": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-      "why": "Results and outlook from AVGO move its shares and can set the tone for its sector."
+        {"title": "StockAnalysis", "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"},
+        {"title": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
+      "headline": "Nvidia filing delay report sends AI stocks lower on Dec 4",
+      "what": "A report that Nvidia could miss the deadline for its fiscal third-quarter 10-Q filing hit AI stocks on Friday Dec 4. The Nasdaq fell 2.4% and the S&P 500 fell 1.5%, with Nvidia the heaviest drag on the index. Reports conflict on the reason for the delay, and some say the company cited material weaknesses in internal controls.",
       "effect": "bearish",
-      "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["Nvidia (NVDA)", "Nasdaq 100", "AMD", "Broadcom", "Oracle"],
+      "why": "Investors are already questioning whether AI spending will earn enough profit to justify the capital going into chips and data centers. A filing delay or control problem at the largest AI chip company raises doubts about governance and reporting, and analysts called it a near-term binary event for AI stocks.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
-        }
-      ],
-      "what": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Investing.com via InvestingLive", "url": "https://investinglive.com/stocks/nvidia-shares-tumble-on-a-report-they-will-delay-10-q-filing/"},
+        {"title": "ROIC.ai", "url": "https://www.roic.ai/news/nvidia-10-q-delay-rattles-futures-ai-trade-sp-500-e-mini-down-05-nasdaq-100-off-174-12-04-2026"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "AI is changing the labor market, even if it’s not killing jobs",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
-        }
-      ],
-      "what": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bullish",
-      "headline": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue, or doing Trump any favors",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
-        }
-      ],
-      "what": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "Private: OpenAI",
-        "S&P 500"
-      ],
+      "headline": "Weak November jobs report lifts Treasuries and eases yields",
+      "what": "The US economy unexpectedly lost jobs in November, and the unemployment rate fell to 4.0%. Yields eased after the report, and oil prices also fell on Dec 4, according to AP.",
       "effect": "neutral",
-      "headline": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock?",
       "impact": "medium",
+      "affected": ["US Treasuries", "Small caps", "Russell 2000", "Fed policy outlook"],
+      "why": "A weaker labor market supports the case for slower rate hikes or eventual cuts, which is why bond yields fell. The Russell 2000, which is sensitive to borrowing costs, rose 0.8% for the week, but the same report weighed on growth expectations.",
       "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/openais-growth-stalling-good-or-bad-anthropic-stock"
-        }
-      ],
-      "what": "OpenAI's revenue run rate barely moved between September and November.",
-      "why": "Results and outlook from Private: OpenAI move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries"
-      ],
-      "effect": "bullish",
-      "headline": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html"
-        }
-      ],
-      "what": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+        {"title": "AP via La Nacion", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"},
+        {"title": "The Standard", "url": "https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Fri 12/18", "item": "Triple witching options and futures expiration, plus final University of Michigan consumer sentiment"},
+    {"when": "Early Jan", "item": "Next Fed meeting, where markets price about an 80% chance of another quarter-point hike"},
+    {"when": "Dates not confirmed", "item": "Next CPI and jobs releases. Check the BLS schedule, since this run could not verify them"}
+  ],
+  "bottomLine": "The Fed moved to a quarter-point hike this week, and markets expect another in January, so the rate backdrop has turned against stocks. November inflation cooled in line with forecasts, which keeps the hike path from accelerating. AI stocks are the swing factor, with Broadcom's raised outlook on one side and the Nvidia filing scare on the other. This edition could verify index closes only through Friday Dec 4, so the Dec 7 to 11 weekly performance is not included."
 }
