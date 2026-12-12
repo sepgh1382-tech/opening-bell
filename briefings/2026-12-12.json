@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, inflation and earnings. The top story: Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes. Of today's top 10 stories, 4 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "bottomLine": "The biggest themes right now are interest rates, inflation and earnings. The top story: Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes. Of today's top 10 stories, 5 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
   "coverage": "Weekend edition, week of Dec 7 to 11",
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T08:49:08Z",
+  "generatedAt": "2026-12-12T11:32:05Z",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 3.2% over the past week. Of today's top 10 stories, 4 lean bullish and 4 lean bearish.",
+  "moodReason": "The S&P 500 fell 3.2% over the past week. Of today's top 10 stories, 5 lean bullish and 3 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -43,8 +43,8 @@
     },
     {
       "asset": "Bitcoin",
-      "change": "+10.3% wk",
-      "value": "$47,471"
+      "change": "+11.0% wk",
+      "value": "$47,748"
     }
   ],
   "source": "free-agent",
@@ -85,26 +85,6 @@
         }
       ],
       "what": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "Chartstopper: December 11, 2026",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/economic-institute/chartstopper-121126"
-        }
-      ],
-      "what": "The Federal Reserve’s rate path was the big driver for markets this week, along with more developments in the artificial intelligence (AI) trade (as usual), and risks (that appear to be fading) of a partial government shutdown at midnight.",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
@@ -182,25 +162,6 @@
     },
     {
       "affected": [
-        "TSLA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/elon-musk-broke-his-silence-failed-tesla-spacex-merger-9-word-joke-shareholders-both"
-        }
-      ],
-      "what": "Electric vehicle maker Tesla and space-launch and AI outfit SpaceX -- both led by Elon Musk -- probably aren’t going to be merging anytime soon.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
         "NVDA",
         "Nasdaq",
         "Semiconductors"
@@ -235,6 +196,41 @@
       ],
       "what": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years, suggesting the rate peaked",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bullish",
+      "headline": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue, or doing Trump any favors",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+        }
+      ],
+      "what": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "NFLX",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Why Netflix Could Be a Big Winner in 2027",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/why-netflix-could-be-big-winner-2027"
+        }
+      ],
+      "what": "Netflix stock is down about 38% this year, even though third-quarter revenue grew 12%.",
+      "why": "Results and outlook from NFLX move its shares and can set the tone for its sector."
     }
   ],
   "watch": []
