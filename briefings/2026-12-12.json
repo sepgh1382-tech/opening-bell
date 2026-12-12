@@ -1,0 +1,241 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, inflation and earnings. The top story: Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes. Of today's top 10 stories, 4 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Weekend edition, week of Dec 7 to 11",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T06:33:41Z",
+  "mood": "bearish",
+  "moodReason": "The S&P 500 fell 3.2% over the past week. Of today's top 10 stories, 4 lean bullish and 4 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "-3.2% wk",
+      "value": "7,066.17"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "-2.5% wk",
+      "value": "23,587.96"
+    },
+    {
+      "asset": "Dow",
+      "change": "-3.5% wk",
+      "value": "48,993.88"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "-4.6% wk",
+      "value": "2,646.16"
+    },
+    {
+      "asset": "VIX",
+      "change": "+7.3% wk",
+      "value": "23.25"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "-14 bp wk",
+      "value": "4.88%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "-7.2% wk",
+      "value": "$77.20"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "+4.8% wk",
+      "value": "$47,521"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+        }
+      ],
+      "what": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+        }
+      ],
+      "what": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "Chartstopper: December 11, 2026",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/economic-institute/chartstopper-121126"
+        }
+      ],
+      "what": "The Federal Reserve’s rate path was the big driver for markets this week, along with more developments in the artificial intelligence (AI) trade (as usual), and risks (that appear to be fading) of a partial government shutdown at midnight.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "neutral",
+      "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        }
+      ],
+      "what": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
+        "AVGO",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+        }
+      ],
+      "what": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "why": "Results and outlook from AVGO move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+        }
+      ],
+      "what": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "AI is changing the labor market, even if it’s not killing jobs",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+        }
+      ],
+      "what": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
+    },
+    {
+      "affected": [
+        "TSLA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/elon-musk-broke-his-silence-failed-tesla-spacex-merger-9-word-joke-shareholders-both"
+        }
+      ],
+      "what": "Electric vehicle maker Tesla and space-launch and AI outfit SpaceX -- both led by Elon Musk -- probably aren’t going to be merging anytime soon.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "neutral",
+      "headline": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Rate sensitive stocks"
+      ],
+      "effect": "bullish",
+      "headline": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years, suggesting the rate peaked",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    }
+  ],
+  "watch": []
+}
