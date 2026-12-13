@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T14:13:00Z",
+  "coverage": "Weekend edition, week of Dec 7 to 11, with preview of Dec 14 to 18",
+  "mood": "bearish",
+  "moodReason": "All four major US benchmarks finished the week of Dec 7 to 11 lower, with a partial rebound on Friday. The Fed's 25 basis point hike and signal of more increases in 2027 point to tighter money ahead.",
+  "snapshot": [
+    {"asset": "S&P 500", "value": "7,066.17", "change": "-3.2% (week)"},
+    {"asset": "Dow Jones Industrial Average", "value": "48,993.88", "change": "-3.5% (week)"},
+    {"asset": "Nasdaq Composite", "value": "23,587.96", "change": "-2.5% (week)"},
+    {"asset": "US CPI, November (year over year)", "value": "3.7%", "change": "-0.1% (month over month)"}
+  ],
+  "stories": [
+    {
+      "headline": "Fed raises rates by 25 basis points and signals more hikes in 2027",
+      "what": "The Federal Reserve lifted its benchmark rate by a quarter point at its December meeting, despite White House pressure to cut. Policymakers signaled two more hikes next year.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Russell 2000", "Rate-sensitive banks and homebuilders"],
+      "why": "Higher short-term borrowing costs raise the discount rate on future earnings and pressure smaller companies that depend on floating-rate debt. A longer hiking path makes it harder for stocks to rally.",
+      "sources": [
+        {"title": "Federal Reserve", "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"},
+        {"title": "Central Banking", "url": "https://www.centralbanking.com/node/7978186"},
+        {"title": "WCAX", "url": "https://www.wcax.com/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come/"},
+        {"title": "Greenleaf Trust", "url": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"}
+      ]
+    },
+    {
+      "headline": "Major US stock indexes post a losing week, with a partial Friday rebound",
+      "what": "The S&P 500 closed at 7,066.17 on Dec 11, down about 3.2% for the week. The Dow fell about 3.5% to 48,993.88, the Nasdaq Composite lost about 2.5% to 23,587.96, and the Russell 2000 dropped about 4.6%. Stocks recovered some ground on Friday.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Dow Jones Industrial Average", "Nasdaq Composite", "Russell 2000"],
+      "why": "A broad weekly decline, with small caps falling the most, shows investors repricing for tighter policy. The Friday bounce did not reverse the weekly trend.",
+      "sources": [
+        {"title": "STL News", "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"},
+        {"title": "La Nacion", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"}
+      ]
+    },
+    {
+      "headline": "Headline inflation holds at 3.7% in November as gasoline prices fall",
+      "what": "Consumer prices were 3.7% higher than a year earlier. The monthly headline measure fell 0.1% as gasoline got cheaper, while core prices kept rising.",
+      "effect": "neutral",
+      "impact": "high",
+      "affected": ["US Treasuries", "Fed-sensitive growth stocks", "Consumer staples"],
+      "why": "Cheaper energy helps the headline number, but firm core inflation keeps the Fed on its hiking path. That limits the upside for rate-sensitive stocks.",
+      "sources": [
+        {"title": "StockAnalysis", "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"},
+        {"title": "Baby Pips", "url": "https://www.babypips.com/news/headline-us-cpi-november-2026-fell-0-1-percent-core-rises"},
+        {"title": "Bureau of Labor Statistics", "url": "https://www.bls.gov/news.release/archives/cpi_12102026.pdf"}
+      ]
+    }
+  ],
+  "watch": [
+    {"when": "Fri 12/18", "item": "Quarterly triple witching options and futures expiration"},
+    {"when": "Fri 12/18", "item": "Leading economic indicators and final University of Michigan consumer sentiment survey"}
+  ],
+  "bottomLine": "Stocks ended a losing week while the Fed moved to tighten policy and signaled more hikes in 2027. Headline inflation eased on cheaper gasoline, but core prices kept rising, so relief from rate pressure looks limited. Next week's focus shifts to triple witching and the final sentiment survey. Until the rate path is clearer, the bias stays cautious."
+}
