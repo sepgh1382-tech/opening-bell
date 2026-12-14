@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T14:03:00Z",
+  "coverage": "Pre-market, Mon Dec 14, covering Fri Dec 11 close onward",
+  "mood": "mixed",
+  "moodReason": "The S&P 500 and the other majors finished the week of Dec 7 to 11 lower, but Friday's chip rebound and a slump in oil lifted futures into Monday. The Fed's second hike of 2026 and firm core inflation keep the backdrop tight.",
+  "snapshot": [
+    {"asset": "S&P 500", "value": "7,066.17", "change": "+0.3%"},
+    {"asset": "Dow Jones Industrial Average", "value": "48,993.88", "change": "-0.3%"},
+    {"asset": "Nasdaq Composite", "value": "23,587.96", "change": "+1.1%"},
+    {"asset": "10-year Treasury yield", "value": "4.89%", "change": "-0.02 pts"},
+    {"asset": "WTI crude oil", "value": "$77.00", "change": "-6.0%"}
+  ],
+  "stories": [
+    {
+      "headline": "Oracle reports fiscal Q2 results after the bell in a high-stakes test for the AI trade",
+      "what": "Oracle reports after the close on Monday, with a call at 5 p.m. ET. Analysts expect adjusted EPS of about $1.89 on revenue of roughly $21.3 billion. The stock is near $97, down about 61 percent from its June record.",
+      "effect": "neutral",
+      "impact": "high",
+      "affected": ["Oracle", "AI infrastructure stocks", "Software and cloud names", "Credit markets"],
+      "why": "Options imply a move of about 15 percent in either direction, the largest implied move for Oracle since 2011 per CNBC calculations. Investors will focus on its $664 billion backlog, cloud growth and $90 billion to $95 billion capex plan, which will test whether AI spending is paying off.",
+      "sources": [
+        {"title": "FX Leaders", "url": "https://www.fxleaders.com/news/2026/12/14/oracle-orcl-faces-high-stakes-earnings-test-today-after-60-stock-slide/"},
+        {"title": "Benzinga", "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64107765/oracle-dave-and-busters-and-3-stocks-to-watch-heading-into-monday"},
+        {"title": "Premarket Daily", "url": "https://premarketdaily.com/2026/12/14/oracle-earnings-test-ai-trade-while-crude-oils-collapse-lifts-futures/"}
+      ]
+    },
+    {
+      "headline": "Fed raises rates by a quarter point and projects two more hikes in 2027",
+      "what": "On Dec 9 the Fed lifted its target range to 4.00% to 4.25% in a unanimous vote, its second hike of 2026. Chair Kevin Warsh called inflation elevated and said further action was needed. Projections point to two or more hikes in 2027.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Russell 2000", "Banks", "Homebuilders", "Rate-sensitive growth stocks"],
+      "why": "Higher short-term rates raise borrowing costs and push up the discount rate on future earnings. Futures pricing reportedly put the odds of a January hike near 76 percent after the decision, so markets are pricing a longer tightening cycle.",
+      "sources": [
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"},
+        {"title": "Chase", "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"},
+        {"title": "Benzinga", "url": "https://www.benzinga.com/node/64020352"}
+      ]
+    },
+    {
+      "headline": "November CPI shows headline inflation at 3.7% and core at 2.9%, and stocks sold off",
+      "what": "Headline CPI rose 3.7 percent from a year earlier and fell 0.1 percent month over month as gasoline got cheaper. Core CPI rose 2.9 percent year over year and 0.2 percent month over month, below the 0.3 percent forecast. The Dow fell 3.1 percent to 49,149 and the S&P 500 fell 2.9 percent on Thursday.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Dow Jones Industrial Average", "Nasdaq Composite", "Financials"],
+      "why": "Core inflation is still well above the Fed's 2 percent target, which keeps the hiking path alive. Financial stocks led the decline on concerns about tighter credit.",
+      "sources": [
+        {"title": "CBS News", "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"},
+        {"title": "Benzinga", "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"},
+        {"title": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"}
+      ]
+    },
+    {
+      "headline": "Oil falls about 6 percent to its lowest since August, pulling yields lower",
+      "what": "WTI settled near $77 and Brent near $84.77 on Friday, both down close to 6 percent and at their lowest since August. The 10-year Treasury yield closed near 4.89 percent, down about 10 basis points on the week. One report cited a House resolution on ending hostilities with Iran as a driver.",
+      "effect": "bullish",
+      "impact": "medium",
+      "affected": ["Airlines", "Consumer discretionary", "Energy stocks", "US Treasuries"],
+      "why": "Cheaper energy eases inflation worries and helped bonds rally, but it weighed on energy shares, which dragged the Dow lower on Friday while airlines rose.",
+      "sources": [
+        {"title": "Premarket Daily", "url": "https://premarketdaily.com/2026/12/14/oracle-earnings-test-ai-trade-while-crude-oils-collapse-lifts-futures/"},
+        {"title": "Benzinga", "url": "https://www.benzinga.com/opinion/26/12/64110715/a-jan-fed-hike-in-the-cards-airline-stocks-rise-as-oil-sinks-chips-and-meta-bounce-but-ai-cloud-builders-keep-falling"}
+      ]
+    },
+    {
+      "headline": "Chip stocks rebound Friday, led by Broadcom after strong results and higher AI guidance",
+      "what": "Broadcom rose about 8.7 percent to $350.80 after better-than-expected fiscal fourth-quarter results and higher AI guidance. Micron gained about 6.6 percent, AMD about 3.2 percent and Nvidia about 1.6 percent to $127.53. The Nasdaq Composite rose 1.1 percent.",
+      "effect": "bullish",
+      "impact": "medium",
+      "affected": ["Broadcom", "Micron", "AMD", "Nvidia", "Semiconductor index"],
+      "why": "The rebound followed Thursday's sell-off and shows buyers still favor AI hardware. Some reports said the rally faded through the afternoon and was narrower than it looked at midday, so its durability is open to question.",
+      "sources": [
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html"},
+        {"title": "HeyGoTrade", "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-14-2026/"}
+      ]
+    },
+    {
+      "headline": "Key US data this week: November PPI on Tuesday and retail sales on Wednesday",
+      "what": "November PPI is due Tuesday, with consensus for a headline decline of about 0.2 percent month over month and core PPI up about 0.2 percent. November retail sales are due Wednesday alongside flash PMIs, with forecasts clustered around flat for the headline.",
+      "effect": "neutral",
+      "impact": "medium",
+      "affected": ["US Treasuries", "Consumer stocks", "Financials"],
+      "why": "A soft PPI and flat retail sales would support the view that inflation is cooling at the producer level, while a firm reading would add to hike bets for January. Forecasts vary, so the releases could move markets either way.",
+      "sources": [
+        {"title": "FXStreet", "url": "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"},
+        {"title": "Investing.com", "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"}
+      ]
+    },
+    {
+      "headline": "Several central banks are expected to raise rates this week",
+      "what": "Reuters notes that a number of central banks meet this week, with at least three expected to raise borrowing costs. A preview cites the ECB, BOE and BOJ as possible hikes, and Asian shares rose ahead of the meetings.",
+      "effect": "bearish",
+      "impact": "medium",
+      "affected": ["Global equities", "Currencies", "Bonds"],
+      "why": "Coordinated tightening raises the cost of capital worldwide and can strengthen the dollar, which has been on a long winning streak. That can weigh on multinational earnings and emerging-market assets.",
+      "sources": [
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html"},
+        {"title": "Investing.com", "url": "https://www.investing.com/analysis/us-dollar-ahead-of-ecb-boe-and-boj-hike-this-week-the-greenback-rides-high-200693523"}
+      ]
+    }
+  ],
+  "watch": [
+    {"when": "Mon 12/14", "item": "Oracle fiscal Q2 results and call after the close, 5 p.m. ET"},
+    {"when": "Tue 12/15", "item": "November producer price index"},
+    {"when": "Wed 12/16", "item": "November retail sales, industrial production and flash PMIs"},
+    {"when": "This week", "item": "ECB, BOE and BOJ rate decisions, with hikes expected by some"},
+    {"when": "Fri 12/18", "item": "Final December consumer sentiment and quarterly triple witching expiration"}
+  ],
+  "bottomLine": "The S&P 500 closed the week of Dec 7 to 11 down about 3.2 percent at 7,066.17, 9.6 percent below its Oct 6 high and just short of a correction. Friday's chip rebound and falling oil gave futures a modest lift into Monday, with Asian markets mostly higher. The Fed's second hike of 2026 and core inflation near 2.9 percent keep the path of policy tighter, so rallies may struggle to hold without a clear easing in inflation. Oracle's results after the bell are the first big test for the AI trade this week."
+}
