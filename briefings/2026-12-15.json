@@ -1,245 +1,76 @@
 {
-  "bottomLine": "The biggest themes right now are inflation, interest rates and earnings. The top story: Wall Street fades opening momentum as Oracle boost offset by mixed PPI, AI jitters. Of today's top 10 stories, 6 lean bullish and 1 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Market hours, updated 9:45 a.m. CT, Tue Dec 15",
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T15:45:15Z",
+  "generatedAt": "2026-12-15T14:18:00Z",
+  "coverage": "Pre-market, Tue Dec 15",
   "mood": "mixed",
-  "moodReason": "The S&P 500 fell 0.3% so far today. Of today's top 10 stories, 6 lean bullish and 1 lean bearish.",
+  "moodReason": "The S&P 500 fell 1.15% on Monday Dec 14 to 6,984.58, its lowest close since Nov 20, on AI and megacap jitters and hawkish Fed signals. Futures then rebounded Tuesday morning after Oracle's strong cloud results, so the tone is mixed.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "-0.3% Tue",
-      "value": "6,961.11"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "+0.1% Tue",
-      "value": "23,322.53"
-    },
-    {
-      "asset": "Dow",
-      "change": "-0.8% Tue",
-      "value": "48,130.01"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "-0.3% Tue",
-      "value": "2,611.47"
-    },
-    {
-      "asset": "VIX",
-      "change": "+2.2% Tue",
-      "value": "25.15"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "+0 bp Tue",
-      "value": "4.86%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "-1.5% Mon",
-      "value": "$76.33"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "-1.6% Mon",
-      "value": "$44,972"
-    }
+    {"asset": "S&P 500 (Dec 14 close)", "value": "6,984.58", "change": "-1.15%"},
+    {"asset": "Nvidia (Dec 14 close)", "value": "123.62", "change": "-3.1%"},
+    {"asset": "10-year Treasury yield", "value": "4.851%", "change": "-3.2 bp"},
+    {"asset": "Brent crude", "value": "about 85 a barrel", "change": "+1.4%"},
+    {"asset": "Fed funds target range", "value": "4.00% to 4.25%", "change": "Raised 25 bp on Dec 9"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "ORCL",
-        "S&P 500",
-        "Treasuries",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Oracle beats fiscal Q2 estimates on an 80% jump in cloud revenue",
+      "what": "Oracle reported fiscal second-quarter results that beat expectations and gave strong guidance, with cloud revenue up about 80%. Its shares rose in premarket trading, while its debt load is near $135 billion.",
       "effect": "bullish",
-      "headline": "Wall Street fades opening momentum as Oracle boost offset by mixed PPI, AI jitters",
       "impact": "high",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091"
-        }
-      ],
-      "what": "Wall Street fades opening momentum as Oracle boost offset by mixed PPI, AI jitters.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+      "affected": ["Nasdaq 100", "AI infrastructure", "Oracle (ORCL)"],
+      "why": "Strong cloud demand revived the AI trade after Monday's selloff in megacap tech. Investors will watch whether the debt load limits the spending that drives that growth.",
+      "sources": [{"title": "247 Wall St", "url": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/"}, {"title": "CNBC", "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"}]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Energy",
-        "Oil"
-      ],
-      "effect": "bullish",
-      "headline": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause, for now",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html"
-        }
-      ],
-      "what": "Canada’s inflation slowed to 2.4% in November as gasoline prices fell, strengthening the case for the Bank of Canada to hold rates steady on Jan. 27.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Nasdaq",
-        "Semiconductors",
-        "Energy",
-        "Oil"
-      ],
-      "effect": "bullish",
-      "headline": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Wholesale costs fell in November thanks to cheaper oil, but price pressures in the guts of the economy signaled the persistence of elevated inflation, especially in equipment tied to artificial intelligence.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
+      "headline": "Nvidia closes at its lowest level since May 2025 as AI jitters hit megacaps",
+      "what": "Nvidia closed Monday at $123.62, down 3.1%, its lowest close since May 2025. The shares have erased gains made since Jensen Huang returned as CEO.",
       "effect": "bearish",
-      "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
-        }
-      ],
-      "what": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+      "impact": "high",
+      "affected": ["Nvidia (NVDA)", "Semiconductors", "Nasdaq Composite"],
+      "why": "Nvidia is the largest weight in AI-linked indexes, so its slide pulled on the whole chip group and on the S&P 500. Further weakness would signal doubts about the AI spending cycle.",
+      "sources": [{"title": "CNBC", "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"}]
     },
     {
-      "affected": [
-        "ORCL",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "November producer prices fall 0.1%, but core prices rise 0.4%",
+      "what": "The headline producer price index fell 0.1% in November, in line with expectations. Core PPI, which excludes food and energy, rose 0.4% against a 0.2% forecast.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Treasury yields", "Rate-sensitive stocks"],
+      "why": "A hotter core reading keeps pressure on the Fed to keep tightening, which supports yields and weighs on valuations. The headline decline gives some relief, so the report is mixed.",
+      "sources": [{"title": "CNBC", "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"}]
+    },
+    {
+      "headline": "Fed hiked 25 bp to 4.00% to 4.25% on Dec 9 and signals two more hikes in 2027",
+      "what": "The Federal Reserve raised its target range to 4.00% to 4.25% in a 12 to 0 vote. The new dot plot shows a median 2027 rate of 4.6%, which points to two more quarter-point hikes next year.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Treasuries", "Financials", "Dollar"],
+      "why": "Markets had priced in a hike, but the hawkish dot plot pushed longer-term yields up. Traders now put the odds of a January hike near 85%, which keeps valuations under pressure.",
+      "sources": [{"title": "CNBC", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"}, {"title": "JPMorgan Chase", "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"}]
+    },
+    {
+      "headline": "US and India conclude interim trade agreement at G20 in Miami",
+      "what": "The United States and India concluded an interim trade agreement on the sidelines of the G20 in Miami. President Trump put its value at more than $500 billion, but it has not been formally signed and no effective date has been given.",
       "effect": "bullish",
-      "headline": "Why Oracle’s earnings beat could bring good news for the AI trade",
       "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
-      "why": "Results and outlook from ORCL move its shares and can set the tone for its sector."
+      "affected": ["Industrials", "Exporters", "Trade-exposed sectors"],
+      "why": "Lower trade friction helps exporters and supply chains, but markets will discount the headline figure until the deal is signed and has a date.",
+      "sources": [{"title": "CNBC", "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"}]
     },
     {
-      "affected": [
-        "AMZN",
-        "GOOGL",
-        "META",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Tesla wins EU approval for Assisted Driving",
+      "what": "Tesla received European Union approval for its Assisted Driving system, according to CNBC.",
       "effect": "bullish",
-      "headline": "Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/amazon-alphabet-and-meta-platforms-spent-163-billion-ai-capex-1-quarter-depreciation-bill"
-        }
-      ],
-      "what": "Depreciation is already growing faster than revenue at all three tech giants.",
-      "why": "Results and outlook from AMZN move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "AVGO",
-        "Private: OpenAI",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Private: OpenAI",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
-        }
-      ],
-      "what": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "PFE"
-      ],
-      "effect": "neutral",
-      "headline": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
       "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
-        }
-      ],
-      "what": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
-      "why": "Results and outlook from PFE move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "AMZN",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Nvidia reportedly gives Amazon extra time to pay billions for chips, testing the AI boom",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The chip giant gave Amazon 364 days to pay for deliveries of its graphics processing units, according to a published report.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "affected": ["Tesla (TSLA)", "Autos"],
+      "why": "A European approval opens a large new market for Tesla's driver-assistance software. The effect on the broader market is small.",
+      "sources": [{"title": "CNBC", "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"}]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Tue 12/15", "item": "Oracle earnings reaction and the rebound in AI and megacap stocks"},
+    {"when": "This week", "item": "Bank of England and ECB rate decisions, where hikes are expected"},
+    {"when": "Wed 12/23", "item": "PCE inflation report (date from a calendar aggregator, not checked against BEA)"}
+  ],
+  "bottomLine": "US stocks fell on Monday as AI and megacap names slid and the Fed's hawkish path weighed on valuations. Oracle's cloud results gave the market a bounce to start Tuesday, but the November core PPI reading keeps inflation risk in focus. Traders are pricing another hike in January, so rate expectations remain the main driver of the index."
 }
