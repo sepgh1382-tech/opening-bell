@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, earnings and AI and chip stocks. The top story: JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook. Of today's top 10 stories, 4 lean bullish and 6 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "bottomLine": "The biggest themes right now are interest rates, earnings and the broad market. The top story: Stocks are in correction. A recession signal is close. Of today's top 10 stories, 5 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
   "coverage": "Pre-market, Tue Dec 15",
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T10:49:48Z",
+  "generatedAt": "2026-12-15T13:20:54Z",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 1.2% in the last session. Of today's top 10 stories, 4 lean bullish and 6 lean bearish.",
+  "moodReason": "The S&P 500 fell 1.2% in the last session. Of today's top 10 stories, 5 lean bullish and 4 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -28,8 +28,8 @@
     },
     {
       "asset": "VIX",
-      "change": "-3.2% Tue",
-      "value": "23.83"
+      "change": "-5.2% Tue",
+      "value": "23.33"
     },
     {
       "asset": "10Y yield",
@@ -38,17 +38,37 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-1.3% Mon",
-      "value": "$76.54"
+      "change": "-0.4% Mon",
+      "value": "$77.18"
     },
     {
       "asset": "Bitcoin",
-      "change": "-0.8% Mon",
-      "value": "$45,323"
+      "change": "+0.2% Mon",
+      "value": "$45,790"
     }
   ],
   "source": "free-agent",
   "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Energy",
+        "Oil"
+      ],
+      "effect": "neutral",
+      "headline": "Stocks are in correction. A recession signal is close.",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The rebound for stocks is on a slippery slope, plus Oracle results, why the Fed will look past cheaper oil and more.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
     {
       "affected": [
         "JPM",
@@ -70,43 +90,22 @@
     },
     {
       "affected": [
-        "NVDA",
-        "AVGO",
+        "ORCL",
         "Nasdaq",
         "Semiconductors",
         "S&P 500"
       ],
-      "effect": "bearish",
-      "headline": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors",
+      "effect": "bullish",
+      "headline": "US stock futures up as Oracle results boost AI sentiment",
       "impact": "medium",
       "sources": [
         {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/broadcom-has-just-piled-more-misery-nvidia-stock-investors"
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
         }
       ],
-      "what": "The incredible demand for Broadcom's custom AI processors has encouraged the company to increase its AI revenue guidance.",
-      "why": "Results and outlook from NVDA move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "European Shares Edge Lower Amid AI Worries, Rate-hike Fears",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/european-shares-edge-lower-amid-ai-worries-rate-hike-fears"
-        }
-      ],
-      "what": "(RTTNews) - European stocks traded lower on Tuesday, extending losses from the previous session due to persistent AI worries and amid caution ahead of the European Central Bank and the Bank of England monetary policy decisions due on Thursday.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+      "what": "US stock futures up as Oracle results boost AI sentiment.",
+      "why": "Results and outlook from ORCL move its shares and can set the tone for its sector."
     },
     {
       "affected": [
@@ -128,79 +127,99 @@
     },
     {
       "affected": [
+        "BAC",
         "S&P 500",
         "Treasuries",
         "Financials"
       ],
-      "effect": "bearish",
-      "headline": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
-        }
-      ],
-      "what": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/chinese-executive-shao-resigns-from-lettall-days-after-us-nvidiachip-indictment-5086901"
-        },
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4682460-chinese-executive-accused-in-nvidia-chip-smuggling-case-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "ORCL",
-        "Nasdaq",
-        "Semiconductors"
-      ],
       "effect": "bullish",
-      "headline": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "headline": "Despite the stock-market selloff, fund managers are bullish. And that’s why Bank of America is still bearish.",
       "impact": "medium",
       "sources": [
         {
           "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories"
         }
       ],
-      "what": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
-      "why": "Results and outlook from ORCL move its shares and can set the tone for its sector."
+      "what": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half. If the Fed isn’t, this could spell trouble.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "TSLA",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+        },
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/eu-countries-approve-teslaassisted-driving-across-europe-5086909"
+        }
+      ],
+      "what": "Tesla said European Union countries had voted in favor of its assisted driving.",
+      "why": "Broad market moves show how investors are pricing the latest news and set the tone for the next session."
+    },
+    {
+      "affected": [
+        "MSFT",
+        "Nasdaq",
+        "Semiconductors",
+        "Bitcoin",
+        "Crypto stocks"
+      ],
+      "effect": "bullish",
+      "headline": "Microsoft Just Warned That AI Could Break Encryption Before Quantum Computers. Will New AI Safety Rules Really Save Crypto?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/microsoft-just-warned-ai-could-break-encryption-quantum-computers-will-new-ai-safety-rules"
+        }
+      ],
+      "what": "Recent AI discoveries have prompted companies to accelerate their cryptographic security upgrades.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     },
     {
       "affected": [
         "S&P 500",
         "Treasuries",
-        "Rate sensitive stocks"
+        "Financials"
       ],
-      "effect": "bullish",
-      "headline": "Treasury yields steady as traders brace for wholesale inflation data",
+      "effect": "bearish",
+      "headline": "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF",
       "impact": "medium",
       "sources": [
         {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/federal-reserves-december-interest-rate-hike-bad-news-popular-vanguard-etf"
         }
       ],
-      "what": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+      "what": "The Russell 2000 small-cap index has outperformed both the S&P 500 and Nasdaq-100 indexes so far in 2026.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "FTSE 100 Falls Amid BoE Rate Hike Expectations; Banks Hit Hard",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/ftse-100-falls-amid-boe-rate-hike-expectations-banks-hit-hard"
+        }
+      ],
+      "what": "(RTTNews) - U.K. stocks drifted lower on Tuesday, extending losses to a second straight session, as concerns about interest rate hikes by central banks, including the Bank of England (BoE), rendered the mood cautious.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
@@ -209,35 +228,16 @@
         "Financials"
       ],
       "effect": "bullish",
-      "headline": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates",
-      "impact": "medium",
+      "headline": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+      "impact": "low",
       "sources": [
         {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/fed-chair-kevin-warsh-just-gave-wall-street-unmistakable-6-word-clue-future-interest-rates"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html"
         }
       ],
-      "what": "Although the Dow Jones Industrial Average, S&P 500, and Nasdaq Composite reached all-time highs in 2026, the Federal Reserve’s rate-hiking cycle could alter Wall Street’s course.",
+      "what": "It marks the Reserve Bank of Australia’s first gold divestment in almost 30 years.",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/anthropic-vs-nvidia-which-better-ai-stock-own-next-5-years"
-        }
-      ],
-      "what": "Anthropic faces competition from Alphabet, Microsoft, Apple, Meta Platforms, and OpenAI. It will also have to keep spending heavily on computing power and research.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
   "watch": []
