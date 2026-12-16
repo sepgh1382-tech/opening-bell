@@ -1,0 +1,245 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, the job market and AI and chip stocks. The top story: European Shares Set To Follow Wall Street Lower. Of today's top 10 stories, 4 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Wed Dec 16",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T06:33:57Z",
+  "mood": "bearish",
+  "moodReason": "The S&P 500 fell 1.2% in the last session. Of today's top 10 stories, 4 lean bullish and 3 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "-1.2% Mon",
+      "value": "6,984.58"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "-1.2% Mon",
+      "value": "23,308.75"
+    },
+    {
+      "asset": "Dow",
+      "change": "-1.0% Mon",
+      "value": "48,499.55"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "-1.0% Mon",
+      "value": "2,620.58"
+    },
+    {
+      "asset": "VIX",
+      "change": "+5.8% Mon",
+      "value": "24.61"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "-2 bp Mon",
+      "value": "4.86%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "+0.3% Tue",
+      "value": "$76.34"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "-3.1% Tue",
+      "value": "$44,283"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "European Shares Set To Follow Wall Street Lower",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/european-shares-set-follow-wall-street-lower"
+        }
+      ],
+      "what": "(RTTNews) - European stocks may drift lower at open on Wednesday after major U.S. averages ended deep in the red overnight amid worries about AI profits, elevated inflation and a higher-for-longer interest rate regime.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+        }
+      ],
+      "what": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Energy",
+        "Oil"
+      ],
+      "effect": "neutral",
+      "headline": "How falling oil prices can take pressure off the Fed and help stocks",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
+        }
+      ],
+      "what": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "neutral",
+      "headline": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html"
+        },
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Principal says 401(k) access is back after a roughly 12-day outage. Experts say to check payroll contributions and withdrawals, transfers and pending requests.",
+      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/2-monster-ai-stocks-down-nearly-40-buy-market-sell-2027"
+        }
+      ],
+      "what": "Dell's AI backlog has reached $132 billion, up from $50 billion in just six months.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "MU",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/nvidia-vs-micron-which-artificial-intelligence-ai-stock-better-buy-right-now"
+        }
+      ],
+      "what": "Nvidia and Micron are at the center of the AI trade, but Micron is growing a little faster than Nvidia.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "PFE",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
+      "why": "Results and outlook from PFE move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "Private: OpenAI",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+        }
+      ],
+      "what": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "META",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "neutral",
+      "headline": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/meta-launches-muse-ai-agent-in-india-days-after-booting-rival-agents-off-whatsapp-5088938"
+        }
+      ],
+      "what": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Indian Shares Retreat As Banks And IT Stocks Drag",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/indian-shares-retreat-banks-and-it-stocks-drag"
+        }
+      ],
+      "what": "(RTTNews) - Indian shares fell notably on Wednesday, mirroring weak cues from global markets amid concerns over tightening financial conditions in the U.S. and mounting risks to the AI investment cycle.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    }
+  ],
+  "watch": []
+}
