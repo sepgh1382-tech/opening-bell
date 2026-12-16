@@ -1,242 +1,109 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, inflation and earnings. The top story: ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks. Of today's top 10 stories, 1 lean bullish and 7 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Wed Dec 16",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T12:23:13Z",
+  "generatedAt": "2026-12-16T22:08:00Z",
+  "coverage": "After close, Tue Dec 15 session, with week ahead",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 1.2% in the last session. Of today's top 10 stories, 1 lean bullish and 7 lean bearish.",
+  "moodReason": "All four major US indexes fell on Tuesday Dec 15, with the S&P 500 and Dow at their lowest closes since April, the Dow's fifth straight decline and its first loss of 2026. A hotter core PPI reading and rising Fed hike bets, plus AI financing worries, pushed stocks lower even as Oracle rallied.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "-1.2% Mon",
-      "value": "6,984.58"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "-1.2% Mon",
-      "value": "23,308.75"
-    },
-    {
-      "asset": "Dow",
-      "change": "-1.0% Mon",
-      "value": "48,499.55"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "-1.0% Mon",
-      "value": "2,620.58"
-    },
-    {
-      "asset": "VIX",
-      "change": "+0.0% Wed",
-      "value": "24.61"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "-2 bp Mon",
-      "value": "4.86%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "+1.4% Tue",
-      "value": "$77.12"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "-0.6% Tue",
-      "value": "$43,959"
-    }
+    {"asset": "S&P 500", "value": "6,893.46", "change": "-1.3%"},
+    {"asset": "Dow Jones Industrial Average", "value": "47,713.51", "change": "-1.6%"},
+    {"asset": "Nasdaq Composite", "value": "23,106.43", "change": "-0.9%"},
+    {"asset": "Russell 2000", "value": "2,585.55", "change": "-1.3%"},
+    {"asset": "Gold", "value": "about $3,706 an ounce", "change": "+1.1%"},
+    {"asset": "WTI crude oil", "value": "about $76.35 a barrel, a four-month low", "change": "-1.7%"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/ecb-rate-hike-expectations-weak-pmi-data-pressure-french-stocks"
-        }
-      ],
-      "what": "(RTTNews) - French stocks shed ground on Wednesday, extending losses to a fifth straight session, amid rising concerns about the outlook for interest rates. Flash data showing a sharp contraction in France's private sector activity in the month of December weighed as well on sent",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "German Stocks Hit 3-Week Low On Rate Hike Fears",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/german-stocks-hit-3-week-low-rate-hike-fears"
-        }
-      ],
-      "what": "(RTTNews) - German stocks fell on Wednesday, pushing the benchmark DAX down to a three-week low, as concerns related to AI trade and fears of monetary policy tightening by central banks weighed on sentiment. Data showing a contraction Germany's manufacturing activity and slowdown",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
-        }
-      ],
-      "what": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html"
-        }
-      ],
-      "what": "Even Americans who use AI regularly are worried about what the tech means for their futures, reflecting broader economic anxieties partly tied to inflation.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
-    },
-    {
-      "affected": [
-        "GS",
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Energy",
-        "Oil"
-      ],
-      "effect": "neutral",
-      "headline": "How falling oil prices can take pressure off the Fed and help stocks",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
-        }
-      ],
-      "what": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "One analyst has recalculated numbers to show just how cozy those relationship are.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
+      "headline": "Oracle beats on fiscal Q2 results and cloud growth, lifting its shares about 10%",
+      "what": "Oracle reported adjusted EPS of $2.04 against about $1.89 expected and revenue of $22.1 billion. Cloud revenue rose 80% to $14.3 billion, and remaining performance obligations reached $638 billion. Free cash flow was negative at about $24.4 billion.",
       "effect": "bullish",
-      "headline": "The mortgage market is 'frozen,' says MBA economist",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["ORCL", "AI infrastructure", "cloud software", "Nvidia"],
+      "why": "Oracle is a major AI data center spender, so its strong backlog and guidance for 36% to 40% revenue growth support the AI demand story. Its negative free cash flow is a reminder of how much capital the AI buildout requires.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html"
-        }
-      ],
-      "what": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/articles/oracle-jumps-1-5-cloud-003050894.html"},
+        {"title": "Finexus", "url": "https://api.finexus.net/api/news/earnings/138304/html"},
+        {"title": "Swingfolio", "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"}
+      ]
     },
     {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Hotter core PPI pushes up bets on further Fed tightening",
+      "what": "November headline producer prices slipped 0.1%, but core PPI rose 0.4%, about double the 0.2% forecast. Core PPI was up 4.9% from a year earlier. Fed hike odds for 2027 were cited near 83% in one report.",
       "effect": "bearish",
-      "headline": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq", "2-year and 10-year Treasuries", "rate-sensitive growth stocks"],
+      "why": "Hotter producer inflation makes it harder for the Fed to ease, so higher-for-longer rate expectations weigh on valuations, especially for long-duration tech. Treasury yields were near 4.84% to 4.88% for the 10-year after the report.",
       "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/how-nvidia-ceo-jensen-huang-got-entangled-in-china-chip-and-spy-scandal-5089594"
-        }
-      ],
-      "what": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "Lorosha", "url": "https://lorosha.substack.com/p/20261215-us"},
+        {"title": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"},
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"}
+      ]
     },
     {
-      "affected": [
-        "ORCL",
-        "Private: OpenAI",
-        "S&P 500"
-      ],
+      "headline": "Fed raised rates to 4.00% to 4.25% and signaled more tightening in 2027",
+      "what": "At its Dec 8 to 9 meeting the Fed raised the federal funds target range by 25 basis points, its second hike of 2026, in a 12 to 0 vote. Its projections show a median rate of 4.6% at the end of 2027, up from 4.1%. New York Fed President Williams said further tightening would likely be appropriate in 2027.",
       "effect": "bearish",
-      "headline": "OpenAI Might Be Slowing Down, and That's Bad News for Oracle Stock in 2027",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "banks", "homebuilders", "small caps"],
+      "why": "A higher policy rate path tightens financial conditions, which hits small caps and borrowing-heavy sectors hardest. Reports of a hike with more to come explain why stocks have struggled to rally since the decision.",
       "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/openai-might-be-slowing-down-and-thats-bad-news-oracle-stock-2027"
-        }
-      ],
-      "what": "ChatGPT creator OpenAI was once generating blistering revenue growth, but recent reports suggest its momentum has stalled.",
-      "why": "Results and outlook from ORCL move its shares and can set the tone for its sector."
+        {"title": "SCC Online", "url": "https://www.scconline.com/blog/post/2026/12/16/federal-reserve-interest-rate-hike-december-2026/"},
+        {"title": "investingLive", "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"}
+      ]
+    },
+    {
+      "headline": "AI financing worries hit chip and AI stocks, with Nvidia down about 3.5% on Tuesday",
+      "what": "Concerns about how AI projects are funded have weighed on tech stocks this week. Nvidia fell about 3.5% on Tuesday after dropping 5.5% on Thursday Dec 10. Neocloud firm Nscale paused construction on a key project amid a cash crunch, and chip-heavy markets in Taiwan and South Korea fell sharply in one wrap.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["Nvidia", "semiconductors", "Nasdaq", "AI data center suppliers"],
+      "why": "The AI trade is the main source of index earnings growth, so doubts about financing for data center buildouts can drag the whole market. Oracle's strong results gave a partial offset but did not lift the broader tech group.",
+      "sources": [
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"},
+        {"title": "SBS News", "url": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008893023"},
+        {"title": "Finviz", "url": "https://finviz.com/news/433394/dow-extends-losing-streak-as-tech-rally-fades"}
+      ]
+    },
+    {
+      "headline": "Micron and Nike report Thursday after the close, with Micron a key AI memory read",
+      "what": "Micron is expected to report EPS of about $38.30 on revenue near $62 billion. Nike is expected to report EPS of about $0.38 on revenue near $11.1 billion, down from $0.53 a year earlier.",
+      "effect": "neutral",
+      "impact": "high",
+      "affected": ["MU", "NKE", "semiconductors", "memory chips", "apparel and footwear"],
+      "why": "Micron's guidance on AI memory demand will be closely watched after the recent chip selloff, so it can move the whole semiconductor group. Nike's report gives a read on consumer spending and tariff pressure.",
+      "sources": [
+        {"title": "Investing.com", "url": "https://uk.investing.com/news/stock-market-news/micron-accenture-nike-and-more-set-to-report-earnings-thursday-93CH-5040265"},
+        {"title": "StockTwits", "url": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-13-2026/cN5tjQcR9zw"}
+      ]
+    },
+    {
+      "headline": "Oil falls to a four-month low while gold edges higher",
+      "what": "WTI crude fell about 1.7% to roughly $76.35 a barrel, a four-month low. Gold rose about 1.1% to near $3,706 after giving back early gains following the PPI release.",
+      "effect": "neutral",
+      "impact": "low",
+      "affected": ["energy sector", "gold miners", "inflation expectations"],
+      "why": "Softer oil helps lower inflation expectations, which eases some pressure on the Fed, but weakness in energy stocks, the S&P's weakest sector on Tuesday, offsets that benefit.",
+      "sources": [
+        {"title": "Babypips", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-15"}
+      ]
+    },
+    {
+      "headline": "Dollar on track for an eighth straight weekly gain as bitcoin slips below $45,000",
+      "what": "Bitcoin dipped below $44,000 early on Tuesday and recovered to about $45,000 by the close. The dollar has risen for eight straight weeks, per CoinDesk.",
+      "effect": "bearish",
+      "impact": "low",
+      "affected": ["bitcoin", "crypto stocks", "emerging market assets"],
+      "why": "A strong dollar and high real yields reduce demand for risk assets, and bitcoin has been trading with the broader risk-off mood in stocks.",
+      "sources": [
+        {"title": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"},
+        {"title": "Babypips", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-15"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Thu 12/17", "item": "Micron and Nike earnings, after the close"},
+    {"when": "Fri 12/18", "item": "Carnival earnings, before the open"},
+    {"when": "Wed 12/23", "item": "November PCE inflation report"}
+  ],
+  "bottomLine": "US stocks closed lower on Dec 15, with the Dow and S&P 500 at their lowest levels since April as hotter producer prices and a Fed that has just hiked and signaled more tightening weighed on valuations. AI financing doubts kept tech under pressure, and Oracle's strong quarter was a bright spot rather than a turning point. This week's Micron and Nike reports and the late-December PCE data will decide whether the selloff deepens or stabilizes."
 }
