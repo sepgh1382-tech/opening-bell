@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, the economy and the job market. The top story: New York Fed President Williams points to more rate hikes, cites AI's impact. Of today's top 10 stories, 2 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "bottomLine": "The biggest themes right now are interest rates, inflation and earnings. The top story: ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks. Of today's top 10 stories, 1 lean bullish and 7 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
   "coverage": "Pre-market, Wed Dec 16",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:38:17Z",
+  "generatedAt": "2026-12-16T12:23:13Z",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 1.2% in the last session. Of today's top 10 stories, 2 lean bullish and 4 lean bearish.",
+  "moodReason": "The S&P 500 fell 1.2% in the last session. Of today's top 10 stories, 1 lean bullish and 7 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -28,8 +28,8 @@
     },
     {
       "asset": "VIX",
-      "change": "-1.5% Wed",
-      "value": "24.23"
+      "change": "+0.0% Wed",
+      "value": "24.61"
     },
     {
       "asset": "10Y yield",
@@ -38,17 +38,55 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "+0.2% Tue",
-      "value": "$76.20"
+      "change": "+1.4% Tue",
+      "value": "$77.12"
     },
     {
       "asset": "Bitcoin",
-      "change": "-1.0% Tue",
-      "value": "$43,784"
+      "change": "-0.6% Tue",
+      "value": "$43,959"
     }
   ],
   "source": "free-agent",
   "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "ECB Rate Hike Expectations, Weak PMI Data Pressure French Stocks",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/ecb-rate-hike-expectations-weak-pmi-data-pressure-french-stocks"
+        }
+      ],
+      "what": "(RTTNews) - French stocks shed ground on Wednesday, extending losses to a fifth straight session, amid rising concerns about the outlook for interest rates. Flash data showing a sharp contraction in France's private sector activity in the month of December weighed as well on sent",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "German Stocks Hit 3-Week Low On Rate Hike Fears",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/german-stocks-hit-3-week-low-rate-hike-fears"
+        }
+      ],
+      "what": "(RTTNews) - German stocks fell on Wednesday, pushing the benchmark DAX down to a three-week low, as concerns related to AI trade and fears of monetary policy tightening by central banks weighed on sentiment. Data showing a contraction Germany's manufacturing activity and slowdown",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
     {
       "affected": [
         "S&P 500",
@@ -73,21 +111,20 @@
       "affected": [
         "S&P 500",
         "Treasuries",
-        "Financials",
         "Nasdaq",
         "Semiconductors"
       ],
       "effect": "bearish",
-      "headline": "Asian Shares Mostly Lower As AI Worries Persist",
-      "impact": "medium",
+      "headline": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+      "impact": "high",
       "sources": [
         {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/asian-shares-mostly-lower-ai-worries-persist"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html"
         }
       ],
-      "what": "(RTTNews) - Asian stocks recovered from an early slide on Wednesday but still ended the day mostly lower amid Fed rate hike expectations and concerns over the cost of data-enter buildout.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+      "what": "Even Americans who use AI regularly are worried about what the tech means for their futures, reflecting broader economic anxieties partly tied to inflation.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
     },
     {
       "affected": [
@@ -105,26 +142,8 @@
           "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories"
         }
       ],
-      "what": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases next year.",
+      "what": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases.",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Rate sensitive stocks"
-      ],
-      "effect": "bearish",
-      "headline": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
-        }
-      ],
-      "what": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
-      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
     },
     {
       "affected": [
@@ -148,81 +167,19 @@
     },
     {
       "affected": [
-        "S&P 500",
-        "Treasuries"
+        "Nasdaq",
+        "Semiconductors"
       ],
       "effect": "neutral",
-      "headline": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
+      "headline": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
       "impact": "medium",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html"
-        },
         {
           "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories"
         }
       ],
-      "what": "Principal says 401(k) access is back after a roughly 12-day outage. Experts say to check payroll contributions and withdrawals, transfers and pending requests.",
-      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "Where Will Nvidia Stock Be in 3 Years?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/where-will-nvidia-stock-be-3-years-0"
-        }
-      ],
-      "what": "Demand for computing power to run AI could more than triple by 2030.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Private: OpenAI",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
-        }
-      ],
-      "what": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "3 Things Investors Should Know About Vince's Q3 Earnings",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/3-things-investors-should-know-about-vinces-q3-earnings"
-        },
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/3-things-investors-should-know-about-zto-express-q3-earnings"
-        }
-      ],
-      "what": "Net sales rose 15.3% to $98.2 million behind the OVO acquisition.",
+      "what": "One analyst has recalculated numbers to show just how cozy those relationship are.",
       "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     },
     {
@@ -232,16 +189,53 @@
         "Financials"
       ],
       "effect": "bullish",
-      "headline": "European indexes retreat ahead of ECB policy decision",
-      "impact": "low",
+      "headline": "The mortgage market is 'frozen,' says MBA economist",
+      "impact": "medium",
       "sources": [
         {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4683134-european-stocks-retreat-ahead-of-ecb-policy-decision?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html"
         }
       ],
-      "what": "European indexes retreat ahead of ECB policy decision.",
+      "what": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/how-nvidia-ceo-jensen-huang-got-entangled-in-china-chip-and-spy-scandal-5089594"
+        }
+      ],
+      "what": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "ORCL",
+        "Private: OpenAI",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "OpenAI Might Be Slowing Down, and That's Bad News for Oracle Stock in 2027",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/openai-might-be-slowing-down-and-thats-bad-news-oracle-stock-2027"
+        }
+      ],
+      "what": "ChatGPT creator OpenAI was once generating blistering revenue growth, but recent reports suggest its momentum has stalled.",
+      "why": "Results and outlook from ORCL move its shares and can set the tone for its sector."
     }
   ],
   "watch": []
