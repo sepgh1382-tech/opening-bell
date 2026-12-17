@@ -1,239 +1,91 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, earnings and AI and chip stocks. The top story: Asia stocks rise on chipmaker gains; central bank decisions loom. Of today's top 10 stories, 6 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Thu Dec 17",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T07:17:45Z",
-  "mood": "bullish",
-  "moodReason": "The S&P 500 rose 1.2% in the last session. Of today's top 10 stories, 6 lean bullish and 3 lean bearish.",
+  "generatedAt": "2026-12-17T14:10:00Z",
+  "coverage": "Pre-market, Thu Dec 17 (data through the Tue Dec 15 close; Wed Dec 16 close not found)",
+  "mood": "bearish",
+  "moodReason": "The Dow fell for a fifth straight session and closed down year to date for the first time in 2026 after a hotter than expected core producer price report pushed yields higher. Markets are also weighing a Fed that has started hiking and signalled more increases in 2027.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "+1.2% Wed",
-      "value": "6,974.08"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "+1.5% Wed",
-      "value": "23,448.50"
-    },
-    {
-      "asset": "Dow",
-      "change": "+0.4% Wed",
-      "value": "47,916.42"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "+0.8% Wed",
-      "value": "2,606.77"
-    },
-    {
-      "asset": "VIX",
-      "change": "-6.4% Wed",
-      "value": "23.77"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "+6 bp Wed",
-      "value": "4.89%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "+1.9% Wed",
-      "value": "$79.81"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "+2.0% Wed",
-      "value": "$45,108"
-    }
+    {"asset": "S&P 500", "value": "6,893.46", "change": "-1.30%"},
+    {"asset": "Dow Jones Industrial Average", "value": "47,713.51", "change": "-1.62%"},
+    {"asset": "Nasdaq Composite", "value": "23,106.43", "change": "-0.87%"},
+    {"asset": "10-year Treasury yield", "value": "about 4.87%", "change": "higher after PPI release"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "Asia stocks rise on chipmaker gains; central bank decisions loom",
-      "impact": "medium",
+      "headline": "Hotter core producer prices push Treasury yields up",
+      "what": "The November producer price index fell 0.1 percent on headline terms, helped by a 15.6 percent drop in gasoline, but core prices rose 0.4 percent against 0.2 percent expected. The 10-year yield rose to about 4.87 percent after the report.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq", "Treasuries", "rate-sensitive growth stocks"],
+      "why": "Stronger core inflation lowers the odds the Fed pauses, and higher yields reduce what investors are willing to pay for stocks.",
       "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-on-chipmaker-gains-central-bank-decisions-loom-5091528"
-        }
-      ],
-      "what": "Asia stocks rise on chipmaker gains; central bank decisions loom.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "The Street Pro", "url": "https://pro.thestreet.com/market-commentary/hot-core-producer-prices-give-fed-no-reason-to-pause"},
+        {"title": "Journal Arta", "url": "https://journalarta.com/en/2026/12/15/us-treasury-yields-steady-november-ppi-fed-outlook/"}
+      ]
     },
     {
-      "affected": [
-        "MU",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "Asia equity markets mostly rise on chipmaker boost; investors eye Micron earnings",
-      "impact": "medium",
+      "headline": "Dow closes down 786 points in its fifth straight loss",
+      "what": "The Dow fell 786.04 points, or 1.62 percent, to 47,713.51. The S&P 500 lost 1.30 percent to 6,893.46 and the Nasdaq Composite fell 0.87 percent to 23,106.43. The Dow closed down year to date for the first time in 2026, and lower oil prices weighed on energy shares.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["Dow Jones", "S&P 500", "Nasdaq", "energy"],
+      "why": "The broad selloff followed the inflation data and reflects investor worry about rates and energy prices heading into the holiday period.",
       "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4683636-asia-equity-markets-climb-on-chipmaker-boost-investors-eye-micron-earnings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "Asia equity markets mostly rise on chipmaker boost; investors eye Micron earnings.",
-      "why": "Results and outlook from MU move its shares and can set the tone for its sector."
+        {"title": "Honolulu Star-Advertiser", "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/dow-drops-786-points-as-energy-shares-weigh-despite-oracle-rally/"},
+        {"title": "The Star (Malaysia)", "url": "https://www.thestar.com.my/business/2026/12/16/oracle-jumps-but-energy-stocks-drag-wall-st-lower"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bullish",
-      "headline": "European Shares Seen Higher At Open Ahead Of ECB, BoE Meetings",
+      "headline": "Nvidia pauses shipments of some AI chips to China",
+      "what": "Sources told Reuters and other outlets that Nvidia has halted shipments of several AI chips to Chinese customers, including the L20 and RTX Pro models, even though they comply with US export rules. Some December orders were also cancelled. Nvidia has not publicly explained the decision or said when shipments could resume.",
+      "effect": "bearish",
       "impact": "medium",
+      "affected": ["NVDA", "AI semiconductors"],
+      "why": "Nvidia is one of the largest weights in the S&P 500 and China is an important AI market, so the pause adds uncertainty to the chip sector at a time when investors are already questioning AI spending.",
       "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/european-shares-seen-higher-open-ahead-ecb-boe-meetings"
-        }
-      ],
-      "what": "(RTTNews) - European stocks are seen opening higher on Thursday as investors await monetary policy announcements from the European Central Bank (ECB) and the Bank of England (BoE) later in the day.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Business Today", "url": "https://www.businesstoday.com.my/2026/12/15/nvidia-suspends-shipments-of-ai-chips-to-china-under-export-controls/"},
+        {"title": "South China Morning Post", "url": "https://scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"}
+      ]
     },
     {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Fed raises rates to 4 to 4.25 percent and median dot plot shows more hikes in 2027",
+      "what": "On Dec 9 the Federal Reserve raised its target range by 25 basis points to 4 to 4.25 percent in a unanimous vote, the second hike under Chair Kevin Warsh. The updated dot plot pencils in about 50 basis points of further hikes in 2027.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "banks", "Treasuries", "housing and credit-sensitive stocks"],
+      "why": "Tighter policy raises borrowing costs and weighs on valuations, and signalled hikes keep markets sensitive to every inflation report.",
+      "sources": [
+        {"title": "Federal Reserve", "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"},
+        {"title": "Newsquawk", "url": "https://www.newsquawk.com/headlines/fed-hikes-rates-by-25bps-as-expected-to-400-425-decision-was-unanimous-median-2027-dot-plot-pencils-in-50bps-of-hikes"}
+      ]
+    },
+    {
+      "headline": "Oracle jumps after earnings beat and new cloud contracts with Google and Meta",
+      "what": "Oracle reported fiscal second-quarter adjusted EPS of $2.04 against $1.89 expected, and revenue of $22.1 billion against about $21.3 billion expected. Cloud revenue rose 80 percent and Oracle said it signed $42 billion of new cloud contracts with Google, Meta and other customers. Shares rose roughly 9 to 10 percent on Dec 15.",
+      "effect": "bullish",
+      "impact": "medium",
+      "affected": ["ORCL", "AI infrastructure", "GOOGL", "META"],
+      "why": "The results show AI data-center demand turning into revenue, which is the question investors have been asking about AI spending. It was a rare bright spot on a day the broader market fell.",
+      "sources": [
+        {"title": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/"},
+        {"title": "The Star (Malaysia)", "url": "https://www.thestar.com.my/business/2026/12/16/oracle-jumps-but-energy-stocks-drag-wall-st-lower"}
+      ]
+    },
+    {
+      "headline": "November payrolls fell by 6,000 while unemployment dipped to 4.0 percent",
+      "what": "The economy lost 6,000 jobs in November against expected gains of at least 86,000, and earlier months were revised lower. The unemployment rate fell from 4.1 to 4.0 percent, partly because the labor force shrank by 178,000. The report was released Dec 4.",
       "effect": "neutral",
-      "headline": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
       "impact": "medium",
+      "affected": ["Treasuries", "Fed rate expectations", "S&P 500"],
+      "why": "Weak hiring argues against overheating and could slow the pace of rate hikes, but the lower unemployment rate is mostly a result of fewer people looking for work, so the signal is mixed.",
       "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/big-shorts-michael-burry-just-went-long-nvidia-should-you-buy-ai-stock-now"
-        }
-      ],
-      "what": "Michael Burry said he had purchased long-dated calls on Nvidia.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Nvidia Stock Has Dropped 48%. Is it Time to Buy?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/nvidia-stock-has-dropped-48-it-time-buy"
-        }
-      ],
-      "what": "Nvidia stock has cratered over leadership challenges and fears about its business dealings with China.",
-      "why": "Deals often lift the target's shares and can signal confidence about valuations in the sector."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "History Says the Nasdaq Could Rebound in 2027. 3 AI Stocks to Buy Before It Does.",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/history-says-nasdaq-could-rebound-2027-3-ai-stocks-buy-it-does"
-        }
-      ],
-      "what": "Micron is the largest U.S.-based memory maker, and it has already reached agreements for most of its 2027 HBM supply.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "MSFT",
-        "AMZN",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
-        }
-      ],
-      "what": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
-        }
-      ],
-      "what": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "CRM",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "MU",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Micron’s earnings report is expected to show major growth, but Wall Street is jittery",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
-      "why": "Results and outlook from MU move its shares and can set the tone for its sector."
+        {"title": "Fox Business", "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Wed 12/23", "item": "PCE inflation and Q3 GDP (one calendar preview, confirm dates on the BEA site)"},
+    {"when": "Fri 12/25", "item": "Christmas Day, US markets closed"}
+  ],
+  "bottomLine": "Stocks are under pressure after a hotter producer price report and a Fed that has moved to rate hikes with more expected in 2027. The Dow is now down for 2026, and yields near 4.87 percent are a headwind for equities. Oracle's results show AI cloud demand is still strong, but Nvidia's China shipment pause is a reminder that export policy is a live risk. The Wednesday Dec 16 close could not be verified, so this briefing covers data through Tuesday."
 }
