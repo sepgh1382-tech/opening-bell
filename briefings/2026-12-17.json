@@ -1,0 +1,239 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, earnings and AI and chip stocks. The top story: Asia stocks rise on chipmaker gains; central bank decisions loom. Of today's top 10 stories, 6 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Thu Dec 17",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T07:17:45Z",
+  "mood": "bullish",
+  "moodReason": "The S&P 500 rose 1.2% in the last session. Of today's top 10 stories, 6 lean bullish and 3 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "+1.2% Wed",
+      "value": "6,974.08"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "+1.5% Wed",
+      "value": "23,448.50"
+    },
+    {
+      "asset": "Dow",
+      "change": "+0.4% Wed",
+      "value": "47,916.42"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "+0.8% Wed",
+      "value": "2,606.77"
+    },
+    {
+      "asset": "VIX",
+      "change": "-6.4% Wed",
+      "value": "23.77"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+6 bp Wed",
+      "value": "4.89%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "+1.9% Wed",
+      "value": "$79.81"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "+2.0% Wed",
+      "value": "$45,108"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-on-chipmaker-gains-central-bank-decisions-loom-5091528"
+        }
+      ],
+      "what": "Asia stocks rise on chipmaker gains; central bank decisions loom.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "MU",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "Asia equity markets mostly rise on chipmaker boost; investors eye Micron earnings",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4683636-asia-equity-markets-climb-on-chipmaker-boost-investors-eye-micron-earnings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Asia equity markets mostly rise on chipmaker boost; investors eye Micron earnings.",
+      "why": "Results and outlook from MU move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bullish",
+      "headline": "European Shares Seen Higher At Open Ahead Of ECB, BoE Meetings",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/european-shares-seen-higher-open-ahead-ecb-boe-meetings"
+        }
+      ],
+      "what": "(RTTNews) - European stocks are seen opening higher on Thursday as investors await monetary policy announcements from the European Central Bank (ECB) and the Bank of England (BoE) later in the day.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/big-shorts-michael-burry-just-went-long-nvidia-should-you-buy-ai-stock-now"
+        }
+      ],
+      "what": "Michael Burry said he had purchased long-dated calls on Nvidia.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Nvidia Stock Has Dropped 48%. Is it Time to Buy?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/nvidia-stock-has-dropped-48-it-time-buy"
+        }
+      ],
+      "what": "Nvidia stock has cratered over leadership challenges and fears about its business dealings with China.",
+      "why": "Deals often lift the target's shares and can signal confidence about valuations in the sector."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "History Says the Nasdaq Could Rebound in 2027. 3 AI Stocks to Buy Before It Does.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/history-says-nasdaq-could-rebound-2027-3-ai-stocks-buy-it-does"
+        }
+      ],
+      "what": "Micron is the largest U.S.-based memory maker, and it has already reached agreements for most of its 2027 HBM supply.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "MSFT",
+        "AMZN",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+        }
+      ],
+      "what": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+        }
+      ],
+      "what": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "CRM",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "MU",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Micron’s earnings report is expected to show major growth, but Wall Street is jittery",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+      "why": "Results and outlook from MU move its shares and can set the tone for its sector."
+    }
+  ],
+  "watch": []
+}
