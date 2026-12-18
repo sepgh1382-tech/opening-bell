@@ -1,50 +1,50 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, earnings and AI and chip stocks. The top story: Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat. Of today's top 10 stories, 3 lean bullish and 6 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Fri Dec 18",
+  "bottomLine": "The biggest themes right now are interest rates, trade policy and earnings. The top story: Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat. Of today's top 10 stories, 4 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 3:13 p.m. CT, Fri Dec 18",
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T06:34:35Z",
+  "generatedAt": "2026-12-18T21:13:49Z",
   "mood": "bullish",
-  "moodReason": "The S&P 500 rose 3.2% in the last session. Of today's top 10 stories, 3 lean bullish and 6 lean bearish.",
+  "moodReason": "The S&P 500 rose 1.5% today. Of today's top 10 stories, 4 lean bullish and 4 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
-      "change": "+3.2% Thu",
-      "value": "7,196.60"
+      "change": "+1.5% Fri",
+      "value": "7,301.33"
     },
     {
       "asset": "Nasdaq",
-      "change": "+4.1% Thu",
-      "value": "24,420.18"
+      "change": "+1.9% Fri",
+      "value": "24,888.18"
     },
     {
       "asset": "Dow",
-      "change": "+2.2% Thu",
-      "value": "48,973.79"
+      "change": "+1.2% Fri",
+      "value": "49,574.63"
     },
     {
       "asset": "Russell 2000",
-      "change": "+2.3% Thu",
-      "value": "2,667.86"
+      "change": "+0.7% Fri",
+      "value": "2,686.39"
     },
     {
       "asset": "VIX",
-      "change": "-14.3% Thu",
-      "value": "20.38"
+      "change": "-15.1% Fri",
+      "value": "17.30"
     },
     {
       "asset": "10Y yield",
-      "change": "+8 bp Thu",
-      "value": "4.97%"
+      "change": "+1 bp Fri",
+      "value": "4.98%"
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-1.2% Thu",
-      "value": "$80.54"
+      "change": "-0.7% Thu",
+      "value": "$80.94"
     },
     {
       "asset": "Bitcoin",
-      "change": "+1.8% Thu",
-      "value": "$44,795"
+      "change": "+1.6% Thu",
+      "value": "$45,497"
     }
   ],
   "source": "free-agent",
@@ -74,38 +74,40 @@
       "affected": [
         "S&P 500",
         "Treasuries",
-        "Financials"
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
       ],
-      "effect": "bearish",
-      "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "effect": "bullish",
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "impact": "high",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
         }
       ],
-      "what": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "what": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
-        "MU",
+        "S&P 500",
+        "Industrials",
         "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
+        "Semiconductors"
       ],
-      "effect": "neutral",
-      "headline": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "effect": "bearish",
+      "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
       "impact": "medium",
       "sources": [
         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
         }
       ],
-      "what": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-      "why": "Results and outlook from MU move its shares and can set the tone for its sector."
+      "what": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
     },
     {
       "affected": [
@@ -128,45 +130,104 @@
     },
     {
       "affected": [
-        "NKE",
-        "S&P 500"
+        "S&P 500",
+        "Treasuries",
+        "Financials"
       ],
-      "effect": "bearish",
-      "headline": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "effect": "neutral",
+      "headline": "Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027",
       "impact": "medium",
       "sources": [
         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories"
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
         }
       ],
-      "what": "Revenue drops again, with particular weakness in Greater China.",
-      "why": "Results and outlook from NKE move its shares and can set the tone for its sector."
+      "what": "Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
         "MU",
-        "S&P 500"
+        "Nasdaq",
+        "Semiconductors"
       ],
-      "effect": "bearish",
-      "headline": "Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook",
+      "effect": "bullish",
+      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
       "impact": "medium",
       "sources": [
         {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4684188-asian-markets-mixed-after-boj-hikes-rate-to-15-us-futures-dip-on-micron-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
         }
       ],
-      "what": "Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook.",
+      "what": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
       "why": "Results and outlook from MU move its shares and can set the tone for its sector."
     },
     {
       "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html"
+        }
+      ],
+      "what": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "S&P 500",
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+        }
+      ],
+      "what": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "MU",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Another hot IPO is fast-tracked into the Nasdaq 100, plus, Micron moves up the AI food chain",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
+        }
+      ],
+      "what": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
         "MU",
         "S&P 500"
       ],
       "effect": "bearish",
-      "headline": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "headline": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
       "impact": "medium",
       "sources": [
         {
@@ -176,60 +237,6 @@
       ],
       "what": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
       "why": "Results and outlook from MU move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html"
-        }
-      ],
-      "what": "The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "GS",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Goldman Sachs names three airline stocks to buy for 2027 as fuel costs ease",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-names-three-airline-stocks-to-buy-for-2027-as-fuel-costs-ease-5094260"
-        }
-      ],
-      "what": "Goldman Sachs names three airline stocks to buy for 2027 as fuel costs ease.",
-      "why": "Deals often lift the target's shares and can signal confidence about valuations in the sector."
     }
   ],
   "watch": []
