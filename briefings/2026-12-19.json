@@ -1,0 +1,243 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, trade policy and earnings. The top story: Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat. Of today's top 10 stories, 4 lean bullish and 6 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Weekend edition, week of Dec 14 to 18",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T06:11:12Z",
+  "mood": "bullish",
+  "moodReason": "The S&P 500 rose 3.3% over the past week. Of today's top 10 stories, 4 lean bullish and 6 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "+3.3% wk",
+      "value": "7,301.33"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "+5.5% wk",
+      "value": "24,888.18"
+    },
+    {
+      "asset": "Dow",
+      "change": "+1.2% wk",
+      "value": "49,574.63"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "+1.5% wk",
+      "value": "2,687.17"
+    },
+    {
+      "asset": "VIX",
+      "change": "-25.2% wk",
+      "value": "17.39"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+10 bp wk",
+      "value": "4.98%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "+5.2% wk",
+      "value": "$81.25"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "+0.4% wk",
+      "value": "$47,135"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+        }
+      ],
+      "what": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+        }
+      ],
+      "what": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+        }
+      ],
+      "what": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+        }
+      ],
+      "what": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+        }
+      ],
+      "what": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "MU",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        }
+      ],
+      "what": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "why": "Results and outlook from MU move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+        }
+      ],
+      "what": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+        }
+      ],
+      "what": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "MU",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+        }
+      ],
+      "what": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "why": "Results and outlook from MU move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html"
+        }
+      ],
+      "what": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    }
+  ],
+  "watch": []
+}
