@@ -1,243 +1,82 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, trade policy and earnings. The top story: Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat. Of today's top 10 stories, 4 lean bullish and 6 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Weekend edition, week of Dec 14 to 18",
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T06:11:12Z",
-  "mood": "bullish",
-  "moodReason": "The S&P 500 rose 3.3% over the past week. Of today's top 10 stories, 4 lean bullish and 6 lean bearish.",
+  "generatedAt": "2026-12-19T14:22:00Z",
+  "coverage": "Weekend edition, week of Dec 14 to 18",
+  "mood": "mixed",
+  "moodReason": "Chip and AI stocks rallied hard on Dec 16 and Dec 17 after Micron's record quarter, but the Fed hiked rates on Dec 9 and signaled more hikes for 2027, and the 10-year Treasury yield sat near 4.9%. Strong earnings are offsetting rate pressure for now.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "+3.3% wk",
-      "value": "7,301.33"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "+5.5% wk",
-      "value": "24,888.18"
-    },
-    {
-      "asset": "Dow",
-      "change": "+1.2% wk",
-      "value": "49,574.63"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "+1.5% wk",
-      "value": "2,687.17"
-    },
-    {
-      "asset": "VIX",
-      "change": "-25.2% wk",
-      "value": "17.39"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "+10 bp wk",
-      "value": "4.98%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "+5.2% wk",
-      "value": "$81.25"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "+0.4% wk",
-      "value": "$47,135"
-    }
+    {"asset": "Fed funds target range", "value": "4.00% to 4.25%", "change": "+0.25 points (hike, Dec 9)"},
+    {"asset": "10-year Treasury yield", "value": "4.889%", "change": "+5 bp on Dec 16"},
+    {"asset": "Nasdaq Composite", "value": "Dec 17 session, level not confirmed", "change": "+971 points on Dec 17 (single source)"},
+    {"asset": "Dow Jones Industrial Average", "value": "Dec 17 session, level not confirmed", "change": "+1,057 points on Dec 17 (single source)"},
+    {"asset": "Micron (MU)", "value": "Record fiscal Q1 2027 revenue of $63.6 billion", "change": "+7.6% in regular session Dec 17, then lower after hours"},
+    {"asset": "WTI crude oil", "value": "Price not confirmed", "change": "+3.6% on Dec 16 after surprise inventory draw"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Industrials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Fed raises rates 25 basis points at final 2026 meeting and signals more hikes in 2027",
+      "what": "The Federal Open Market Committee lifted its target range to 4.00% to 4.25% on Dec 9 in a unanimous vote. The updated dot plot shows the median official expecting about two more hikes in 2027.",
       "effect": "bearish",
-      "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
       "impact": "high",
+      "affected": ["S&P 500", "Nasdaq", "rate-sensitive growth stocks", "banks", "homebuilders"],
+      "why": "Higher policy rates for longer raise borrowing costs and pressure valuations, especially for long-duration growth stocks. Markets are now pricing in further tightening.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
-        }
-      ],
-      "what": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "Newsquawk", "url": "https://www.newsquawk.com/headlines/fed-hikes-rates-by-25bps-as-expected-to-400-425-decision-was-unanimous-median-2027-dot-plot-pencils-in-50bps-of-hikes"},
+        {"title": "Central Banking", "url": "https://www.centralbanking.com/node/7978186"},
+        {"title": "247 Wall St", "url": "https://247wallst.com/investing/2026/12/10/8-fed-officials-now-see-3-more-rate-hikes-in-2027-the-new-dot-plot-shows/"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Micron posts record quarter and guides revenue to about $68 billion",
+      "what": "Micron reported fiscal Q1 2027 revenue of about $63.6 billion, up 366% from a year earlier, and adjusted EPS of $39.93 against a forecast of $38.44. It guided to roughly $68 billion for the next quarter and added $36 billion to its buyback authorization.",
       "effect": "bullish",
-      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "impact": "high",
+      "affected": ["MU", "semiconductors", "AI infrastructure", "Nvidia"],
+      "why": "Memory demand from AI data centers is a read-through for the whole chip sector. The shares fell after hours despite the beat, so expectations were already high and the rally may be stretched.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-        }
-      ],
-      "what": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "StockAnalysis", "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"},
+        {"title": "TechPowerUp", "url": "https://www.techpowerup.com/355915/micron-reports-record-results-for-the-first-quarter-of-fiscal-2027"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
-        }
-      ],
-      "what": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
-        }
-      ],
-      "what": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Industrials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
-        }
-      ],
-      "what": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
-    },
-    {
-      "affected": [
-        "MU",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Chip stocks lead Wall Street's best day in more than three weeks",
+      "what": "Stocks rallied on Dec 17 with chip stocks leading, after Dec 16 posted the largest daily gain since late November. One source put the Nasdaq up 971 points and the Dow up 1,057 points on Dec 17.",
       "effect": "bullish",
-      "headline": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
       "impact": "medium",
+      "affected": ["Nasdaq", "Dow", "semiconductors", "Nvidia"],
+      "why": "A broad, chip-led rally eases worries about AI spending and valuations that had weighed on the market. Its durability depends on whether yields stay elevated.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
-        }
-      ],
-      "what": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "why": "Results and outlook from MU move its shares and can set the tone for its sector."
+        {"title": "Finviz", "url": "https://finviz.com/news/435049/stocks-notch-best-day-in-3-weeks-as-chips-rally"},
+        {"title": "La Nacion", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "headline": "Oil swings on Fed hike talk and inventory data",
+      "what": "Oil fell about 6% on Dec 11 as Fed officials discussed further hikes. It rebounded on Dec 16, with WTI up 3.6% after a surprise inventory draw, while the 10-year yield rose 5 basis points to 4.889%.",
+      "effect": "neutral",
       "impact": "medium",
+      "affected": ["energy stocks", "XLE", "airlines", "inflation expectations"],
+      "why": "Energy prices feed directly into inflation expectations, which drive the Fed path and bond yields. Sharp oil moves therefore reach equities through rates as well as energy earnings.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
-        }
-      ],
-      "what": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "investingLive", "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/"},
+        {"title": "investingLive", "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
-        }
-      ],
-      "what": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "MU",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Stopgap funding bill keeps most of government open until March 19",
+      "what": "A stopgap bill funding most of the federal government through March 19 was signed, easing the shutdown risk that had hung over markets.",
       "effect": "bullish",
-      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "impact": "medium",
+      "impact": "low",
+      "affected": ["broad market", "Treasuries"],
+      "why": "Removing a near-term shutdown deadline reduces event risk into year end, though the funding cliff returns in March.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
-        }
-      ],
-      "what": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-      "why": "Results and outlook from MU move its shares and can set the tone for its sector."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html"
-        }
-      ],
-      "what": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+        {"title": "ThriveInMarkets", "url": "https://thriveinmarkets.com/market-insights/weekend-recap-2026-12-13/"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Fri 12/25", "item": "Christmas holiday, US stock exchanges closed"},
+    {"when": "Fri 3/19", "item": "Stopgap government funding expires without a new deal"}
+  ],
+  "bottomLine": "Markets end the year with a split message. Chip and AI earnings are strong and tech has rebounded sharply, but the Fed has turned hawkish, with a rate hike on Dec 9 and more expected in 2027. The 10-year yield near 4.9 percent is the main headwind to richer valuations. Investors should watch whether Micron-led strength holds up as yields and oil stay volatile into the holiday week."
 }
