@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T14:30:00Z",
+  "coverage": "Weekend edition, week of Dec 14 to 18, with preview of Dec 21 to 25",
+  "mood": "mixed",
+  "moodReason": "Stocks staged a three-day rebound that lifted the S&P 500 out of a 10% correction, but the Fed's hawkish turn and AI-stock jitters keep the outlook uneven. Holiday-thinned trading next week adds little direction on its own.",
+  "snapshot": [
+    {"asset": "S&P 500", "value": "7,301.33", "change": "+1.46%"},
+    {"asset": "Dow Jones Industrial Average", "value": "49,574.63", "change": "+1.23%"},
+    {"asset": "Nasdaq Composite", "value": "24,888.18", "change": "+1.92%"},
+    {"asset": "Russell 2000", "value": "2,687.17", "change": "+0.7%"}
+  ],
+  "stories": [
+    {
+      "headline": "Fed's hawkish turn keeps rate-hike risk on the table",
+      "what": "The Fed raised its target range to 4.00% to 4.25% on Dec 9 and projected a median rate of 4.6% at the end of 2027. New York Fed President John Williams said on Tuesday that more hikes will likely be appropriate next year.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "Russell 2000", "rate-sensitive growth stocks", "bank stocks"],
+      "why": "Higher rates for longer raise borrowing costs and pressure valuations, and the Russell 2000 is especially sensitive because many of its companies carry floating-rate debt.",
+      "sources": [
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/week-ahead-wall-street-faces-161000733.html"}
+      ]
+    },
+    {
+      "headline": "AI-linked stocks sold off, then Oracle's earnings gave the sector a lift",
+      "what": "A selloff in AI-linked stocks, worth about $3 trillion, rattled the market earlier in the week. Oracle's fiscal second-quarter results then beat estimates, with revenue of $22.1 billion, up 38% from a year earlier, and cloud infrastructure revenue up 146%. The stock rose about 9% on Tuesday.",
+      "effect": "neutral",
+      "impact": "high",
+      "affected": ["Oracle", "AI and semiconductor stocks", "Nasdaq Composite"],
+      "why": "Oracle's strong cloud numbers eased worries about how the AI infrastructure buildout is financed, but the gain did not spread widely to other AI names, so investors still question how durable the AI trade is.",
+      "sources": [
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/week-ahead-wall-street-faces-161000733.html"},
+        {"title": "Washington Times", "url": "https://www.washingtontimes.com/news/2026/dec/15/stocks-wavering-wall-street-big-tech-remains-unsteady-following"}
+      ]
+    },
+    {
+      "headline": "Three-day rally lifts S&P 500 out of correction on quad witching",
+      "what": "The S&P 500 closed Friday at 7,301.33, up 1.46%, its best three-day stretch since April two years earlier, after it had fallen into a 10% correction. The Dow rose 1.23% to 49,574.63 and the Nasdaq gained 1.92% to 24,888.18. The session was also the December quarterly expiration, which lifted closing volume.",
+      "effect": "bullish",
+      "impact": "high",
+      "affected": ["S&P 500", "Dow Jones Industrial Average", "Nasdaq Composite", "Russell 2000"],
+      "why": "The rebound eased fears that the late-2026 pullback would deepen, though the rally followed a Tuesday drop of 1.3% in the S&P 500 to 6,893 and a 786-point fall in the Dow, so the recovery is still fragile.",
+      "sources": [
+        {"title": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"},
+        {"title": "Closing Look (Substack)", "url": "https://closinglook.substack.com/p/friday-december-18-2026"}
+      ]
+    },
+    {
+      "headline": "Megacap tech rebounds on Friday, led by Tesla and Microsoft",
+      "what": "On Friday, Tesla rose 4.6%, Microsoft 3.0%, Apple 2.8%, Nvidia 2.6%, Amazon 2.0%, Meta 1.2% and Alphabet Class A 1.0%, according to TechFlow citing Bitget data. Reports on the prior session, Dec 17, showed much larger moves, with Nvidia up 12%.",
+      "effect": "bullish",
+      "impact": "medium",
+      "affected": ["Tesla", "Microsoft", "Apple", "Nvidia", "Amazon", "Meta", "Alphabet"],
+      "why": "Mega-cap tech carries a large share of index weight, so a broad rebound in these names helps explain why the indexes rose together and why the rally could fade if the group reverses.",
+      "sources": [
+        {"title": "TechFlow", "url": "https://www.techflowpost.com/en-US/newsletter/150446/us-stocks-close-dec18-2026-nasdaq-up-applovin"}
+      ]
+    },
+    {
+      "headline": "November PCE inflation data is the main event of a holiday-shortened week",
+      "what": "The week of Dec 21 features the US November PCE report, the Fed's preferred inflation gauge, along with China's loan prime rate, Tokyo CPI, and minutes from the RBA and Bank of Canada. Trading is expected to be thin ahead of Christmas.",
+      "effect": "neutral",
+      "impact": "high",
+      "affected": ["S&P 500", "Treasury yields", "US dollar", "Fed rate expectations"],
+      "why": "PCE is the inflation reading the Fed watches most closely, so a hotter print would strengthen the case for more hikes, while a cooler one could ease pressure on stocks, though thin holiday volume could amplify the move.",
+      "sources": [
+        {"title": "Newsquawk", "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"}
+      ]
+    },
+    {
+      "headline": "Dollar near 106.67 as a Bank of Japan rate hike takes effect",
+      "what": "Commentary for the week says the dollar is trading near 106.67 while a Bank of Japan rate hike takes effect, with thin Christmas trading seen as a factor in whether the dollar's run continues.",
+      "effect": "neutral",
+      "impact": "low",
+      "affected": ["US dollar", "yen", "Japanese exporters", "multinational earnings"],
+      "why": "A firmer yen as Japan tightens can pull on dollar-denominated flows and affect the earnings translation of multinational companies, though the effect on US indexes is usually modest.",
+      "sources": [
+        {"title": "Capital Street FX", "url": "https://www.capitalstreetfx.com/market-analysis/daily-forex-report-19-dec-2026/"}
+      ]
+    }
+  ],
+  "watch": [
+    {"when": "Week of 12/21", "item": "November PCE inflation report"},
+    {"when": "Week of 12/21", "item": "China loan prime rate and minutes from the RBA and Bank of Canada"},
+    {"when": "Week of 12/21", "item": "Thin holiday trading as US markets close for Christmas on Fri 12/25"}
+  ],
+  "bottomLine": "Stocks finished the week of Dec 14 to 18 with a three-day rally that pulled the S&P 500 out of a 10% correction, helped by Oracle's strong results and a rebound in mega-cap tech. The Fed's hawkish projections and the recent AI selloff have not gone away, so the rebound needs confirmation. Next week's PCE report is the key test, and thin holiday trading could make moves sharper than usual."
+}
