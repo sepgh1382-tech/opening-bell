@@ -1,0 +1,240 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, trade policy and inflation. The top story: New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Of today's top 10 stories, 5 lean bullish and 2 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 3:40 p.m. CT, Mon Dec 21",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T21:40:59Z",
+  "mood": "bullish",
+  "moodReason": "The S&P 500 rose 0.7% today. Of today's top 10 stories, 5 lean bullish and 2 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "+0.7% Mon",
+      "value": "7,349.16"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "+0.5% Mon",
+      "value": "25,017.28"
+    },
+    {
+      "asset": "Dow",
+      "change": "+0.5% Mon",
+      "value": "49,799.83"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "+0.3% Mon",
+      "value": "2,695.66"
+    },
+    {
+      "asset": "VIX",
+      "change": "-2.2% Mon",
+      "value": "17.00"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+3 bp Mon",
+      "value": "5.01%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "+0.7% Sun",
+      "value": "$81.78"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "-3.6% Sun",
+      "value": "$44,730"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "impact": "high",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+        }
+      ],
+      "what": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "S&P 500",
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        }
+      ],
+      "what": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bullish",
+      "headline": "Trump says GDP growth would be double its current rate if the Fed would cut rates",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4685465-trump-says-gdp-growth-would-be-double-its-current-rate-if-fed-would-cut-rates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Trump says GDP growth would be double its current rate if the Fed would cut rates.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+        }
+      ],
+      "what": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Rate sensitive stocks"
+      ],
+      "effect": "bullish",
+      "headline": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        }
+      ],
+      "what": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
+        "GOOGL",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "AMZN",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "The market looks to make it four in a row, plus, Amazon lets an outside AI agent in",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html"
+        }
+      ],
+      "what": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "bullish",
+      "headline": "TSX closes green despite gold slump as investors await U.S. inflation data",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/tsx-futures-advance-amid-base-metals-strength-us-inflation-data-awaited-5098383"
+        }
+      ],
+      "what": "TSX closes green despite gold slump as investors await U.S. inflation data.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "neutral",
+      "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+        }
+      ],
+      "what": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "Private: OpenAI",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+        }
+      ],
+      "what": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    }
+  ],
+  "watch": []
+}
