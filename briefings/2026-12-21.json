@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, trade policy and inflation. The top story: New York Fed President Williams says AI-driven inflation likely will require higher interest rates. Of today's top 10 stories, 5 lean bullish and 2 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "After the close, updated 3:40 p.m. CT, Mon Dec 21",
+  "bottomLine": "The biggest themes right now are trade policy, inflation and interest rates. The top story: House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout. Of today's top 10 stories, 4 lean bullish and 2 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 5:38 p.m. CT, Mon Dec 21",
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T21:40:59Z",
+  "generatedAt": "2026-12-21T23:38:36Z",
   "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.7% today. Of today's top 10 stories, 5 lean bullish and 2 lean bearish.",
+  "moodReason": "The S&P 500 rose 0.7% today. Of today's top 10 stories, 4 lean bullish and 2 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -38,37 +38,17 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "+0.7% Sun",
-      "value": "$81.78"
+      "change": "+0.6% Sun",
+      "value": "$81.75"
     },
     {
       "asset": "Bitcoin",
-      "change": "-3.6% Sun",
-      "value": "$44,730"
+      "change": "-3.2% Sun",
+      "value": "$44,909"
     }
   ],
   "source": "free-agent",
   "stories": [
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-        }
-      ],
-      "what": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
     {
       "affected": [
         "NVDA",
@@ -88,24 +68,6 @@
       ],
       "what": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
       "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bullish",
-      "headline": "Trump says GDP growth would be double its current rate if the Fed would cut rates",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4685465-trump-says-gdp-growth-would-be-double-its-current-rate-if-fed-would-cut-rates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "Trump says GDP growth would be double its current rate if the Fed would cut rates.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
@@ -143,6 +105,44 @@
       ],
       "what": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
       "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
+        "JPM",
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "neutral",
+      "headline": "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/fed-holds-jpmorgan-bofa-capital-surcharges-flat-through-2027-5099132"
+        }
+      ],
+      "what": "Fed holds JPMorgan, BofA capital surcharges flat through 2027.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     },
     {
       "affected": [
@@ -184,20 +184,39 @@
     },
     {
       "affected": [
-        "S&P 500",
-        "Treasuries"
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "TSX closes green despite gold slump as investors await U.S. inflation data",
+      "headline": "US House approves broad chips export-control legislation, sends bill to Trump",
       "impact": "low",
       "sources": [
         {
           "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/tsx-futures-advance-amid-base-metals-strength-us-inflation-data-awaited-5098383"
+          "url": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584"
         }
       ],
-      "what": "TSX closes green despite gold slump as investors await U.S. inflation data.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+      "what": "US House approves broad chips export-control legislation, sends bill to Trump.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Private: OpenAI",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-offscript-5098357"
+        }
+      ],
+      "what": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     },
     {
       "affected": [
@@ -216,24 +235,6 @@
       ],
       "what": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "Private: OpenAI",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "Anthropic and OpenAI announce new models as safety debate intensifies",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
-        }
-      ],
-      "what": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
   "watch": []
