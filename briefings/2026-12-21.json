@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are trade policy, inflation and interest rates. The top story: House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout. Of today's top 10 stories, 4 lean bullish and 2 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "After the close, updated 5:38 p.m. CT, Mon Dec 21",
+  "bottomLine": "The biggest themes right now are trade policy, inflation and AI and chip stocks. The top story: House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout. Of today's top 10 stories, 3 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 8:53 p.m. CT, Mon Dec 21",
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T23:38:36Z",
+  "generatedAt": "2026-12-22T02:53:05Z",
   "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.7% today. Of today's top 10 stories, 4 lean bullish and 2 lean bearish.",
+  "moodReason": "The S&P 500 rose 0.7% today. Of today's top 10 stories, 3 lean bullish and 4 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -38,13 +38,13 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "+0.6% Sun",
-      "value": "$81.75"
+      "change": "+0.3% Mon",
+      "value": "$81.53"
     },
     {
       "asset": "Bitcoin",
-      "change": "-3.2% Sun",
-      "value": "$44,909"
+      "change": "-2.1% Mon",
+      "value": "$45,437"
     }
   ],
   "source": "free-agent",
@@ -72,25 +72,6 @@
     {
       "affected": [
         "S&P 500",
-        "Industrials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
-        }
-      ],
-      "what": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
-    },
-    {
-      "affected": [
-        "S&P 500",
         "Treasuries",
         "Rate sensitive stocks"
       ],
@@ -105,25 +86,6 @@
       ],
       "what": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
       "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
-    },
-    {
-      "affected": [
-        "JPM",
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "neutral",
-      "headline": "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/fed-holds-jpmorgan-bofa-capital-surcharges-flat-through-2027-5099132"
-        }
-      ],
-      "what": "Fed holds JPMorgan, BofA capital surcharges flat through 2027.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
@@ -184,57 +146,91 @@
     },
     {
       "affected": [
-        "Nasdaq",
-        "Semiconductors",
+        "Treasuries",
+        "Rate sensitive stocks",
         "S&P 500"
       ],
+      "effect": "bearish",
+      "headline": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+        }
+      ],
+      "what": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+      "why": "Rising yields make stocks look less attractive next to bonds and raise borrowing costs; falling yields do the opposite."
+    },
+    {
+      "affected": [
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+        }
+      ],
+      "what": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "Bitcoin",
+        "Crypto stocks"
+      ],
       "effect": "bullish",
-      "headline": "US House approves broad chips export-control legislation, sends bill to Trump",
+      "headline": "Crypto exchange Binance reports $3 billion profit in 2025",
       "impact": "low",
       "sources": [
         {
           "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584"
+          "url": "https://www.investing.com/news/stock-market-news/crypto-exchange-binance-reports-3-billion-profit-in-2025-5099233"
         }
       ],
-      "what": "US House approves broad chips export-control legislation, sends bill to Trump.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "Crypto exchange Binance reports $3 billion profit in 2025.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     },
     {
       "affected": [
-        "Private: OpenAI",
+        "AMZN",
         "Nasdaq",
         "Semiconductors"
       ],
-      "effect": "bullish",
-      "headline": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+      "effect": "bearish",
+      "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
       "impact": "low",
       "sources": [
         {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-offscript-5098357"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
         }
       ],
-      "what": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script.",
+      "what": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     },
     {
       "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
+        "GS",
+        "Energy",
+        "Oil",
+        "S&P 500"
       ],
       "effect": "neutral",
-      "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "headline": "Global oil market may not be as oversupplied as thought, Goldman Sachs says",
       "impact": "low",
       "sources": [
         {
-          "title": "Federal Reserve",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4685542-global-oil-market-may-not-be-as-oversupplied-as-thought-goldman-sachs-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
         }
       ],
-      "what": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+      "what": "Global oil market may not be as oversupplied as thought, Goldman Sachs says.",
+      "why": "Energy prices affect energy company profits, inflation and costs for consumers and businesses."
     }
   ],
   "watch": []
