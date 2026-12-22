@@ -1,242 +1,235 @@
 {
-  "bottomLine": "The biggest themes right now are trade policy, inflation and AI and chip stocks. The top story: House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout. Of today's top 10 stories, 5 lean bullish and 1 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Tue Dec 22",
+  "bottomLine": "The biggest themes right now are inflation, trade policy and the broad market. The top story: 10-year yield remains above 5% as investors look ahead to a key inflation gauge. Of today's top 10 stories, 1 lean bullish and 6 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 4:08 p.m. CT, Tue Dec 22",
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T07:32:20Z",
-  "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.7% in the last session. Of today's top 10 stories, 5 lean bullish and 1 lean bearish.",
+  "generatedAt": "2026-12-22T22:08:21Z",
+  "mood": "bearish",
+  "moodReason": "The S&P 500 fell 0.4% today. Of today's top 10 stories, 1 lean bullish and 6 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
-      "change": "+0.7% Mon",
-      "value": "7,349.16"
+      "change": "-0.4% Tue",
+      "value": "7,318.07"
     },
     {
       "asset": "Nasdaq",
-      "change": "+0.5% Mon",
-      "value": "25,017.28"
+      "change": "-1.1% Tue",
+      "value": "24,745.98"
     },
     {
       "asset": "Dow",
-      "change": "+0.5% Mon",
-      "value": "49,799.83"
+      "change": "-0.0% Tue",
+      "value": "49,781.23"
     },
     {
       "asset": "Russell 2000",
-      "change": "+0.3% Mon",
-      "value": "2,695.66"
+      "change": "-0.7% Tue",
+      "value": "2,676.87"
     },
     {
       "asset": "VIX",
-      "change": "-2.2% Mon",
-      "value": "17.00"
+      "change": "+2.1% Tue",
+      "value": "17.35"
     },
     {
       "asset": "10Y yield",
-      "change": "+3 bp Mon",
+      "change": "+0 bp Tue",
       "value": "5.01%"
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-0.3% Mon",
-      "value": "$81.66"
+      "change": "+3.2% Mon",
+      "value": "$84.53"
     },
     {
       "asset": "Bitcoin",
-      "change": "-0.2% Mon",
-      "value": "$44,909"
+      "change": "+7.3% Mon",
+      "value": "$48,270"
     }
   ],
   "source": "free-agent",
   "stories": [
     {
       "affected": [
-        "NVDA",
+        "S&P 500",
+        "Treasuries",
+        "Rate sensitive stocks"
+      ],
+      "effect": "neutral",
+      "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+        }
+      ],
+      "what": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
         "S&P 500",
         "Industrials",
         "Nasdaq",
         "Semiconductors"
       ],
       "effect": "bearish",
-      "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "headline": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
       "impact": "medium",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+          "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html"
         }
       ],
-      "what": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "what": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
       "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
     },
     {
       "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Rate sensitive stocks"
+        "NKE",
+        "S&P 500"
       ],
-      "effect": "bullish",
-      "headline": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "effect": "neutral",
+      "headline": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
       "impact": "medium",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
-        }
-      ],
-      "what": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "INTC",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-      "impact": "medium",
-      "sources": [
+          "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html"
+        },
         {
           "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"
+          "url": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188"
         }
       ],
-      "what": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
+      "why": "Broad market moves show how investors are pricing the latest news and set the tone for the next session."
     },
     {
       "affected": [
         "NVDA",
-        "INTC",
         "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
+        "Semiconductors"
       ],
-      "effect": "bullish",
-      "headline": "Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reuters",
-      "impact": "medium",
+      "effect": "bearish",
+      "headline": "Nvidia chips found in Iranian drones, demonstrating extent of smuggling: report",
+      "impact": "low",
       "sources": [
         {
           "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4685566-intel-wins-chip-purchase-commitments-from-bytedance-alibaba-and-tencent-amid-nvidias-china-challenges---reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          "url": "https://seekingalpha.com/news/4685957-nvidia-chips-found-in-iranian-drones-demonstrating-extent-of-smuggling-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
         }
       ],
-      "what": "Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reuters.",
+      "what": "Nvidia chips found in Iranian drones, demonstrating extent of smuggling: report.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "SpaceX achieves its ‘holy grail’, and Wall Street should pay attention",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     },
     {
       "affected": [
         "NVDA",
         "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
+        "Semiconductors"
       ],
-      "effect": "bullish",
-      "headline": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "GOOGL",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "AMZN",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "The market looks to make it four in a row, plus, Amazon lets an outside AI agent in",
-      "impact": "medium",
+      "effect": "bearish",
+      "headline": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+      "impact": "low",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html"
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html"
         }
       ],
-      "what": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "what": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     },
     {
       "affected": [
-        "Nasdaq",
-        "Semiconductors",
+        "Treasuries",
+        "Rate sensitive stocks",
         "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "US House approves broad chips export-control legislation, sends bill to Trump",
+      "headline": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
       "impact": "low",
       "sources": [
         {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html"
         }
       ],
-      "what": "US House approves broad chips export-control legislation, sends bill to Trump.",
+      "what": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
+      "why": "Rising yields make stocks look less attractive next to bonds and raise borrowing costs; falling yields do the opposite."
+    },
+    {
+      "affected": [
+        "Private: OpenAI",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
+        }
+      ],
+      "what": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     },
     {
       "affected": [
-        "Nasdaq",
-        "Semiconductors",
         "S&P 500"
       ],
-      "effect": "neutral",
-      "headline": "Asian stocks under pressure as chipmakers retreat on U.S. export curbs",
+      "effect": "bearish",
+      "headline": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
       "impact": "low",
       "sources": [
         {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/asian-stocks-fall-as-chipmakers-retreat-after-us-exportcontrol-vote-5099441"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
         }
       ],
-      "what": "Asian stocks under pressure as chipmakers retreat on U.S. export curbs.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     },
     {
       "affected": [
-        "Nasdaq",
-        "Semiconductors",
+        "Treasuries",
+        "Rate sensitive stocks",
         "S&P 500"
       ],
-      "effect": "neutral",
-      "headline": "China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports",
+      "effect": "bearish",
+      "headline": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
       "impact": "low",
       "sources": [
         {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/china-summons-cxmt-ymtc-over-us-chip-equipment-curbs-financial-times-reports-5099564"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
         }
       ],
-      "what": "China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+      "why": "Rising yields make stocks look less attractive next to bonds and raise borrowing costs; falling yields do the opposite."
     }
   ],
   "watch": []
