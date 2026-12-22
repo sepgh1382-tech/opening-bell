@@ -1,0 +1,243 @@
+{
+  "bottomLine": "The biggest themes right now are trade policy, inflation and AI and chip stocks. The top story: House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout. Of today's top 10 stories, 5 lean bullish and 1 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Tue Dec 22",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:32:20Z",
+  "mood": "bullish",
+  "moodReason": "The S&P 500 rose 0.7% in the last session. Of today's top 10 stories, 5 lean bullish and 1 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "+0.7% Mon",
+      "value": "7,349.16"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "+0.5% Mon",
+      "value": "25,017.28"
+    },
+    {
+      "asset": "Dow",
+      "change": "+0.5% Mon",
+      "value": "49,799.83"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "+0.3% Mon",
+      "value": "2,695.66"
+    },
+    {
+      "asset": "VIX",
+      "change": "-2.2% Mon",
+      "value": "17.00"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+3 bp Mon",
+      "value": "5.01%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "-0.3% Mon",
+      "value": "$81.66"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "-0.2% Mon",
+      "value": "$44,909"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "NVDA",
+        "S&P 500",
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        }
+      ],
+      "what": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Rate sensitive stocks"
+      ],
+      "effect": "bullish",
+      "headline": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        }
+      ],
+      "what": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "INTC",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"
+        }
+      ],
+      "what": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "INTC",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reuters",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4685566-intel-wins-chip-purchase-commitments-from-bytedance-alibaba-and-tencent-amid-nvidias-china-challenges---reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reuters.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "GOOGL",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "AMZN",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "The market looks to make it four in a row, plus, Amazon lets an outside AI agent in",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html"
+        }
+      ],
+      "what": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "US House approves broad chips export-control legislation, sends bill to Trump",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584"
+        }
+      ],
+      "what": "US House approves broad chips export-control legislation, sends bill to Trump.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Asian stocks under pressure as chipmakers retreat on U.S. export curbs",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/asian-stocks-fall-as-chipmakers-retreat-after-us-exportcontrol-vote-5099441"
+        }
+      ],
+      "what": "Asian stocks under pressure as chipmakers retreat on U.S. export curbs.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/china-summons-cxmt-ymtc-over-us-chip-equipment-curbs-financial-times-reports-5099564"
+        }
+      ],
+      "what": "China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    }
+  ],
+  "watch": []
+}
