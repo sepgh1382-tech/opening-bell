@@ -1,50 +1,50 @@
 {
-  "bottomLine": "The biggest themes right now are inflation, interest rates and AI and chip stocks. The top story: Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation. Of today's top 10 stories, 1 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Wed Dec 23",
+  "bottomLine": "The biggest themes right now are interest rates, trade policy and AI and chip stocks. The top story: 10-year Treasury yield rises to 5.02% as inflation remains elevated. Of today's top 10 stories, 3 lean bullish and 2 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 3:59 p.m. CT, Wed Dec 23",
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T07:14:19Z",
+  "generatedAt": "2026-12-23T21:59:17Z",
   "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.7% in the last session. Of today's top 10 stories, 1 lean bullish and 3 lean bearish.",
+  "moodReason": "The S&P 500 rose 0.4% today. Of today's top 10 stories, 3 lean bullish and 2 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
-      "change": "+0.7% Mon",
-      "value": "7,349.16"
+      "change": "+0.4% Wed",
+      "value": "7,378.44"
     },
     {
       "asset": "Nasdaq",
-      "change": "+0.5% Mon",
-      "value": "25,017.28"
+      "change": "+0.0% Wed",
+      "value": "25,028.96"
     },
     {
       "asset": "Dow",
-      "change": "+0.5% Mon",
-      "value": "49,799.83"
+      "change": "+0.6% Wed",
+      "value": "50,106.46"
     },
     {
       "asset": "Russell 2000",
-      "change": "+0.3% Mon",
-      "value": "2,695.66"
+      "change": "-0.3% Wed",
+      "value": "2,688.78"
     },
     {
       "asset": "VIX",
-      "change": "-2.2% Mon",
-      "value": "17.00"
+      "change": "-7.8% Wed",
+      "value": "15.68"
     },
     {
       "asset": "10Y yield",
-      "change": "+3 bp Mon",
-      "value": "5.01%"
+      "change": "+2 bp Wed",
+      "value": "5.03%"
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-1.2% Tue",
-      "value": "$83.37"
+      "change": "-3.7% Tue",
+      "value": "$81.26"
     },
     {
       "asset": "Bitcoin",
-      "change": "+5.1% Tue",
-      "value": "$47,279"
+      "change": "-2.3% Tue",
+      "value": "$46,867"
     }
   ],
   "source": "free-agent",
@@ -53,39 +53,38 @@
       "affected": [
         "S&P 500",
         "Treasuries",
-        "Nasdaq",
-        "Semiconductors"
+        "Financials",
+        "Rate sensitive stocks"
       ],
       "effect": "neutral",
-      "headline": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
-      "impact": "medium",
+      "headline": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+      "impact": "high",
       "sources": [
         {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
         }
       ],
-      "what": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+      "what": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
         "S&P 500",
         "Treasuries",
-        "Nasdaq",
-        "Semiconductors"
+        "Financials"
       ],
-      "effect": "bearish",
-      "headline": "U.S. stock futures dip after Wall St falls on AI chip export curbs; PCE data looms",
-      "impact": "medium",
+      "effect": "bullish",
+      "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "impact": "high",
       "sources": [
         {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
         }
       ],
-      "what": "U.S. stock futures dip after Wall St falls on AI chip export curbs; PCE data looms.",
-      "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
+      "what": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
@@ -110,22 +109,22 @@
     },
     {
       "affected": [
-        "NVDA",
+        "S&P 500",
+        "Industrials",
         "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
+        "Semiconductors"
       ],
-      "effect": "bearish",
-      "headline": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "effect": "neutral",
+      "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
       "impact": "medium",
       "sources": [
         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
         }
       ],
-      "what": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
     },
     {
       "affected": [
@@ -148,93 +147,94 @@
     },
     {
       "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Rate sensitive stocks"
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
       ],
-      "effect": "neutral",
-      "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "effect": "bearish",
+      "headline": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
       "impact": "medium",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
         }
       ],
-      "what": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "what": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "bullish",
+      "headline": "Wall Street ends higher as spending resilience offsets inflation, tech shares lead",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634"
+        }
+      ],
+      "what": "Wall Street ends higher as spending resilience offsets inflation, tech shares lead.",
       "why": "Inflation readings shape what the Fed does next: hotter numbers pressure stocks and bonds, cooler ones support them."
     },
     {
       "affected": [
         "S&P 500",
-        "Industrials",
-        "Nasdaq",
-        "Semiconductors"
+        "Treasuries",
+        "Financials",
+        "Bitcoin",
+        "Crypto stocks"
       ],
       "effect": "bearish",
-      "headline": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
       "impact": "medium",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html"
+          "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
         }
       ],
-      "what": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+      "what": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
-        "INTC",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4685988-asia-markets-diverge-nikkei-falls-on-boj-rate-hike-signals-hang-seng-jumps-on-intel-ai-chip-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "INTC",
-        "Nasdaq",
-        "Semiconductors"
+        "META",
+        "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
-      "impact": "low",
+      "headline": "Meta headlines Citi’s list of top tech picks for 2027, alongside these under-the-radar stocks",
+      "impact": "medium",
       "sources": [
         {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971"
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories"
         }
       ],
-      "what": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
+      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
     },
     {
       "affected": [
+        "NVDA",
         "Nasdaq",
         "Semiconductors",
         "S&P 500"
       ],
       "effect": "neutral",
-      "headline": "Europe bets on factory know-how in AI robot race against US, China",
-      "impact": "low",
+      "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "impact": "medium",
       "sources": [
         {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
         }
       ],
-      "what": "Europe bets on factory know-how in AI robot race against US, China.",
+      "what": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
