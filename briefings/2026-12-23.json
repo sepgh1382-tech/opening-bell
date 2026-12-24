@@ -1,248 +1,71 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, trade policy and AI and chip stocks. The top story: 10-year Treasury yield rises to 5.02% as inflation remains elevated. Of today's top 10 stories, 2 lean bullish and 2 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "After the close, updated 7:58 p.m. CT, Wed Dec 23",
   "date": "2026-12-23",
-  "generatedAt": "2026-12-24T01:58:00Z",
-  "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.8% today. Of today's top 10 stories, 2 lean bullish and 2 lean bearish.",
+  "generatedAt": "2026-12-24T05:41:00Z",
+  "coverage": "Evening edition, Wed Dec 23, after the Tue Dec 22 close",
+  "mood": "bearish",
+  "moodReason": "Stocks fell on Tue Dec 22 as chipmakers sold off after Congress passed AI chip export limits, and hotter core inflation in November reinforced the case for a hawkish Fed.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "+0.8% Wed",
-      "value": "7,378.44"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "+1.1% Wed",
-      "value": "25,028.96"
-    },
-    {
-      "asset": "Dow",
-      "change": "+0.7% Wed",
-      "value": "50,106.46"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "+0.4% Wed",
-      "value": "2,688.78"
-    },
-    {
-      "asset": "VIX",
-      "change": "-9.6% Wed",
-      "value": "15.68"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "+2 bp Wed",
-      "value": "5.03%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "+0.0% Wed",
-      "value": "$81.31"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "-1.9% Wed",
-      "value": "$47,068"
-    }
+    {"asset": "S&P 500", "value": "7,318.07", "change": "-0.42%"},
+    {"asset": "Nasdaq Composite", "value": "24,745.98", "change": "-1.08%"},
+    {"asset": "Dow Jones Industrial Average", "value": "49,781.23", "change": "-0.04%"},
+    {"asset": "PHLX Semiconductor index", "value": "not reported", "change": "-4.57%"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Rate sensitive stocks"
-      ],
-      "effect": "neutral",
-      "headline": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
-        }
-      ],
-      "what": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Industrials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-        },
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bullish",
-      "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-      "impact": "high",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
-        }
-      ],
-      "what": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
-        }
-      ],
-      "what": "The chip giant has been given the nickname the \"central bank of AI.\"",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Industrials",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
-        }
-      ],
-      "what": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Congress passes bill tightening AI chip sales to China, and chip stocks slide",
+      "what": "Congress approved a package covering AI chips and chipmaking equipment bound for China after Monday's close. It combines the Chip Security Act, the AI Overwatch Act and the MATCH Act, adding location verification for advanced chips and pressing allies to match the curbs on chipmaking equipment. The bill is not law yet.",
       "effect": "bearish",
-      "headline": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["PHLX Semiconductor index", "Nvidia", "AMD", "Micron", "Broadcom", "ASML", "Nasdaq Composite"],
+      "why": "Tighter export rules limit the China sales outlook for US chipmakers and toolmakers, and the EU and the Netherlands have criticized the move. The semiconductor index fell 4.57% on Dec 22, and Nvidia fell 4.60% in the same session, dragging the broader market lower.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
-        }
-      ],
-      "what": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"},
+        {"title": "Anadolu Agency", "url": "https://aa.com.tr/en/economy/chip-stocks-tumble-as-us-congress-approves-sweeping-export-restrictions/4167590"},
+        {"title": "AP via WTOP", "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Bitcoin",
-        "Crypto stocks"
-      ],
+      "headline": "November PCE: core inflation climbs to 3.4%, highest since November 2023",
+      "what": "The PCE price index rose 3.8% from a year earlier, down from a revised 3.9% in October, with a 0.1% monthly gain that was above the 3.7% annual forecast in a Dow Jones poll. Core PCE rose 3.4% year over year, its highest since November 2023, with a 0.2% monthly gain that matched expectations.",
       "effect": "bearish",
-      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "Treasury yields", "Fed rate-cut bets"],
+      "why": "Sticky core inflation pushes out any rate cut and keeps the Fed leaning hawkish after its Dec 9 increase to a 4.00% to 4.25% target range, per a Vanguard note. Higher yields weigh on stock valuations, especially for high-multiple tech.",
+      "sources": [
+        {"title": "CNBC", "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"},
+        {"title": "FXStreet", "url": "https://www.fxstreet.com/news/us-core-pce-inflation-seen-easing-slightly-unlikely-to-shift-hawkish-federal-reserve-outlook-202612230830"},
+        {"title": "StockAnalysis", "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"}
+      ]
+    },
+    {
+      "headline": "Stocks slip on chip selloff, ending a four-day rally",
+      "what": "The S&P 500 fell 0.42% to 7,318.07, the Nasdaq Composite lost 1.08% to 24,745.98 and the Dow eased 0.04% to 49,781.23 on Dec 22. The drop ended Wall Street's longest winning streak since October, which had been built on megacap gains.",
+      "effect": "bearish",
       "impact": "medium",
+      "affected": ["S&P 500", "Nasdaq Composite", "Dow Jones Industrial Average", "Semiconductors"],
+      "why": "A broad index decline after a streak suggests the AI and chip rally had lost momentum going into year end. The S&P 500 was about 6% below its record at Monday's close, before Tuesday's decline.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
-        }
-      ],
-      "what": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+        {"title": "AP via WTOP", "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/"},
+        {"title": "CEO Economy", "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"},
+        {"title": "Times Free Press (AP)", "url": "https://www.timesfreepress.com/news/2026/dec/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"}
+      ]
     },
     {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "headline": "10-year Treasury yield near 5% and dollar near a 21-month high",
+      "what": "The 10-year Treasury yield was around 5.0% and the dollar index traded near 106, close to a 21-month high, on Dec 21 as traders bet on further Fed rate hikes. Sources give slightly different levels, and these figures are from Monday, not Tuesday's session.",
+      "effect": "bearish",
       "impact": "medium",
+      "affected": ["Treasuries", "US dollar", "Gold", "Rate-sensitive stocks"],
+      "why": "Higher yields raise borrowing costs and compete with stocks for investor money. A strong dollar cuts the overseas earnings of US multinationals and pressures gold, which pays no interest.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
-        }
-      ],
-      "what": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "Soybean futures rise as outlook for South American weather turns adverse for crops",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4686508-soybean-futures-rise-as-outlook-for-south-american-weather-turns-adverse-for-crops?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "Soybean futures rise as outlook for South American weather turns adverse for crops.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
-        },
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-      "why": "Political and geopolitical events can change policy, trade and risk appetite, which investors price in quickly."
+        {"title": "Baby Pips", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"},
+        {"title": "VT Markets", "url": "https://www.vtmarkets.com/live-updates/dollar-retreats-as-ecb-hikes-yields-breach-5-gold-and-silver-tumble/"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Pending", "item": "Whether the AI chip export bill becomes law after clearing Congress"},
+    {"when": "Fri 12/25", "item": "Christmas Day, US stock markets closed; thin holiday trading into year end"}
+  ],
+  "bottomLine": "Stocks ended a four-day rally on Dec 22 as chipmakers sold off on new AI export limits, and the S&P 500 remains below its record. Inflation is not cooling fast enough for the Fed, with core PCE at 3.4% in November and yields near 5%, which keeps pressure on valuations. Into the holiday, the main risks are the chip rules and a hawkish Fed."
 }
