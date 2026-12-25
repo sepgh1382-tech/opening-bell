@@ -1,0 +1,232 @@
+{
+  "bottomLine": "The biggest themes right now are the job market, AI and chip stocks and politics. The top story: Japan's unemployment rate rises to 2.5% in November. Of today's top 10 stories, 6 lean bullish and 2 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Fri Dec 25",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T07:39:52Z",
+  "mood": "bullish",
+  "moodReason": "The S&P 500 rose 0.7% in the last session. Of today's top 10 stories, 6 lean bullish and 2 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "+0.7% Thu",
+      "value": "7,430.93"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "+0.6% Thu",
+      "value": "25,187.15"
+    },
+    {
+      "asset": "Dow",
+      "change": "+0.9% Thu",
+      "value": "50,539.15"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "+0.5% Thu",
+      "value": "2,701.40"
+    },
+    {
+      "asset": "VIX",
+      "change": "-5.5% Thu",
+      "value": "14.82"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+0 bp Thu",
+      "value": "5.03%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "-0.4% Thu",
+      "value": "$80.93"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "+0.8% Thu",
+      "value": "$49,575"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries"
+      ],
+      "effect": "bearish",
+      "headline": "Japan's unemployment rate rises to 2.5% in November",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4686700-japan-unemployment-rate-rises-to-25-in-november?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Japan's unemployment rate rises to 2.5% in November.",
+      "why": "The job market drives consumer spending and Fed policy, so labor data can shift rate expectations and stock prices."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
+        },
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+        }
+      ],
+      "what": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061"
+        }
+      ],
+      "what": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Private: OpenAI",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "SpaceX stands to be the biggest contributor to the AI buildout, and these stocks could benefit",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "neutral",
+      "headline": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060"
+        }
+      ],
+      "what": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059"
+        }
+      ],
+      "what": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat.",
+      "why": "Political and geopolitical events can change policy, trade and risk appetite, which investors price in quickly."
+    },
+    {
+      "affected": [
+        "Bitcoin",
+        "Crypto stocks",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+        }
+      ],
+      "what": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "why": "Crypto swings are a gauge of risk appetite and move crypto linked stocks."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "META",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Christmas Eve rally lifts our stocks, and why we’re not sweating Meta’s glasses setback",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
+        }
+      ],
+      "what": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "why": "Broad market moves show how investors are pricing the latest news and set the tone for the next session."
+    }
+  ],
+  "watch": []
+}
