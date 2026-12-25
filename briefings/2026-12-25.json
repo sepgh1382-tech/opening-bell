@@ -1,182 +1,83 @@
 {
-  "bottomLine": "The biggest themes right now are AI and chip stocks, politics and crypto. The top story: Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation. Of today's top 7 stories, 4 lean bullish and 2 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "After the close, updated 3:58 p.m. CT, Fri Dec 25",
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T21:58:45Z",
+  "generatedAt": "2026-12-25T21:59:45Z",
+  "coverage": "Holiday edition, Fri Dec 25 (markets closed). Recap of the Dec 24 shortened session",
   "mood": "bullish",
-  "moodReason": "The S&P 500 rose 0.7% today. Of today's top 7 stories, 4 lean bullish and 2 lean bearish.",
+  "moodReason": "The S&P 500 and Dow closed at multi-week highs on Christmas Eve after a strong run of gains tied to a US-China trade truce extension. Still, a Fed that is raising rates and a 10-year yield near 5% limit how far the rally can go into year end.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "+0.7% Thu",
-      "value": "7,430.93"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "+0.6% Thu",
-      "value": "25,187.15"
-    },
-    {
-      "asset": "Dow",
-      "change": "+0.9% Thu",
-      "value": "50,539.15"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "+0.5% Thu",
-      "value": "2,701.40"
-    },
-    {
-      "asset": "VIX",
-      "change": "-5.5% Thu",
-      "value": "14.82"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "+0 bp Thu",
-      "value": "5.03%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "-0.4% Thu",
-      "value": "$80.93"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "+1.2% Thu",
-      "value": "$49,775"
-    }
+    {"asset": "S&P 500", "value": "7,430.93", "change": "+0.7%"},
+    {"asset": "Dow Jones Industrial Average", "value": "50,539.15", "change": "+0.9%"},
+    {"asset": "Nasdaq Composite", "value": "about 25,187", "change": "+0.6%"},
+    {"asset": "10-year Treasury yield", "value": "about 5.0%", "change": "not reported"},
+    {"asset": "Brent crude", "value": "$88.45 a barrel", "change": "-3.2%"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
-        }
-      ],
-      "what": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Private: OpenAI",
-        "Nasdaq",
-        "Semiconductors"
-      ],
+      "headline": "Stocks rally on Christmas Eve as US-China trade truce is extended",
+      "what": "The Dow rose about 433 points to 50,539.15 and the S&P 500 gained 0.71% to 7,430.93 in a shortened session. The gains followed a six-month extension of the US-China trade truce. Markets are closed Dec 25 and reopen Mon Dec 28.",
       "effect": "bullish",
-      "headline": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-      "impact": "low",
+      "impact": "high",
+      "affected": ["S&P 500", "Dow Jones Industrial Average", "Nasdaq Composite", "broad US equities"],
+      "why": "A longer trade truce lowers the risk of new tariffs and export curbs into 2027. Dow Jones Market Data said the S&P 500 rose 6.6% over the last six sessions, the best such pre-Christmas run on record.",
       "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "GSM Global News", "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"},
+        {"title": "MLQ.ai", "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"},
+        {"title": "MarketSpeaker", "url": "https://marketspeaker.com/us-stocks-market-value-sp-500-christmas-eve-rally-2026/"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500"
-      ],
+      "headline": "Fed Chair Warsh signals more rate hikes and markets look ahead to January",
+      "what": "At his Dec 9 press conference, Fed Chair Kevin Warsh said the Fed would keep raising rates if warranted. Prediction-market pricing points to another 25 basis point hike at the January 2027 meeting.",
+      "effect": "bearish",
+      "impact": "high",
+      "affected": ["S&P 500", "regional banks", "growth stocks", "rate-sensitive sectors"],
+      "why": "Higher policy rates raise borrowing costs and weigh on valuations, especially for growth stocks. Each new inflation print now carries more weight for the January decision.",
+      "sources": [
+        {"title": "Federal Reserve, Dec 9 FOMC press conference transcript", "url": "https://federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"},
+        {"title": "InvestingLive", "url": "https://investinglive.com/central-banks/much-ado-about-nothing-fed-chair-warsh-talks-up-a-storm-but-december-rate-hike-bets-barely-budge/"},
+        {"title": "Kalshi", "url": "https://kalshi.com/markets/KXFEDDECISION/KXFEDDECISION-27JAN"}
+      ]
+    },
+    {
+      "headline": "Bonds head for first losing year since 2022 as 10-year yield tops 5%",
+      "what": "The 10-year Treasury yield has hovered near 5%, and a 20-year bond auction on Dec 22 priced at a high yield of 5.440%. Bonds are on track for their first annual loss since 2022.",
+      "effect": "bearish",
+      "impact": "medium",
+      "affected": ["US Treasuries", "utilities", "real estate", "homebuilders"],
+      "why": "Higher long-term yields compete with stocks for investor money and raise mortgage and financing costs, which can cap equity multiples.",
+      "sources": [
+        {"title": "TheStreet", "url": "https://pro.thestreet.com/stock-market-today/bonds-are-headed-for-their-first-losing-year-since-2022-as-the-10-year-tops-5"}
+      ]
+    },
+    {
+      "headline": "Nvidia and AI chip stocks rebound after weeks of losses",
+      "what": "Nvidia jumped nearly 12% on Dec 17 after reports that Anthropic was in talks to buy about $17 billion of Nvidia chips. The rebound followed weeks of heavy losses across AI and semiconductor stocks. Some analysts called it a technical bounce in oversold shares.",
       "effect": "neutral",
-      "headline": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
-      "impact": "low",
+      "impact": "medium",
+      "affected": ["Nvidia", "semiconductors", "Nasdaq Composite", "AI infrastructure stocks"],
+      "why": "Chips are a large share of the Nasdaq, so their direction sets the tone for growth indexes. Sustained demand for AI chips would support earnings, while a failed rebound would signal lingering pressure from financing and borrowing costs.",
       "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120"
-        }
-      ],
-      "what": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%.",
-      "why": "Political and geopolitical events can change policy, trade and risk appetite, which investors price in quickly."
+        {"title": "NAI500", "url": "https://nai500.com/blog/2026/12/nvidia-surges-nearly-12-is-the-rally-sustainable/"},
+        {"title": "Ynetnews", "url": "https://www.ynetnews.com/business/article/bynbykzbxx"}
+      ]
     },
     {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "headline": "Oil slips as Brent falls 3.2% to $88.45 amid Middle East supply worries",
+      "what": "Brent crude fell 3.2% to $88.45 a barrel. Prices remain elevated because of supply concerns around the Strait of Hormuz.",
+      "effect": "neutral",
       "impact": "low",
+      "affected": ["energy stocks", "airlines", "transport", "inflation expectations"],
+      "why": "Lower oil eases inflation pressure and supports the Fed debate, but energy producers face lower revenue. Renewed Hormuz disruption could reverse the move quickly.",
       "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Israel stocks lower at close of trade; TA 35 down 0.82%",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103"
-        },
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101"
-        },
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070"
-        }
-      ],
-      "what": "Israel stocks lower at close of trade; TA 35 down 0.82%.",
-      "why": "Political and geopolitical events can change policy, trade and risk appetite, which investors price in quickly."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
-        }
-      ],
-      "what": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Bitcoin",
-        "Crypto stocks",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
-        }
-      ],
-      "what": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "why": "Crypto swings are a gauge of risk appetite and move crypto linked stocks."
+        {"title": "CommBank newsroom (AAP)", "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Mon 12/28", "item": "US stock market reopens for the last four sessions of 2026"},
+    {"when": "Thu 12/31", "item": "Final trading session of 2026 and year-end positioning"},
+    {"when": "Early Jan 2027", "item": "December jobs and CPI data, which will shape January rate hike odds (exact dates to confirm)"},
+    {"when": "Late Jan 2027", "item": "January FOMC meeting, where a further hike is priced as the main risk"}
+  ],
+  "bottomLine": "US stocks finished 2026's holiday-shortened week near multi-week highs, helped by a trade truce extension and a six-session rally. The Fed is still leaning toward more rate hikes, and the 10-year yield near 5% keeps pressure on valuations. Investors enter the final four sessions of the year balancing holiday momentum against higher borrowing costs."
 }
