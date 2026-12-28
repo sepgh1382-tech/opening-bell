@@ -1,0 +1,242 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, trade policy and AI and chip stocks. The top story: An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027. Of today's top 10 stories, 0 lean bullish and 8 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 5:23 p.m. CT, Mon Dec 28",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T23:23:03Z",
+  "mood": "bearish",
+  "moodReason": "The S&P 500 fell 0.2% today. Of today's top 10 stories, 0 lean bullish and 8 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "-0.2% Mon",
+      "value": "7,418.97"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "-0.4% Mon",
+      "value": "25,090.63"
+    },
+    {
+      "asset": "Dow",
+      "change": "-0.1% Mon",
+      "value": "50,481.92"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "-0.3% Mon",
+      "value": "2,692.19"
+    },
+    {
+      "asset": "VIX",
+      "change": "+4.1% Mon",
+      "value": "15.43"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+1 bp Mon",
+      "value": "5.04%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "-1.0% Sun",
+      "value": "$80.13"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "-1.0% Sun",
+      "value": "$48,755"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+        }
+      ],
+      "what": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "Trump calls the Fed America’s biggest enemy. Here’s why, and why he can’t stop rate hikes.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "neutral",
+      "headline": "Trump says he will let export control bill become law without his signature",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        }
+      ],
+      "what": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "Bitcoin",
+        "Crypto stocks",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513"
+        }
+      ],
+      "what": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "It’s not just chips, how new controls on exports to China could hit the broader AI trade",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "Energy",
+        "Oil",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+        }
+      ],
+      "what": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+        }
+      ],
+      "what": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "U.S. chip stocks claw back losses to end session higher",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/chip-shares-fall-as-strict-new-us-chip-export-curbs-loom-5104389"
+        }
+      ],
+      "what": "U.S. chip stocks claw back losses to end session higher.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "AMZN",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/risky-business-amazons-purported-80b-chip-loan-deal-with-nvidia-set-to-open-5105281"
+        }
+      ],
+      "what": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "When picking dividend stocks, look beyond simply the yield",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    }
+  ],
+  "watch": []
+}
