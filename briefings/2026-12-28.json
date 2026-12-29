@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, trade policy and AI and chip stocks. The top story: An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027. Of today's top 10 stories, 0 lean bullish and 8 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "After the close, updated 7:09 p.m. CT, Mon Dec 28",
+  "bottomLine": "The biggest themes right now are interest rates, trade policy and AI and chip stocks. The top story: An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027. Of today's top 10 stories, 0 lean bullish and 6 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 10:01 p.m. CT, Mon Dec 28",
   "date": "2026-12-28",
-  "generatedAt": "2026-12-29T01:09:21Z",
+  "generatedAt": "2026-12-29T04:01:54Z",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 0.2% today. Of today's top 10 stories, 0 lean bullish and 8 lean bearish.",
+  "moodReason": "The S&P 500 fell 0.2% today. Of today's top 10 stories, 0 lean bullish and 6 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -38,13 +38,13 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-0.9% Mon",
-      "value": "$80.17"
+      "change": "+1.2% Mon",
+      "value": "$80.84"
     },
     {
       "asset": "Bitcoin",
-      "change": "-0.7% Mon",
-      "value": "$48,894"
+      "change": "-0.4% Mon",
+      "value": "$49,058"
     }
   ],
   "source": "free-agent",
@@ -110,26 +110,6 @@
       "affected": [
         "Nasdaq",
         "Semiconductors",
-        "Bitcoin",
-        "Crypto stocks",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513"
-        }
-      ],
-      "what": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
         "S&P 500"
       ],
       "effect": "bearish",
@@ -188,34 +168,16 @@
         "Semiconductors",
         "S&P 500"
       ],
-      "effect": "bearish",
-      "headline": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
+      "effect": "neutral",
+      "headline": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
       "impact": "low",
       "sources": [
         {
           "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580"
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729"
         }
       ],
-      "what": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "U.S. chip stocks claw back losses to end session higher",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/chip-shares-fall-as-strict-new-us-chip-export-curbs-loom-5104389"
-        }
-      ],
-      "what": "U.S. chip stocks claw back losses to end session higher.",
+      "what": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     },
     {
@@ -234,6 +196,40 @@
         }
       ],
       "what": "When picking dividend stocks, look beyond simply the yield",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "bearish",
+      "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+        }
+      ],
+      "what": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "neutral",
+      "headline": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+        }
+      ],
+      "what": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
