@@ -1,8 +1,8 @@
 {
   "bottomLine": "The biggest themes right now are interest rates, trade policy and AI and chip stocks. The top story: An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027. Of today's top 10 stories, 0 lean bullish and 8 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "After the close, updated 5:23 p.m. CT, Mon Dec 28",
+  "coverage": "After the close, updated 7:09 p.m. CT, Mon Dec 28",
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T23:23:03Z",
+  "generatedAt": "2026-12-29T01:09:21Z",
   "mood": "bearish",
   "moodReason": "The S&P 500 fell 0.2% today. Of today's top 10 stories, 0 lean bullish and 8 lean bearish.",
   "snapshot": [
@@ -38,13 +38,13 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-1.0% Sun",
-      "value": "$80.13"
+      "change": "-0.9% Mon",
+      "value": "$80.17"
     },
     {
       "asset": "Bitcoin",
-      "change": "-1.0% Sun",
-      "value": "$48,755"
+      "change": "-0.7% Mon",
+      "value": "$48,894"
     }
   ],
   "source": "free-agent",
@@ -189,6 +189,24 @@
         "S&P 500"
       ],
       "effect": "bearish",
+      "headline": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580"
+        }
+      ],
+      "what": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
       "headline": "U.S. chip stocks claw back losses to end session higher",
       "impact": "low",
       "sources": [
@@ -198,25 +216,6 @@
         }
       ],
       "what": "U.S. chip stocks claw back losses to end session higher.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "AMZN",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bearish",
-      "headline": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/risky-business-amazons-purported-80b-chip-loan-deal-with-nvidia-set-to-open-5105281"
-        }
-      ],
-      "what": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     },
     {
