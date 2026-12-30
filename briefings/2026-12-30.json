@@ -1,50 +1,50 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, deals and AI and chip stocks. The top story: Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed. Of today's top 10 stories, 3 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Wed Dec 30",
+  "bottomLine": "The biggest themes right now are interest rates, earnings and AI and chip stocks. The top story: Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’. Of today's top 10 stories, 2 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 4:48 p.m. CT, Wed Dec 30",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T07:54:16Z",
-  "mood": "mixed",
-  "moodReason": "The S&P 500 fell 0.3% in the last session. Of today's top 10 stories, 3 lean bullish and 3 lean bearish.",
+  "generatedAt": "2026-12-30T22:48:33Z",
+  "mood": "bearish",
+  "moodReason": "The S&P 500 fell 0.8% today. Of today's top 10 stories, 2 lean bullish and 5 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
-      "change": "-0.3% Tue",
-      "value": "7,393.40"
+      "change": "-0.8% Wed",
+      "value": "7,331.44"
     },
     {
       "asset": "Nasdaq",
-      "change": "-0.6% Tue",
-      "value": "24,936.33"
+      "change": "-0.8% Wed",
+      "value": "24,729.82"
     },
     {
       "asset": "Dow",
-      "change": "-0.1% Tue",
-      "value": "50,455.94"
+      "change": "-1.0% Wed",
+      "value": "49,962.51"
     },
     {
       "asset": "Russell 2000",
-      "change": "-0.2% Tue",
-      "value": "2,686.33"
+      "change": "-1.5% Wed",
+      "value": "2,645.17"
     },
     {
       "asset": "VIX",
-      "change": "+0.8% Tue",
-      "value": "15.55"
+      "change": "+8.2% Wed",
+      "value": "16.82"
     },
     {
       "asset": "10Y yield",
-      "change": "+3 bp Tue",
+      "change": "-1 bp Wed",
       "value": "5.06%"
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-1.1% Tue",
-      "value": "$78.10"
+      "change": "-1.9% Tue",
+      "value": "$77.43"
     },
     {
       "asset": "Bitcoin",
-      "change": "+1.1% Tue",
-      "value": "$48,556"
+      "change": "+3.4% Tue",
+      "value": "$49,665"
     }
   ],
   "source": "free-agent",
@@ -53,20 +53,37 @@
       "affected": [
         "S&P 500",
         "Treasuries",
-        "Financials",
-        "Nasdaq",
-        "Semiconductors"
+        "Financials"
       ],
       "effect": "bearish",
-      "headline": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
+      "headline": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Rate sensitive stocks"
+      ],
+      "effect": "bearish",
+      "headline": "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds",
       "impact": "medium",
       "sources": [
         {
           "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080"
+          "url": "https://www.investing.com/news/stock-market-news/canadian-yields-drop-as-hawkish-fed-minutes-equity-losses-spur-move-to-bonds-5108047"
         }
       ],
-      "what": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed.",
+      "what": "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds.",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
@@ -77,7 +94,7 @@
         "Rate sensitive stocks"
       ],
       "effect": "neutral",
-      "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "headline": "Short-term Treasury yields inch lower as investors assess Fed minutes",
       "impact": "medium",
       "sources": [
         {
@@ -85,48 +102,26 @@
           "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
         }
       ],
-      "what": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+      "what": "Investors weighed the minutes from the Federal Reserve's December meeting.",
       "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
-        "Bitcoin",
-        "Crypto stocks"
-      ],
-      "effect": "bearish",
-      "headline": "South Korea blocks Naver’s $11 billion takeover of crypto exchange operator",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081"
-        },
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4687388-south-korea-blocks-navers-1134b-takeover-of-crypto-exchange-upbits-parent-dunamu?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "South Korea blocks Naver’s $11 billion takeover of crypto exchange operator.",
-      "why": "Deals often lift the target's shares and can signal confidence about valuations in the sector."
-    },
-    {
-      "affected": [
-        "NVDA",
+        "PLTR",
         "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
+        "Semiconductors"
       ],
       "effect": "neutral",
-      "headline": "Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report",
+      "headline": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
       "impact": "medium",
       "sources": [
         {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4687380-jensen-huang-megaspeed-ties-opened-doors-for-nvidia-ai-chips-in-china---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
         }
       ],
-      "what": "Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
+      "why": "Results and outlook from PLTR move its shares and can set the tone for its sector."
     },
     {
       "affected": [
@@ -148,58 +143,73 @@
     },
     {
       "affected": [
-        "AMZN",
+        "Nasdaq",
+        "Semiconductors",
         "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "Amazon shares are doing something unusual",
-      "impact": "medium",
+      "headline": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Prediction market traders are split on rate outlook for 2027",
+      "impact": "low",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html"
+          "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
         }
       ],
-      "what": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
-      "why": "Results and outlook from AMZN move its shares and can set the tone for its sector."
+      "what": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     },
     {
       "affected": [
-        "META",
-        "Nasdaq",
-        "Semiconductors"
+        "S&P 500",
+        "Treasuries",
+        "Financials"
       ],
-      "effect": "neutral",
-      "headline": "Meta's Alexandr Wang apologizes after leaked remarks say AI will surpass humans at business",
+      "effect": "bearish",
+      "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
       "impact": "low",
       "sources": [
         {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4687379-metas-alexandr-wang-apologizes-after-leaked-remarks-say-ai-will-surpass-humans-at-business?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
         }
       ],
-      "what": "Meta's Alexandr Wang apologizes after leaked remarks say AI will surpass humans at business.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
     },
     {
       "affected": [
-        "AVGO",
-        "ORCL",
-        "Private: OpenAI",
-        "Nasdaq",
-        "Semiconductors"
+        "Treasuries",
+        "Rate sensitive stocks",
+        "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "Oracle to secure up to $15.7B from Broadcom for OpenAI's Jalapeño chips - report",
+      "headline": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
       "impact": "low",
       "sources": [
         {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4687387-oracle-to-secure-up-to-157b-from-broadcom-for-openais-jalapeno-chips---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories"
         }
       ],
-      "what": "Oracle to secure up to $15.7B from Broadcom for OpenAI's Jalapeño chips - report.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+      "what": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
+      "why": "Rising yields make stocks look less attractive next to bonds and raise borrowing costs; falling yields do the opposite."
     },
     {
       "affected": [
@@ -219,24 +229,6 @@
         }
       ],
       "what": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
