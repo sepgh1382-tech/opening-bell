@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are AI and chip stocks, earnings and trade policy. The top story: Google says attacker stole code of Gemini AI models in cyber breach. Of today's top 10 stories, 1 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "After the close, updated 4:44 p.m. CT, Tue Dec 29",
+  "bottomLine": "The biggest themes right now are AI and chip stocks, interest rates and earnings. The top story: Google says attacker stole code of Gemini AI models in cyber breach. Of today's top 10 stories, 2 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 8:16 p.m. CT, Tue Dec 29",
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T22:44:25Z",
+  "generatedAt": "2026-12-30T02:16:47Z",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 0.3% today. Of today's top 10 stories, 1 lean bullish and 5 lean bearish.",
+  "moodReason": "The S&P 500 fell 0.3% today. Of today's top 10 stories, 2 lean bullish and 5 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -38,13 +38,13 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-1.4% Mon",
-      "value": "$78.75"
+      "change": "-0.9% Tue",
+      "value": "$78.24"
     },
     {
       "asset": "Bitcoin",
-      "change": "-1.9% Mon",
-      "value": "$48,043"
+      "change": "-1.5% Tue",
+      "value": "$48,225"
     }
   ],
   "source": "free-agent",
@@ -73,21 +73,38 @@
     },
     {
       "affected": [
-        "GOOGL",
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941"
+        }
+      ],
+      "what": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
         "Nasdaq",
         "Semiconductors",
         "S&P 500"
       ],
       "effect": "bearish",
-      "headline": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
+      "headline": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
       "impact": "medium",
       "sources": [
         {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
         }
       ],
-      "what": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks.",
+      "what": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     },
     {
@@ -133,6 +150,24 @@
         "Semiconductors",
         "S&P 500"
       ],
+      "effect": "bullish",
+      "headline": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
       "effect": "neutral",
       "headline": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
       "impact": "low",
@@ -167,6 +202,22 @@
         "S&P 500"
       ],
       "effect": "neutral",
+      "headline": "Anavex outlines cash runway through fiscal 2028 while targeting Q1 2027 topline pharmacology results",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687371-anavex-outlines-cash-runway-through-fiscal-2028-while-targeting-q1-2027-topline-pharmacology?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Anavex outlines cash runway through fiscal 2028 while targeting Q1 2027 topline pharmacology results.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "S&P 500"
+      ],
+      "effect": "neutral",
       "headline": "Devonian Health Group GAAP EPS of -C$0.58",
       "impact": "low",
       "sources": [
@@ -177,55 +228,6 @@
       ],
       "what": "Devonian Health Group GAAP EPS of -C$0.58.",
       "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "AllianceBernstein National Municipal Income reports results",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4687367-alliancebernstein-national-municipal-income-reports-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "AllianceBernstein National Municipal Income reports results.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "American Overseas Group GAAP EPS of $44.69, revenue of $17.28M",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4687365-american-overseas-group-gaap-eps-of-44_69-revenue-of-17_28m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "American Overseas Group GAAP EPS of $44.69, revenue of $17.28M.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "COIN",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "US judge blocks Kalshi, Coinbase stock perpetuals",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441"
-        }
-      ],
-      "what": "US judge blocks Kalshi, Coinbase stock perpetuals.",
-      "why": "Broad market moves show how investors are pricing the latest news and set the tone for the next session."
     }
   ],
   "watch": []
