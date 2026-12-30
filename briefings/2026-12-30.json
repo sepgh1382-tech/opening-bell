@@ -1,0 +1,244 @@
+{
+  "bottomLine": "The biggest themes right now are interest rates, deals and AI and chip stocks. The top story: Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed. Of today's top 10 stories, 3 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Wed Dec 30",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T07:54:16Z",
+  "mood": "mixed",
+  "moodReason": "The S&P 500 fell 0.3% in the last session. Of today's top 10 stories, 3 lean bullish and 3 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "-0.3% Tue",
+      "value": "7,393.40"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "-0.6% Tue",
+      "value": "24,936.33"
+    },
+    {
+      "asset": "Dow",
+      "change": "-0.1% Tue",
+      "value": "50,455.94"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "-0.2% Tue",
+      "value": "2,686.33"
+    },
+    {
+      "asset": "VIX",
+      "change": "+0.8% Tue",
+      "value": "15.55"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+3 bp Tue",
+      "value": "5.06%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "-1.1% Tue",
+      "value": "$78.10"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "+1.1% Tue",
+      "value": "$48,556"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080"
+        }
+      ],
+      "what": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials",
+        "Rate sensitive stocks"
+      ],
+      "effect": "neutral",
+      "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+        }
+      ],
+      "what": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "Bitcoin",
+        "Crypto stocks"
+      ],
+      "effect": "bearish",
+      "headline": "South Korea blocks Naver’s $11 billion takeover of crypto exchange operator",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081"
+        },
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687388-south-korea-blocks-navers-1134b-takeover-of-crypto-exchange-upbits-parent-dunamu?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "South Korea blocks Naver’s $11 billion takeover of crypto exchange operator.",
+      "why": "Deals often lift the target's shares and can signal confidence about valuations in the sector."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687380-jensen-huang-megaspeed-ties-opened-doors-for-nvidia-ai-chips-in-china---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+        }
+      ],
+      "what": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "AMZN",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Amazon shares are doing something unusual",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html"
+        }
+      ],
+      "what": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+      "why": "Results and outlook from AMZN move its shares and can set the tone for its sector."
+    },
+    {
+      "affected": [
+        "META",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "neutral",
+      "headline": "Meta's Alexandr Wang apologizes after leaked remarks say AI will surpass humans at business",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687379-metas-alexandr-wang-apologizes-after-leaked-remarks-say-ai-will-surpass-humans-at-business?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Meta's Alexandr Wang apologizes after leaked remarks say AI will surpass humans at business.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "AVGO",
+        "ORCL",
+        "Private: OpenAI",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "Oracle to secure up to $15.7B from Broadcom for OpenAI's Jalapeño chips - report",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687387-oracle-to-secure-up-to-157b-from-broadcom-for-openais-jalapeno-chips---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Oracle to secure up to $15.7B from Broadcom for OpenAI's Jalapeño chips - report.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "AVGO",
+        "ORCL",
+        "Private: OpenAI",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "neutral",
+      "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+        }
+      ],
+      "what": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    }
+  ],
+  "watch": []
+}
