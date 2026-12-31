@@ -1,8 +1,8 @@
 {
   "bottomLine": "The biggest themes right now are interest rates, earnings and AI and chip stocks. The top story: Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’. Of today's top 10 stories, 2 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "After the close, updated 4:48 p.m. CT, Wed Dec 30",
+  "coverage": "After the close, updated 7:58 p.m. CT, Wed Dec 30",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T22:48:33Z",
+  "generatedAt": "2026-12-31T01:58:55Z",
   "mood": "bearish",
   "moodReason": "The S&P 500 fell 0.8% today. Of today's top 10 stories, 2 lean bullish and 5 lean bearish.",
   "snapshot": [
@@ -38,13 +38,13 @@
     },
     {
       "asset": "Oil (WTI)",
-      "change": "-1.9% Tue",
-      "value": "$77.43"
+      "change": "-1.5% Wed",
+      "value": "$77.74"
     },
     {
       "asset": "Bitcoin",
-      "change": "+3.4% Tue",
-      "value": "$49,665"
+      "change": "+5.8% Wed",
+      "value": "$50,804"
     }
   ],
   "source": "free-agent",
@@ -143,6 +143,57 @@
     },
     {
       "affected": [
+        "MSFT",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bearish",
+      "headline": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-warns-of-rogue-ai-risk-predicts-medical-advances-in-2027-5108408"
+        }
+      ],
+      "what": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "China's factory activity contracts for a third straight month",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+        }
+      ],
+      "what": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "neutral",
+      "headline": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes-5108389"
+        }
+      ],
+      "what": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
         "Nasdaq",
         "Semiconductors",
         "S&P 500"
@@ -174,62 +225,6 @@
       ],
       "what": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
       "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
-        }
-      ],
-      "what": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "Treasuries",
-        "Rate sensitive stocks",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
-      "why": "Rising yields make stocks look less attractive next to bonds and raise borrowing costs; falling yields do the opposite."
-    },
-    {
-      "affected": [
-        "AVGO",
-        "ORCL",
-        "Private: OpenAI",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
-        }
-      ],
-      "what": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
   "watch": []
