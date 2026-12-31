@@ -1,110 +1,145 @@
 {
-  "bottomLine": "The biggest themes right now are interest rates, earnings and trade policy. The top story: Asia stocks subdued amid AI, Fed tightening worries; annual gains intact. Of today's top 10 stories, 3 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Thu Dec 31",
+  "bottomLine": "The biggest themes right now are earnings, bond yields and AI and chip stocks. The top story: 2027 housing market forecast: Mortgage rates, home prices and the AI wild card. Of today's top 10 stories, 6 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 4:42 p.m. CT, Thu Dec 31",
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T07:57:02Z",
+  "generatedAt": "2026-12-31T22:42:20Z",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 0.8% in the last session. Of today's top 10 stories, 3 lean bullish and 3 lean bearish.",
+  "moodReason": "The S&P 500 fell 0.9% today. Of today's top 10 stories, 6 lean bullish and 3 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
-      "change": "-0.8% Wed",
-      "value": "7,331.44"
+      "change": "-0.9% Thu",
+      "value": "7,265.61"
     },
     {
       "asset": "Nasdaq",
-      "change": "-0.8% Wed",
-      "value": "24,729.82"
+      "change": "-1.0% Thu",
+      "value": "24,493.17"
     },
     {
       "asset": "Dow",
-      "change": "-1.0% Wed",
-      "value": "49,962.51"
+      "change": "-0.9% Thu",
+      "value": "49,520.78"
     },
     {
       "asset": "Russell 2000",
-      "change": "-1.5% Wed",
-      "value": "2,645.18"
+      "change": "-0.9% Thu",
+      "value": "2,621.44"
     },
     {
       "asset": "VIX",
-      "change": "+8.2% Wed",
-      "value": "16.82"
+      "change": "+5.2% Thu",
+      "value": "17.69"
     },
     {
       "asset": "10Y yield",
-      "change": "-1 bp Wed",
-      "value": "5.06%"
+      "change": "+14 bp Thu",
+      "value": "5.20%"
     },
     {
       "asset": "Oil (WTI)",
-      "change": "+4.4% Wed",
-      "value": "$79.72"
+      "change": "+5.6% Wed",
+      "value": "$80.64"
     },
     {
       "asset": "Bitcoin",
-      "change": "+2.5% Wed",
-      "value": "$51,166"
+      "change": "-0.8% Wed",
+      "value": "$49,514"
     }
   ],
   "source": "free-agent",
   "stories": [
     {
       "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
         "Nasdaq",
-        "Semiconductors"
+        "Semiconductors",
+        "S&P 500"
       ],
-      "effect": "neutral",
-      "headline": "Asia stocks subdued amid AI, Fed tightening worries; annual gains intact",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449"
-        }
-      ],
-      "what": "Asia stocks subdued amid AI, Fed tightening worries; annual gains intact.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials",
-        "Rate sensitive stocks"
-      ],
-      "effect": "neutral",
-      "headline": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "effect": "bullish",
+      "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
       "impact": "medium",
       "sources": [
         {
           "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+          "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
         }
       ],
-      "what": "Investors weighed the minutes from the Federal Reserve's December meeting.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+      "what": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
     },
     {
       "affected": [
-        "PLTR",
-        "Nasdaq",
-        "Semiconductors"
+        "Treasuries",
+        "Rate sensitive stocks",
+        "Bitcoin",
+        "Crypto stocks",
+        "S&P 500"
       ],
-      "effect": "neutral",
-      "headline": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+      "effect": "bullish",
+      "headline": "Financial markets 2026 review: stocks' surge damped, bitcoin melted, and Treasury yields climbed",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687864-financial-markets-2026-review-stocks-surge-damped-bitcoin-melted-treasury-yields-climbed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Financial markets 2026 review: stocks' surge damped, bitcoin melted, and Treasury yields climbed.",
+      "why": "Rising yields make stocks look less attractive next to bonds and raise borrowing costs; falling yields do the opposite."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
       "impact": "medium",
       "sources": [
         {
           "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
+          "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories"
         }
       ],
-      "what": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
-      "why": "Results and outlook from PLTR move its shares and can set the tone for its sector."
+      "what": "The chip maker has been weighed down by concerns over competition and a national-security scandal, but Nvidia’s recent moves could be enough to turn the tide.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "neutral",
+      "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+        }
+      ],
+      "what": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "Treasuries",
+        "Rate sensitive stocks",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407"
+        }
+      ],
+      "what": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026.",
+      "why": "Rising yields make stocks look less attractive next to bonds and raise borrowing costs; falling yields do the opposite."
     },
     {
       "affected": [
@@ -112,33 +147,67 @@
         "Industrials"
       ],
       "effect": "bearish",
-      "headline": "Trump imposes 15% tariff on refined copper, with rate doubling in 2028",
+      "headline": "Trump hikes Canada auto tariffs to 35%",
       "impact": "low",
       "sources": [
         {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4687765-trump-imposes-15-tariff-on-refined-copper-with-rate-doubling-in-2028?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
         }
       ],
-      "what": "Trump imposes 15% tariff on refined copper, with rate doubling in 2028.",
+      "what": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
       "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
     },
     {
       "affected": [
-        "S&P 500",
-        "Industrials"
+        "S&P 500"
       ],
       "effect": "bullish",
-      "headline": "Chinese copper stocks surge as U.S. tariff decision lifts metal prices",
+      "headline": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
       "impact": "low",
       "sources": [
         {
           "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460"
+          "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714"
         }
       ],
-      "what": "Chinese copper stocks surge as U.S. tariff decision lifts metal prices.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+      "what": "TSX posts third straight year of double-digit percentage gains, beats Wall Street.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+        }
+      ],
+      "what": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Energy",
+        "Oil",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        }
+      ],
+      "what": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "why": "Energy prices affect energy company profits, inflation and costs for consumers and businesses."
     },
     {
       "affected": [
@@ -155,78 +224,6 @@
       ],
       "what": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
       "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Prediction market traders are split on rate outlook for 2027",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
-        }
-      ],
-      "what": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Treasuries",
-        "Financials"
-      ],
-      "effect": "bearish",
-      "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
-        }
-      ],
-      "what": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
-    },
-    {
-      "affected": [
-        "AVGO",
-        "ORCL",
-        "Private: OpenAI",
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "neutral",
-      "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
-        }
-      ],
-      "what": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     }
   ],
   "watch": []
