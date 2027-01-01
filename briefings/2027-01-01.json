@@ -1,0 +1,235 @@
+{
+  "bottomLine": "The biggest themes right now are earnings, AI and chip stocks and trade policy. The top story: 2027 housing market forecast: Mortgage rates, home prices and the AI wild card. Of today's top 10 stories, 3 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Pre-market, Fri Jan 1",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T08:17:10Z",
+  "mood": "bearish",
+  "moodReason": "The S&P 500 fell 0.9% in the last session. Of today's top 10 stories, 3 lean bullish and 5 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "-0.9% Thu",
+      "value": "7,265.61"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "-1.0% Thu",
+      "value": "24,493.17"
+    },
+    {
+      "asset": "Dow",
+      "change": "-0.9% Thu",
+      "value": "49,520.78"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "-0.9% Thu",
+      "value": "2,621.44"
+    },
+    {
+      "asset": "VIX",
+      "change": "+5.2% Thu",
+      "value": "17.69"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+14 bp Thu",
+      "value": "5.20%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "+5.9% Wed",
+      "value": "$80.87"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "+0.0% Thu",
+      "value": "$49,342"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
+        }
+      ],
+      "what": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "NVDA",
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories"
+        }
+      ],
+      "what": "The chip maker has been weighed down by concerns over competition and a national-security scandal, but Nvidia’s recent moves could be enough to turn the tide.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "neutral",
+      "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+        }
+      ],
+      "what": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "bearish",
+      "headline": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+        }
+      ],
+      "what": "A June deal unraveled. The U.S.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544"
+        }
+      ],
+      "what": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "bearish",
+      "headline": "Trump hikes Canada auto tariffs to 35%",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+        }
+      ],
+      "what": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+        }
+      ],
+      "what": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Energy",
+        "Oil",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        }
+      ],
+      "what": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "why": "Energy prices affect energy company profits, inflation and costs for consumers and businesses."
+    },
+    {
+      "affected": [
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Oriental Rise Holdings reports 1H 2026 results",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687892-oriental-rise-holdings-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        },
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687891-tnl-mediagene-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        },
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687890-intercure-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Oriental Rise Holdings reports 1H 2026 results.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "S&P 500"
+      ],
+      "effect": "neutral",
+      "headline": "AMTD Digital 1H 2026 GAAP EPS of $0.18, revenue of $67.14M",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687889-amtd-digital-1h-2026-gaap-eps-of-0_18-revenue-of-67_14m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "AMTD Digital 1H 2026 GAAP EPS of $0.18, revenue of $67.14M.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    }
+  ],
+  "watch": []
+}
