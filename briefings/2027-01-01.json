@@ -1,235 +1,67 @@
 {
-  "bottomLine": "The biggest themes right now are earnings, AI and chip stocks and trade policy. The top story: 2027 housing market forecast: Mortgage rates, home prices and the AI wild card. Of today's top 10 stories, 3 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "Pre-market, Fri Jan 1",
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T08:17:10Z",
+  "generatedAt": "2027-01-01T09:27:00Z",
+  "coverage": "Holiday edition, Fri Jan 1, covering the Thu Dec 31 session, the last trading day of 2026",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 0.9% in the last session. Of today's top 10 stories, 3 lean bullish and 5 lean bearish.",
+  "moodReason": "The S&P 500, Dow and Nasdaq all fell on the final trading day of 2026, with oil and Treasury yields rising on reports of possible new US strikes on Iran. Markets are closed today, so the next real test is the Mon Jan 4 open.",
   "snapshot": [
-    {
-      "asset": "S&P 500",
-      "change": "-0.9% Thu",
-      "value": "7,265.61"
-    },
-    {
-      "asset": "Nasdaq",
-      "change": "-1.0% Thu",
-      "value": "24,493.17"
-    },
-    {
-      "asset": "Dow",
-      "change": "-0.9% Thu",
-      "value": "49,520.78"
-    },
-    {
-      "asset": "Russell 2000",
-      "change": "-0.9% Thu",
-      "value": "2,621.44"
-    },
-    {
-      "asset": "VIX",
-      "change": "+5.2% Thu",
-      "value": "17.69"
-    },
-    {
-      "asset": "10Y yield",
-      "change": "+14 bp Thu",
-      "value": "5.20%"
-    },
-    {
-      "asset": "Oil (WTI)",
-      "change": "+5.9% Wed",
-      "value": "$80.87"
-    },
-    {
-      "asset": "Bitcoin",
-      "change": "+0.0% Thu",
-      "value": "$49,342"
-    }
+    {"asset": "S&P 500", "value": "7,265.61", "change": "-0.9%"},
+    {"asset": "Dow Jones Industrial Average", "value": "49,520.78", "change": "-0.88%"},
+    {"asset": "Nasdaq Composite", "value": "24,493.17", "change": "-0.96%"},
+    {"asset": "Russell 2000", "value": "2,621.44", "change": "-0.9%"}
   ],
-  "source": "free-agent",
   "stories": [
     {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
-        }
-      ],
-      "what": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "NVDA",
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
+      "headline": "Stocks fall on the last trading day of 2026 as oil and yields rise on Iran strike reports",
+      "what": "The S&P 500 fell about 0.9% to 7,265.61 on Dec 31, its fourth straight daily loss. The Dow dropped 0.88% to 49,520.78 and the Nasdaq Composite lost 0.96% to 24,493.17. Reports of possible new US strikes on Iran pushed oil and Treasury yields higher.",
       "effect": "bearish",
-      "headline": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-      "impact": "medium",
+      "impact": "high",
+      "affected": ["S&P 500", "Nasdaq Composite", "Dow Jones Industrial Average", "Energy", "Treasuries"],
+      "why": "Higher oil adds to inflation worries, and higher yields make stocks less attractive. Both pressures can carry into the first full trading week of 2027.",
       "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories"
-        }
-      ],
-      "what": "The chip maker has been weighed down by concerns over competition and a national-security scandal, but Nvidia’s recent moves could be enough to turn the tide.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+        {"title": "ABC News (AP)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"},
+        {"title": "Nasdaq", "url": "https://www.nasdaq.com/articles/stock-market-today-dec-31-dow-sp-500-and-nasdaq-tumble-oil-surges-and-copper-tariffs-shake"}
+      ]
     },
     {
-      "affected": [
-        "S&P 500",
-        "Industrials"
-      ],
+      "headline": "Tech leads a broad selloff on Dec 30 as trading volume thins out",
+      "what": "The S&P 500 fell 0.8% to 7,331.44 on Dec 30, its third straight loss. Alphabet dropped 1.2% and Nvidia slid 2.5%. Trading was light, as is typical at year end, and oil prices fell.",
+      "effect": "bearish",
+      "impact": "medium",
+      "affected": ["Technology", "Alphabet", "Nvidia", "S&P 500"],
+      "why": "Tech carries a large weight in the S&P 500, so a tech-led decline drags on the whole index. The S&P 500 was also on pace for a fourth straight monthly loss.",
+      "sources": [
+        {"title": "ABC News (AP)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"}
+      ]
+    },
+    {
+      "headline": "Markets have priced in possible Fed rate hikes into 2027",
+      "what": "Reporting from late May 2026 said markets were pricing in rate hikes through 2027 as expectations for Fed cuts faded. Dec 31 coverage again cited worries about rate hikes in 2027 as a reason for the selloff.",
+      "effect": "bearish",
+      "impact": "medium",
+      "affected": ["Financials", "Growth stocks", "Treasuries", "S&P 500"],
+      "why": "If the Fed raises rates, borrowing costs rise and valuations of growth and tech stocks come under pressure. Rate expectations are the main swing factor for the 2027 outlook.",
+      "sources": [
+        {"title": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/05/25/markets-now-pricing-in-rate-hikes-through-2027-as-fed-cut-expectations-evaporate/"},
+        {"title": "ABC News (AP)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"}
+      ]
+    },
+    {
+      "headline": "US exchanges are closed Jan 1 and reopen Mon Jan 4",
+      "what": "US stock markets are closed Friday, Jan 1, for New Year's Day and return on Monday, Jan 4.",
       "effect": "neutral",
-      "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "impact": "medium",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
-        }
-      ],
-      "what": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Industrials"
-      ],
-      "effect": "bearish",
-      "headline": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
       "impact": "low",
+      "affected": ["S&P 500", "Nasdaq Composite", "Dow Jones Industrial Average"],
+      "why": "Holiday trading is thin, so the Jan 4 open will show how investors absorbed the Dec 31 oil and Iran news.",
       "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
-        }
-      ],
-      "what": "A June deal unraveled. The U.S.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544"
-        }
-      ],
-      "what": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "S&P 500",
-        "Industrials"
-      ],
-      "effect": "bearish",
-      "headline": "Trump hikes Canada auto tariffs to 35%",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-        }
-      ],
-      "what": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
-    },
-    {
-      "affected": [
-        "Nasdaq",
-        "Semiconductors"
-      ],
-      "effect": "bullish",
-      "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
-        }
-      ],
-      "what": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Energy",
-        "Oil",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-        }
-      ],
-      "what": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "why": "Energy prices affect energy company profits, inflation and costs for consumers and businesses."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "Oriental Rise Holdings reports 1H 2026 results",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4687892-oriental-rise-holdings-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        },
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4687891-tnl-mediagene-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        },
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4687890-intercure-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "Oriental Rise Holdings reports 1H 2026 results.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "neutral",
-      "headline": "AMTD Digital 1H 2026 GAAP EPS of $0.18, revenue of $67.14M",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4687889-amtd-digital-1h-2026-gaap-eps-of-0_18-revenue-of-67_14m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-        }
-      ],
-      "what": "AMTD Digital 1H 2026 GAAP EPS of $0.18, revenue of $67.14M.",
-      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+        {"title": "ABC News (AP)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"}
+      ]
     }
   ],
-  "watch": []
+  "watch": [
+    {"when": "Mon 1/4", "item": "US stock market reopens after the New Year's Day closure"},
+    {"when": "Fri 1/25", "item": "Kansas City Fed Manufacturing Survey"},
+    {"when": "Fri 2/5", "item": "January jobs report, 8:30 AM ET"}
+  ],
+  "bottomLine": "US stocks ended 2026 on a weak note, with three straight losing sessions for the S&P 500 and a slide in tech. For the year, the S&P 500 was still up about 6 percent, the Nasdaq about 5 percent and the Dow about 3 percent. The main risks going into 2027 are oil prices tied to Iran and the chance of Fed rate hikes. Sources read for this briefing did not confirm the year-end 10-year Treasury yield or the dollar and gold levels, so those are not included."
 }
