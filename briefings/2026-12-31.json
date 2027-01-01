@@ -1,10 +1,10 @@
 {
-  "bottomLine": "The biggest themes right now are earnings, bond yields and AI and chip stocks. The top story: 2027 housing market forecast: Mortgage rates, home prices and the AI wild card. Of today's top 10 stories, 6 lean bullish and 3 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
-  "coverage": "After the close, updated 4:42 p.m. CT, Thu Dec 31",
+  "bottomLine": "The biggest themes right now are earnings, bond yields and AI and chip stocks. The top story: 2027 housing market forecast: Mortgage rates, home prices and the AI wild card. Of today's top 10 stories, 5 lean bullish and 4 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "After the close, updated 8:12 p.m. CT, Thu Dec 31",
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T22:42:20Z",
+  "generatedAt": "2027-01-01T02:12:46Z",
   "mood": "bearish",
-  "moodReason": "The S&P 500 fell 0.9% today. Of today's top 10 stories, 6 lean bullish and 3 lean bearish.",
+  "moodReason": "The S&P 500 fell 0.9% today. Of today's top 10 stories, 5 lean bullish and 4 lean bearish.",
   "snapshot": [
     {
       "asset": "S&P 500",
@@ -43,8 +43,8 @@
     },
     {
       "asset": "Bitcoin",
-      "change": "-0.8% Wed",
-      "value": "$49,514"
+      "change": "-1.5% Thu",
+      "value": "$49,189"
     }
   ],
   "source": "free-agent",
@@ -125,21 +125,38 @@
     },
     {
       "affected": [
-        "Treasuries",
-        "Rate sensitive stocks",
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "bearish",
+      "headline": "Trump raises tariff on Canadian cars to 35%",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687885-trump-raises-tariff-canadian-cars-35-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Trump raises tariff on Canadian cars to 35%.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
         "S&P 500"
       ],
-      "effect": "bullish",
-      "headline": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
+      "effect": "bearish",
+      "headline": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
       "impact": "low",
       "sources": [
         {
           "title": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407"
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544"
         }
       ],
-      "what": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026.",
-      "why": "Rising yields make stocks look less attractive next to bonds and raise borrowing costs; falling yields do the opposite."
+      "what": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
     },
     {
       "affected": [
@@ -157,6 +174,24 @@
       ],
       "what": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
       "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "Treasuries",
+        "Rate sensitive stocks",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407"
+        }
+      ],
+      "what": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026.",
+      "why": "Rising yields make stocks look less attractive next to bonds and raise borrowing costs; falling yields do the opposite."
     },
     {
       "affected": [
@@ -190,40 +225,6 @@
       ],
       "what": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
       "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
-    },
-    {
-      "affected": [
-        "Energy",
-        "Oil",
-        "S&P 500"
-      ],
-      "effect": "bearish",
-      "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-        }
-      ],
-      "what": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "why": "Energy prices affect energy company profits, inflation and costs for consumers and businesses."
-    },
-    {
-      "affected": [
-        "S&P 500"
-      ],
-      "effect": "bullish",
-      "headline": "China's factory activity contracts for a third straight month",
-      "impact": "low",
-      "sources": [
-        {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
-        }
-      ],
-      "what": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
-      "why": "Economic data shows whether growth is speeding up or slowing down, which sets the outlook for corporate profits."
     }
   ],
   "watch": []
