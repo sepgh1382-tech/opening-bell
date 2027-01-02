@@ -1,0 +1,242 @@
+{
+  "bottomLine": "The biggest themes right now are energy, interest rates and earnings. The top story: Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran. Of today's top 10 stories, 2 lean bullish and 5 lean bearish. This briefing is put together automatically from headlines and market data, and the bullish or bearish ratings come from keyword rules, so read the linked articles before drawing conclusions.",
+  "coverage": "Weekend edition, week of Dec 28 to Jan 1",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T07:44:18Z",
+  "mood": "bearish",
+  "moodReason": "The S&P 500 fell 1.5% over the past week. Of today's top 10 stories, 2 lean bullish and 5 lean bearish.",
+  "snapshot": [
+    {
+      "asset": "S&P 500",
+      "change": "-1.5% wk",
+      "value": "7,265.61"
+    },
+    {
+      "asset": "Nasdaq",
+      "change": "-2.1% wk",
+      "value": "24,493.17"
+    },
+    {
+      "asset": "Dow",
+      "change": "-1.2% wk",
+      "value": "49,520.78"
+    },
+    {
+      "asset": "Russell 2000",
+      "change": "-2.5% wk",
+      "value": "2,621.44"
+    },
+    {
+      "asset": "VIX",
+      "change": "+12.8% wk",
+      "value": "17.69"
+    },
+    {
+      "asset": "10Y yield",
+      "change": "+17 bp wk",
+      "value": "5.20%"
+    },
+    {
+      "asset": "Oil (WTI)",
+      "change": "-0.5% wk",
+      "value": "$80.87"
+    },
+    {
+      "asset": "Bitcoin",
+      "change": "-5.0% wk",
+      "value": "$46,847"
+    }
+  ],
+  "source": "free-agent",
+  "stories": [
+    {
+      "affected": [
+        "Energy",
+        "Oil",
+        "Bitcoin",
+        "Crypto stocks",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687971-us-israel-launch-joint-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "why": "Energy prices affect energy company profits, inflation and costs for consumers and businesses."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "neutral",
+      "headline": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714"
+        }
+      ],
+      "what": "Manufacturing PMI and Fed’s Barr among economic events due Monday.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bullish",
+      "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
+        }
+      ],
+      "what": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+      "why": "Earnings and guidance show how companies are really doing, which moves their shares and can set the tone for their sector."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "neutral",
+      "headline": "Stocks are a cushion, not a spending spree, Fed economist finds",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687834-stocks-are-a-cushion-not-a-spending-spree-fed-economist-finds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+        }
+      ],
+      "what": "Stocks are a cushion, not a spending spree, Fed economist finds.",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "neutral",
+      "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+        }
+      ],
+      "what": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+        }
+      ],
+      "what": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "Nasdaq",
+        "Semiconductors",
+        "Energy",
+        "Oil",
+        "S&P 500"
+      ],
+      "effect": "bearish",
+      "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+        }
+      ],
+      "what": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Treasuries",
+        "Financials"
+      ],
+      "effect": "bearish",
+      "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "impact": "medium",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+        }
+      ],
+      "what": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "why": "Interest rate expectations feed straight into stock valuations and borrowing costs, so central bank news tends to move the whole market."
+    },
+    {
+      "affected": [
+        "GOOGL",
+        "META",
+        "Private: OpenAI",
+        "Nasdaq",
+        "Semiconductors"
+      ],
+      "effect": "bullish",
+      "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+        }
+      ],
+      "what": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "why": "AI and chip stocks are a large part of the major indexes, so big moves in the group sway the whole market."
+    },
+    {
+      "affected": [
+        "S&P 500",
+        "Industrials"
+      ],
+      "effect": "bearish",
+      "headline": "Trump hikes Canada auto tariffs to 35%",
+      "impact": "low",
+      "sources": [
+        {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+        }
+      ],
+      "what": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "why": "Trade policy changes costs and access to markets for exporters and importers, which can hit earnings across sectors."
+    }
+  ],
+  "watch": []
+}
